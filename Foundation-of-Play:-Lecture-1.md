@@ -15,7 +15,7 @@ Game definition
 
 Reading notes
 -------------------------------
-## Defining Digital Games
+### [Defining Digital Games](https://github.com/hancandy/MscGames/blob/master/Readings/Foundation%20of%20Play/Lecture%201/Salen%20%20Zimmerman%20-%20Defining%20Digital%20Games.pdf)
 - Endeavor: action, quest, attempt,mission
 - Typological approach
 - Ends: contest to cheive an object =win
