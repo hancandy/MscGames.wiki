@@ -1,4 +1,5 @@
-# Lecture notes
+Lecture notes
+---------------------
 Game exercise:
 - Digital or analog 
 - 1 small focused game, test
