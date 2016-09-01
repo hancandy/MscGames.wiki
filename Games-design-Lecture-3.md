@@ -1,4 +1,4 @@
-## The structural elements of games
+## [The structural elements of games](https://github.com/hancandy/MscGames/blob/master/The%20Structural%20Elements%20of%20Games.pdf)
 Mead: influences of aspect of society on human growth and dev.  
 Logic, definite end, purpsoe  
 Action: procedures  
@@ -8,3 +8,4 @@ Rules governing actions\
 Szasz: game can affect personality  
 Goddmean:stress in focused interactions, but added fun or euphoria  
 To ensure participation,   
+
