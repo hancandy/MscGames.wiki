@@ -1,0 +1,8 @@
+- Game that doesn't want to be played
+- Game you can pause to real life task, used for people to play waiting for bus
+- Game for lazy people: couch, bed
+- Toke point?collide in 1ps
+- Handicapp game
+- Game that affects reality
+- Feel the depressed people's mind - glasses, experience
+- Self realization VR
