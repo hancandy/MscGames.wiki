@@ -9,7 +9,7 @@ Lecture notes
 
 Reading notes
 ----------------------------
-## Design of everyday things
+### [Design of everyday things](https://github.com/hancandy/MscGames/blob/master/Readings/Game%20Design/Books/The%20Design%20of%20Everyday%20Things.pdf)
 - Gulf of evalutaion and execution
 - Goal to world :plan-specify-perform
 - World to goal : pereive, interpret, compare
