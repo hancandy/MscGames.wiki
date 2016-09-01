@@ -2,6 +2,7 @@
 
 Lecture notes
 ---------------------
+(fill in here)
 
 Reading notes
 ----------------------------
