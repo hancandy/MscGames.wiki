@@ -1,3 +1,6 @@
+What is game design?
+------------------------------
+
 [Readings](https://github.com/hancandy/MscGames/tree/master/Readings/Game Design/Lecture 1)
 
 Lecture notes
