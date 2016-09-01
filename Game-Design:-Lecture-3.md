@@ -59,7 +59,8 @@ Need to do more verb! E.g. shoot, explore are most popular but sims make people 
 Game: 
 Communicate the game experience in a game in one minute, without words.
 
-# Reading notes
+Reading notes
+----------------------------
 ## The structural elements of games
 - Mead: influences of aspect of society on human growth and dev.
     - Logic, definite end, purpsoe
