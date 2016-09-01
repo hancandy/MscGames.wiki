@@ -1,4 +1,4 @@
-[Readings](https://github.com/hancandy/MscGames/tree/master/Readings/Game%20Design/Lecture%201)
+[Readings](https://github.com/hancandy/MscGames/tree/master/Readings/Game Design/Lecture 1)
 
 Lecture notes
 ------------------------------
