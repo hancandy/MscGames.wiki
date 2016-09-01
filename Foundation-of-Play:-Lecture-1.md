@@ -15,7 +15,7 @@ Game definition
 
 Reading notes
 -------------------------------
-## Rules of Play unit 1
+## Defining Digital Games
 - Endeavor: action, quest, attempt,mission
 - Typological approach
 - Ends: contest to cheive an object =win
