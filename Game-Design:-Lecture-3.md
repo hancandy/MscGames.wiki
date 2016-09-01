@@ -6,6 +6,13 @@ Lecture notes
 
 Reading notes
 ----------------------------
+## Design of everyday things
+- Gulf of evalutaion and execution
+- Goal to world :plan-specify-perform
+- World to goal : pereive, interpret, compare
+- Opportunist, allow opportunity to trigger activity
+- Thinking of radical product enhacement, locate the ultimate goal and solve problem 
+
 ## The structural elements of games
 - Mead: influences of aspect of society on human growth and dev.
     - Logic, definite end, purpsoe
