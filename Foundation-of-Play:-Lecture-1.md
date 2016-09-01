@@ -1,3 +1,5 @@
+[Readings](https://github.com/hancandy/MscGames/tree/master/Readings/Foundation of Play/Lecture 1)
+
 Lecture notes
 ------------------------------
 Game definition
