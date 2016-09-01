@@ -1,3 +1,6 @@
+Toys, rules, mechanics
+------------------------------
+
 [Readings](https://github.com/hancandy/MscGames/tree/master/Readings/Game Design/Lecture 3)
 
 Lecture notes
