@@ -1,6 +1,3 @@
-Toys, rules, mechanics
-------------------------------
-
 [Readings](https://github.com/hancandy/MscGames/tree/master/Readings/Game Design/Lecture 3)
 
 Lecture notes
@@ -9,12 +6,21 @@ Lecture notes
 
 Reading notes
 ----------------------------
-### [Design of everyday things](https://github.com/hancandy/MscGames/blob/master/Readings/Game%20Design/Books/The%20Design%20of%20Everyday%20Things.pdf)
+## Design of everyday things
 - Gulf of evalutaion and execution
 - Goal to world :plan-specify-perform
 - World to goal : pereive, interpret, compare
 - Opportunist, allow opportunity to trigger activity
-- Thinking of radical product enhacement, locate the ultimate goal and solve problem 
+- Root Cause Analysis: Thinking of radical product enhacement, locate the ultimate goal and solve problem 
+- pg 47 Declarative memory: factual information
+- procedural memory: recalling
+- visceral: quick, lizard brain,by sensitizations, reflex,subconcious, replusion
+- Behavioral: learned skills, triggered bt matching situations, subconcious, 
+  - angry when things don't go as planned
+  - lack of feedback(knowledge of result) leads to insecurity
+  - expectation gives rise to anxiety
+  - emotion system is sensitive to states, changes, an improvement is good, even though the starting point is bad
+pg 53 or 72
 
 ## The structural elements of games
 - Mead: influences of aspect of society on human growth and dev.
