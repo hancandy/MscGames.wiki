@@ -1,5 +1,5 @@
 # Lecture notes
-## --Brutally Unfair Tactics Totally OK Now: On Self-Effacing Games and Unachievements--
+## Brutally Unfair Tactics Totally OK Now: On Self-Effacing Games and Unachievements
 http://gamestudies.org/1101/articles/wilson
 - Broken games -> self motivated and collaborative form of play, less of system, more on mood settings
 Methods
