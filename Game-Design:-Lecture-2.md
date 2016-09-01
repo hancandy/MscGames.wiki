@@ -75,7 +75,7 @@ Lecture notes
 
 Reading notes
 -------------------------
-### [Brutally Unfair Tactics Totally OK Now: On Self-Effacing Games and Unachievements](https://github.com/hancandy/MscGames/raw/master/Readings/Game%20Design/Lecture%202/Wilson.%20Brutally%20Unfair%20Tactics%20Totally%20OK%20Now.pdf)
+### [Brutally Unfair Tactics Totally OK Now: On Self-Effacing Games and Unachievements](https://github.com/hancandy/MscGames/blob/master/Readings/Game%20Design/Lecture%202/Wilson.%20Brutally%20Unfair%20Tactics%20Totally%20OK%20Now.pdf)
 http://gamestudies.org/1101/articles/wilson
 - Broken games -> self motivated and collaborative form of play, less of system, more on mood settings
 Methods
