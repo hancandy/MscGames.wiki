@@ -1,3 +1,5 @@
+[docs](https://github.com/hancandy/MscGames/tree/master/docs/Game%20Design/Lecture%203)
+
 Lecture notes
 ---------------------
 Game exercise:
