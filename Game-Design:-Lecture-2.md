@@ -1,3 +1,6 @@
+Play
+------------------------------
+
 [Readings](https://github.com/hancandy/MscGames/tree/master/Readings/Game Design/Lecture 2)
 
 Lecture notes
