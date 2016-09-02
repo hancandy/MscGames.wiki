@@ -6,7 +6,7 @@ Lecture notes
 
 Reading notes
 ----------------------------
-## Design of everyday things
+## Design of everyday things Chp 2
 - Gulf of evalutaion and execution
 - Goal to world :plan-specify-perform
 - World to goal : pereive, interpret, compare
@@ -28,10 +28,63 @@ Reading notes
 - huanted house: visceral feelings but reaasuring at reflective level
 - Put cause and linking:  
   - if unexpected outcome from an action, we tend to blame it  
-  - if expected outcome is not there, assume doing it wrong, so use more strength  
+  - if expected outcome is not there, assume doing it wrong, so use more strength   
+    - therefore, provide fast response, and prepare for panic action  
+-  fun fact: 
+  - can't do a daily task ->blame oneself
+  - do something wrong -->blame environment
+  - someone else doing something wrong -->blame personality
+  - someone doing well -->credit environment  
+- learned helplessness
+  - failing a task many times, give up
+  - might lead to depression
+  - everyday things, if others can, i can't ->my problem ->give up ->don't try ->can't (Self-fulfilling)
+  - Fail more, fail = learning process, will fail if try hard enough
+  - advice
+    - don't blame users, improve base on difficulties
+    - help isntead of using error msg, allow ppl to continue task
+    - assume people are partly correct, and think positively
+- human make mistakes because of design -> System error, blaming doesn't solve problem, will repeat
+    -machine would be designed to understand people
+- Feedforward : tell you what to do
+- Design principles:
+    - Discoverability
+    - feeedback
+    - conceptual model
+    - affordance
+    - signifiers
+    - mappings
+    - constraints
+## Design of everyday things Chp 3  
+- Knowledge in the world: natural and physical restrains ; head: cultural - No precision is needed  
+- we don't need to know 100%, ewe get other clues  
+- if there is knowledge available in the world for a task, we don't have a need to learn it  
+- procedural knowledge is hard to write down or teach (e.g. how to play guitar)  
+- Sometimes precision is required. E.g. most similar looking itesm, in the aspect that people used to being the same (1 color now with 2 sizes, not "red notebook" anymore)  
+- multiple constraints help finding answer  
+- Best security method: combining what you have (e.g. card) and what you know (e.g. dog name)  
+- Short term memory is easily distracted  
+- Mnemonics : transform digits into meaningful segments e.g. consonant, make a phrase STM 5-7 or only 3-5  
+- Enhance working memory  by : touch, sight, sound
+- difficult to learn arvitrary things, no hint for retrival
+- meaningful memory if can associate with other things we already know
+- simplify things to learn easier, get a good enough outcome
+- associate numbers with the relavent equipment
+- put stuff somewhere you can't ignroe, to remind yourself
+- knowledge in world: no learning, but difficult, reply on presence, need to interpret, 
+- head: good is have working memory, need search othwise, need learning,can be efficient, hard in beginning, not visable
+•Best mapping: Controls are mounted directly on the item to be controlled.
+• Second-best mapping: Controls are as close as possible to the object
+to be controlled.
+• Third-best mapping: Controls are arranged in the same spatial configuration as the objects to be controlled.
+- Good mapping : use knowledge in world , bad mapping use knowledge in the head
+- imagine using the product to learn and foresee problems
+- culture affect perception of iteraction
+- pg 119: text model and window model!!
 
-
-
+92-122 30 pg
+47-106 59 pg
+132-166 34pg
 
 
 ## The structural elements of games
