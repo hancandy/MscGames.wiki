@@ -6,6 +6,24 @@ Lecture notes
 
 Reading notes
 ----------------------------
+## Game design workshop chp 2
+47-69 
+70-106 59 pg
+132-166 34pg
+
+- procedure: action that the rules allow us to take  
+- recources: items made valuable by scarcity and utlity  
+- boundaries: like in ??? phyisical setup homo ludens: magical circle  
+- outcome does not mean goal, if can predict outcome, players might giveup  
+- engaging the player  
+  - challenge  
+  - paly
+  - premise
+  - character
+  - dramatic elements
+
+
+
 ## Design of everyday things Chp 2
 - Gulf of evalutaion and execution
 - Goal to world :plan-specify-perform
@@ -83,11 +101,6 @@ to be controlled.
 - imagine using the product to learn and foresee problems
 - culture affect perception of iteraction
 - pg 119: text model and window model!!
-
-92-122 30 pg
-47-106 59 pg
-132-166 34pg
-
 
 ## The structural elements of games  
 - Mead: influences of aspect of society on human growth and dev.
