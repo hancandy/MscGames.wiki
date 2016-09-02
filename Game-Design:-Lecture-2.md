@@ -15,9 +15,9 @@ Lecture notes
 - Getting good at some skill is just a segment of play(expression of play)
 - Be aware of what aspect you are looking at
 - Games shouldnt tell story, player tells the story
-- We have the same rhetoric as movie but used differently
+- Games have the same rhetoric as movie but used differently
 - Callois cartazar :short story called instructions to go up the stairs
-- Games that are not made for everybody, e.g. music fest, office, . Where do they play? Play in the right context, good play even if the game is boring. Fitting in the social context
+- Games that are not made for everybody, but specific groups, e.g. music fest, office, . Where do they play? Play in the right context, good play even if the game is boring. Fitting in the social context
 - How is play, game is a structured thing (system)we play with
 - Agon: competitive play, skill development, quantifiable
     - Player can become better, can share with others. I am better, others know.Not about luck, gets social recognition. Keep working, and it stops being play, no more social recognition, or it's work, not play. 
