@@ -1,0 +1,19 @@
+- Digital Fallacy
+  - Digital games: computer machine, no ambiguity, no social context
+  - Don't let the computer affect the play experience, it's just a material, using the material to create a particular 
+  - It's more than just system
+  - player can't challenge the game
+- Digital game feautre:
+  - creating, maintaining,interacting with simulators
+  - no need human action
+  - coded, and hard to establish house rules
+  - mostly single player
+  - mimetic interface (imitae human behavious function so lost function can be restored) appears in casual and social games
+- study: sctivity, rules, aesthetics, experience, interation models
+- player should shape, play, redeisgn= play
+- Architechture: space: where human make meaningful actions, place: physical 
+- the experience is a session, it is not the gmae itself
+- enacted experience: executed, take place, act out, put into practise
+- Dramatism: go for story 
+- Gamism: go for the challenges
+- simulationism: go to high fedelity
