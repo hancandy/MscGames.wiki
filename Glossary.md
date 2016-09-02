@@ -33,6 +33,6 @@ Goading
 Social milieu   
 Ubiquitious  
 Attitudinally  
-Endeavor: action, quest, attempt,mission
-Typological approach
-Against adversaries
+Endeavor: action, quest, attempt,mission  
+Typological approach  
+Against adversaries  
