@@ -55,6 +55,8 @@ Reading notes
     - signifiers
     - mappings
     - constraints  
+
+
 ## Design of everyday things Chp 3  
 - Knowledge in the world: natural and physical restrains ; head: cultural - No precision is needed  
 - we don't need to know 100%, ewe get other clues  
