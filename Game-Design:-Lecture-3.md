@@ -87,7 +87,7 @@ to be controlled.
 132-166 34pg
 
 
-## The structural elements of games
+## The structural elements of games  
 - Mead: influences of aspect of society on human growth and dev.
     - Logic, definite end, purpsoe
     - Action: procedures
