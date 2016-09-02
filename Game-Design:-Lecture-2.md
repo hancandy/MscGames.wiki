@@ -121,4 +121,28 @@ Impossible Games:
 - Well played game
 - Wwell played game: exp and ecpression on excellence not measurable by results but played, interpreted together. Together or nothing
 ## Stenros and Waern. Games as activity: Correcting the digital fallacy. Videogame Studies pp. 11
+
+- Game is second order design: choice of observation weights. If scholars play the game: tints objectivity;if observe: secondhand information
+- Digital fallacy:
+  - It's more than just system
+  - player can't challenge the game
+- Digital game feautre:
+  - creating, maintaining,interacting with simulators
+  - no need human action
+  - coded, and hard to establish house rules
+  - mostly single player
+  - mimetic interface (imitae human behavious function so lost function can be restored) appears in casual and social games
+- study: sctivity, rules, aesthetics, experience, interation models
+- player should shape, play, redeisgn= play
+- Architechture: space: where human make meaningful actions, place: physical 
+- the experience is a session, it is not the gmae itself
+- enacted experience: executed, take place, act out, put into practise
+- Dramatism: go for story 
+- Gamism: go for the challenges
+- simulationism: go to high fedelity
+- 
+
 ## Caillois, R. "Unity of Play: Diversity of Games." Diogenes 5, no. 19 (1957)
+- Pg. 17 important
+Figurative games(imitation), objective, abstract(competitive)
+read 27-28 the game there
