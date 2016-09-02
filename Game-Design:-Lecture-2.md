@@ -130,8 +130,7 @@ Impossible Games:
 - enacted experience: executed, take place, act out, put into practise
 - Dramatism: go for story 
 - Gamism: go for the challenges
-- simulationism: go to high fedelity
-- 
+- simulationism: go to high fedelity  
 
 ## Caillois, R. "Unity of Play: Diversity of Games." Diogenes 5, no. 19 (1957)
 - Pg. 17 important
