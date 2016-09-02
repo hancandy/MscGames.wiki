@@ -27,8 +27,8 @@ Reading notes
 - Cognitive fear: analysis Viceral: sudden nosie (jump scare)
 - huanted house: visceral feelings but reaasuring at reflective level
 - Put cause and linking:  
-  -if unexpected outcome from an action, we tend to blame it  
-  -if expected outcome is not there, assume doing it wrong, so use more strength  
+  - if unexpected outcome from an action, we tend to blame it  
+  - if expected outcome is not there, assume doing it wrong, so use more strength  
 
 
 
