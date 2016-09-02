@@ -20,7 +20,19 @@ Reading notes
   - lack of feedback(knowledge of result) leads to insecurity
   - expectation gives rise to anxiety
   - emotion system is sensitive to states, changes, an improvement is good, even though the starting point is bad
-pg 53 or 72
+- Reflective level
+  -concious, reasoning and decision making, slow. deep,
+  - gives guilt and pride, blame and praise
+- Good product (Viseral), bad interaction(bahavirol) -->is it good?(reflective)
+- Cognitive fear: analysis Viceral: sudden nosie (jump scare)
+- huanted house: visceral feelings but reaasuring at reflective level
+- Put cause and linking:  
+  -if unexpected outcome from an action, we tend to blame it
+  -if expected outcome is not there, assume doing it wrong, so use more strength
+
+
+
+
 
 ## The structural elements of games
 - Mead: influences of aspect of society on human growth and dev.
