@@ -6,6 +6,30 @@ Lecture notes
 
 Reading notes
 ----------------------------
+
+## Game design workshop chp 3
+Players  
+invitiation to play  
+Number of players  
+Roles of players: affect ability, personality  
+- Player interaction patterns  
+	- single player vs game =intra individual :mind + body Extra individual: body to object
+	- multiple individual player vs game  =Aggregate: body to object with another person 
+	- Player vs Player = Inter-individual
+	- Unilateral competition:  two or more vs 1 (competitive in three or more people, one is antagonist)
+	- Multi-lateral: competitive in three or more ppl, no antagonist , directly compete
+	- Cooperative play: two or more players vs game = Intra-group: coop by 2 or more people with mutual goal require interaction
+	- Team cooperation:  Inter-group: competitive 2 or more intra groups, eg basketball
+Persuasive Games
+- games are always subjective
+- player compare game model and their own
+- e.g. game for security check show you in real life that it is unreliable, convince
+- present a new idea of how the world works
+- convince by making arguements disruptivev and strange
+- combine the two world together
+Objectives
+
+
 ## Game design workshop chp 2
 47-69 
 70-106 59 pg
@@ -33,31 +57,9 @@ Reading notes
 	- stories cannot be changed or manipulated by player, ??
 - anlysis as a whole  
 
-## Game design workshop chp 3
-Players  
-invitiation to play  
-Number of players  
-Roles of players: affect ability, personality  
-- Player interaction patterns  
-	- single player vs game =intra individual :mind + body Extra individual: body to object
-	- multiple individual player vs game  =Aggregate: body to object with another person 
-	- Player vs Player = Inter-individual
-	- Unilateral competition:  two or more vs 1 (competitive in three or more people, one is antagonist)
-	- Multi-lateral: competitive in three or more ppl, no antagonist , directly compete
-	- Cooperative play: two or more players vs game = Intra-group: coop by 2 or more people with mutual goal require interaction
-	- Team cooperation:  Inter-group: competitive 2 or more intra groups, eg basketball
-Persuasive Games
-- games are always subjective
-- player compare game model and their own
-- e.g. game for security check show you in real life that it is unreliable, convince
-- present a new idea of how the world works
-- convince by making arguements disruptivev and strange
-- combine the two world together
-Objectives
 
+## Design of everyday things Chp 3
 
-
-## Design of everyday things Chp 2
 - Gulf of evalutaion and execution
 - Goal to world :plan-specify-perform
 - World to goal : pereive, interpret, compare
