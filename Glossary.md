@@ -4,14 +4,14 @@ Delimit: to separate something with something
 Excursion: departure  
 thwarted: prevented  
 Delve: concentrate a lot  
-fallacy: wrong belief
-profound: Very great or intense
-systemic: relating to system as opposite to part.=
-transcend - go beyond
-spectacle: visually impressive
-detrimental: tend to cause harm
-pivotal part:
-rhetoric: on words
+fallacy: wrong belief  
+profound: Very great or intense  
+systemic: relating to system as opposite to part.=  
+transcend - go beyond  
+spectacle: visually impressive  
+detrimental: tend to cause harm  
+pivotal part:  
+rhetoric: on words  
 rampant: 
 elicit:
 ephemeral:
