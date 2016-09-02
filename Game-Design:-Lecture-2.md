@@ -105,16 +105,12 @@ Situating B.U.T.T.O.N
 - Performative and instruemntal style of play is linked
 - If too advanced and difficult, discourage excessive movement, less room
 - Boring without player's motivation
-- Fallibly
-- Egregiously
-- Orthogonal
 - Anti achieements : poke fun at the geam and player
 - Give instrincit motivations
 - Unacheivement = signal not take the game goal seriously, should confront on own terms
 Self-effacing games
 - Ambivalent: feel 2 ways about sth
 Impossible Games:
-- Goading
 - Burtal? Need to think about audience and competitors, being a good companion and having a fun experience, praise the strong
 - Sport: solemnity of achievement production, of result and reccords, and quantifiable outcomec
 - Celebrate imperfection
