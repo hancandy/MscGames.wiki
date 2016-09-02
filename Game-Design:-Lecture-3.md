@@ -34,11 +34,11 @@ Reading notes
 - anlysis as a whole  
 
 ## Game design workshop chp 3
-Players
-invitiation to play
-Number of players
-Roles of players: affect ability, personality
-Player interaction patterns
+Players  
+invitiation to play  
+Number of players  
+Roles of players: affect ability, personality  
+- Player interaction patterns  
 	- single player vs game =intra individual :mind + body Extra individual: body to object
 	- multiple individual player vs game  =Aggregate: body to object with another person 
 	- Player vs Player = Inter-individual
