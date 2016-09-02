@@ -84,19 +84,15 @@ http://gamestudies.org/1101/articles/wilson
 Methods
 - Self effacing games
 - Well played games
-- Social milieu
-- Ecovative conceptual framework
+- - Ecovative conceptual framework
 Game
 - Chao ensues
 - uncompleteness , up for interpretation, poor instructions telling
-- Volorize  
 - Encourage players to bend break and extend rules. Rules that force you to cheat
 Situating B.U.T.T.O.N
 - HCI
-- Ubiquitious
 - Pervasive game : augmented reality, location aware and exertion game, where real world games are augmented with computing functionality, or brought back from comp to real world
 - Head up games- not look at screen, Save the safe- belt (examples)
-- Attitudinally
 - Ex. sunmouse,2 player guide 1 mouse, chicanery: hold botton longest win
 - Out in the living room, not screen: DDR, wii sport, kinect
 - Focus is on the player as the game
@@ -114,7 +110,6 @@ Impossible Games:
 - Burtal? Need to think about audience and competitors, being a good companion and having a fun experience, praise the strong
 - Sport: solemnity of achievement production, of result and reccords, and quantifiable outcomec
 - Celebrate imperfection
-- Well played game
 - Wwell played game: exp and ecpression on excellence not measurable by results but played, interpreted together. Together or nothing
 ## Stenros and Waern. Games as activity: Correcting the digital fallacy. Videogame Studies pp. 11
 
