@@ -17,11 +17,23 @@ Reading notes
 - outcome does not mean goal, if can predict outcome, players might giveup  
 - engaging the player  
   - challenge  
+	  - not too easy not too hard
   - paly
+	  - play is not the same as game, seiruos game is not paly?
   - premise
+	  - background, 
   - character
+  - story
   - dramatic elements
+- what is a puzzle p57
+	- a toy or other contrivance designed to amuse by presenting difficulties to be solved by ingenuity or patient effort
+	- a simple task with a bad user interface
+	- Argument: since puzzle has little to do with mechanics, has low replay value,it's not game
+	- Toys have no goal
+	- stories cannot be changed or manipulated by player, ??
+- anlysis as a whole  
 
+## Design of everyday things Chp 2
 
 
 ## Design of everyday things Chp 2
