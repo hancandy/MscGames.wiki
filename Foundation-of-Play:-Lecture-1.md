@@ -16,8 +16,6 @@ Game definition
 Reading notes
 -------------------------------
 ### [Defining Digital Games](https://github.com/hancandy/MscGames/blob/master/Readings/Foundation%20of%20Play/Lecture%201/Salen%20%20Zimmerman%20-%20Defining%20Digital%20Games.pdf)
-- Endeavor: action, quest, attempt,mission
-- Typological approach
 - Ends: contest to cheive an object =win
 - Means: equipmetn and procedural rules to win
 - Formal games ends: endpoint as goal; means: agreed upon rules and material to win
@@ -40,6 +38,7 @@ Reading notes
     - Control system(activity), voluntary, contest between powers(coflict), disequilibrial outcome: different than the start
 - Book
     - System, players, artificial,conflict,rules,quantifiable outcome
+
 ## Video games and the classic model 
 - Make a definition: test if it's too braod or too narrow, and assume what is and what is not game
 - Borderline games:
