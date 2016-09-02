@@ -76,4 +76,9 @@ Reading notes
     - Same game or similar game can have different experience
     - Pervasive games has more than 1 location,location bsed game,live action role playing game, mix in with realitty
 
-## Caillois, R. "Unity of Play: Diversity of Games." Diogenes 5, no. 19 (1957)
+## Defining Digital Games
+immediate but narrow interactivity
+information manipulation
+automated complex system
+neetwork communication
+intergration
