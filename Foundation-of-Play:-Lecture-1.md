@@ -77,8 +77,8 @@ Reading notes
     - Pervasive games has more than 1 location,location bsed game,live action role playing game, mix in with realitty
 
 ## Defining Digital Games
-immediate but narrow interactivity
-information manipulation
-automated complex system
-neetwork communication
-intergration
+immediate but narrow interactivity  
+information manipulation  
+automated complex system  
+neetwork communication  
+intergration  
