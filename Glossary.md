@@ -30,6 +30,9 @@ Fallibly
 Egregiously  
 Orthogonal  
 Goading  
-Social milieu  
-Ubiquitious
-Attitudinally
+Social milieu   
+Ubiquitious  
+Attitudinally  
+Endeavor: action, quest, attempt,mission
+Typological approach
+Against adversaries
