@@ -1,4 +1,2 @@
-Welcome to the MscGames wiki!
-
-- dude
-- sweet
+# Welcome to the MscGames wiki!
+Edited with SimpleMDE
