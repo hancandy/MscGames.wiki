@@ -1,14 +1,12 @@
-What is game design?
-------------------------------
-
+# What is game design?
 [Readings](https://github.com/hancandy/MscGames/tree/master/Readings/Game Design/Lecture 1)
 
-Lecture notes
-------------------------------
+# Lecture notes
 Game exercise:
 - Digital or analog 
 - 1 small focused game, test
 - Course Database/ LearnIT
+
 Similar scale:
 Laza knightz	
 Capsule
@@ -28,16 +26,20 @@ Gameplay Designers : system, scripting, numbers
 Level designers/ UI designers : user experience, space, map
 Narrative designers: story
 Project manager
+
 How people design their own games:
 - Players break your game, play it other than the way you intended
 - Relating to: context, players, being bored, self limited
+
 Game design is a craft
 - Observe people's playing pattern, style, reasons
+
 Design, abstracting uses:
 - Efficient and emotionally appealing(pleasurable), not just cramping everything in
 - One button for every single task
 - E.g. Car: most importantly, drive and other major function prioritise
 - Say Pleasurable instead of fun, be specific
+
 What do designers do:
 - Knowledge of : playground, board game, toys, computer games
 - Keep a design diary
@@ -45,21 +47,26 @@ What do designers do:
 - Play with others and discuss it
 - Look at other's process
 - Go to classes that challenges you
+
 Design something to be experienced by someone: systems, stories , have someone paly it
 - What is the experience? Relax? Speed? Stress?
 - Occasion? Multitasking? Punishing?
 - Like architecture: people in a space, design for the occasion and the interactions
 - Building place people, space for people
+
 Game is about players
 Making rules and need to sell the rule, make it engaging
 Drinking game: fun to lose, get drunk in a way player likes,
+
 Game choices: 
 - there shouldn't be one clearly better than other choices, if so that choice should be hard to achieve, but in a matter of context, it can be broken. E.g you need to be the first to go, it's obviously a better choice, but you need to race or fight to get that choice.
 - Informed choice: know why they are doing it
+
 Games language:
 about noun
 Affected by adjective
 Interact with verbs
 Need to do more verb! E.g. shoot, explore are most popular but sims make people "defecate" which is a special "verb", so think of other verbs! Other human activities. 
+
 Game: 
 Communicate the game experience in a game in one minute, without words.
