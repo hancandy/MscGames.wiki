@@ -17,3 +17,24 @@
 - Dramatism: go for story 
 - Gamism: go for the challenges
 - simulationism: go to high fedelity
+- Play : a need for relaxation. 
+  - Oppsit: some think it is a need to dominate, one sided, wish fulfillment
+  - Old direction: serves sth that is not game, biological purpose
+  - Focus on: game in itself, what it means for the player
+  -Totality, irrational, is a social function
+  - Study the imagination
+  - Language is a play, myth is play, rituals, law....
+  - opposite of seriousness, but this is not useful to tell what game is 
+  - Play is not foolish, we should not reduce play to other words
+  - Connection of play to beaut
+  - Discuss play and culture, so concerning not primitive play, but social manifestation
+  - Play has to be voluntary, otherwise not game (forced by instinct is not a valid arguemnt)
+  - Not a task, leisure activity, 
+  - Not real life: time (leisure) and space (playground)
+  - pg. 5 (9 in book) don't understand
+  - Order is needed pg 10
+  - Tense -> do something to release the tension
+  - Order-> fairness -> cheating spoils the game
+  - fear for punishment, dare not enter the game, but should say it is not allowed
+  - Spoil-sports: apostates, heretics, innovators, prophets, concientious object = outlaw, revolutionary or the cabblist or member of a secret socirty
+  
