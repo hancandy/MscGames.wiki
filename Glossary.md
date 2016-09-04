@@ -1,4 +1,7 @@
-Milieu: environment  
+primordial:existing at or from the beginning of time; primeval.
+Antithesis:a person or thing that is the direct opposite of someone or something else.
+manifestation: an event, action, or object that clearly shows or embodies something abstract or theoretical.
+  Milieu: environment  
 Semantic:  
 Delimit: to separate something with something  
 Excursion: departure  
