@@ -1,10 +1,7 @@
-Play
-------------------------------
-
+# Play
 [Readings](https://github.com/hancandy/MscGames/tree/master/Readings/Game Design/Lecture 2)
 
-Lecture notes
--------------------------
+# Lecture notes
 - Who is at the core of experience, and ensure it's good. Who is important?
 - You don't make stuff, it ends there
 - Instead of make games--->make people play
@@ -76,19 +73,21 @@ Lecture notes
         - Relations between sport and games
         - \setting audience\
 
-Reading notes
--------------------------
+# Reading notes
 ### [Brutally Unfair Tactics Totally OK Now: On Self-Effacing Games and Unachievements](https://github.com/hancandy/MscGames/blob/master/Readings/Game%20Design/Lecture%202/Wilson.%20Brutally%20Unfair%20Tactics%20Totally%20OK%20Now.pdf)
 http://gamestudies.org/1101/articles/wilson
 - Broken games -> self motivated and collaborative form of play, less of system, more on mood settings
+
 Methods
 - Self effacing games
 - Well played games
 - - Ecovative conceptual framework
+
 Game
 - Chao ensues
 - uncompleteness , up for interpretation, poor instructions telling
 - Encourage players to bend break and extend rules. Rules that force you to cheat
+
 Situating B.U.T.T.O.N
 - HCI
 - Pervasive game : augmented reality, location aware and exertion game, where real world games are augmented with computing functionality, or brought back from comp to real world
@@ -104,15 +103,17 @@ Situating B.U.T.T.O.N
 - Anti achieements : poke fun at the geam and player
 - Give instrincit motivations
 - Unacheivement = signal not take the game goal seriously, should confront on own terms
+
 Self-effacing games
 - Ambivalent: feel 2 ways about sth
+
 Impossible Games:
 - Burtal? Need to think about audience and competitors, being a good companion and having a fun experience, praise the strong
 - Sport: solemnity of achievement production, of result and reccords, and quantifiable outcomec
 - Celebrate imperfection
 - Wwell played game: exp and ecpression on excellence not measurable by results but played, interpreted together. Together or nothing
-## Stenros and Waern. Games as activity: Correcting the digital fallacy. Videogame Studies pp. 11
 
+## Stenros and Waern. Games as activity: Correcting the digital fallacy. Videogame Studies pp. 11
 - Game is second order design: choice of observation weights. If scholars play the game: tints objectivity;if observe: secondhand information
 - Digital fallacy:
   - It's more than just system
