@@ -7,29 +7,6 @@ Lecture notes
 Reading notes
 ----------------------------
 
-## Game design workshop chp 3
-Players  
-invitiation to play  
-Number of players  
-Roles of players: affect ability, personality  
-- Player interaction patterns  
-	- single player vs game =intra individual :mind + body Extra individual: body to object
-	- multiple individual player vs game  =Aggregate: body to object with another person 
-	- Player vs Player = Inter-individual
-	- Unilateral competition:  two or more vs 1 (competitive in three or more people, one is antagonist)
-	- Multi-lateral: competitive in three or more ppl, no antagonist , directly compete
-	- Cooperative play: two or more players vs game = Intra-group: coop by 2 or more people with mutual goal require interaction
-	- Team cooperation:  Inter-group: competitive 2 or more intra groups, eg basketball
-Persuasive Games
-- games are always subjective
-- player compare game model and their own
-- e.g. game for security check show you in real life that it is unreliable, convince
-- present a new idea of how the world works
-- convince by making arguements disruptivev and strange
-- combine the two world together
-Objectives
-
-
 ## Game design workshop chp 2
 47-69 
 70-106 59 pg
@@ -56,6 +33,103 @@ Objectives
 	- Toys have no goal
 	- stories cannot be changed or manipulated by player, ??
 - anlysis as a whole  
+
+## Game design workshop chp 3
+Players  
+invitiation to play  
+Number of players  
+Roles of players: affect ability, personality  
+Player interaction patterns  
+	- single player vs game =intra individual :mind + body Extra individual: body to object
+	- multiple individual player vs game  =Aggregate: body to object with another person 
+	- Player vs Player = Inter-individual
+	- Unilateral competition:  two or more vs 1 (competitive in three or more people, one is antagonist)
+	- Multi-lateral: competitive in three or more ppl, no antagonist , directly compete
+	- Cooperative play: two or more players vs game = Intra-group: coop by 2 or more people with mutual goal require interaction
+	- Team cooperation:  Inter-group: competitive 2 or more intra groups, eg basketball  
+Persuasive Games
+	- games are always subjective
+	- player compare game model and their own
+	- e.g. game for security check show you in real life that it is unreliable, convince
+	- present a new idea of how the world works
+	- convince by making arguements disruptivev and strange
+	- combine the two world together
+Objectives
+
+- Capture: quake, warcraft
+- Chase
+- Alignment :tetris, bejeweled
+- Race
+- Rescue or Escape: prine of persia, mario
+- Forbidden act: don't laugh, don't break sth
+- Construction: SimCity
+- Exploration: Zelda	
+- Solution: solve problem or puzzle
+- Outwit: use knowleddge to defend other playres
+Procedures: method to acheive goals, affected by physical constrains, e,g controller, screen
+Rules: 
+- to restrict action for example for balancing game
+- Give effect or outcome, if yes, than go to level 2
+Resources: should be scarce and has utlity
+- Lives
+- Units no. of chess, currency??
+- Health
+- Currency (money)
+- Actions (no. of moves)
+- Powerups
+- Inventory
+- Special terrain : contain valuables
+- Time
+
+Conflict
+- Obstacles
+- Opponent
+- Dilemmas: do A or B?
+Boundraies: affect rules, gameplay, strategy, 
+- Alternate reality game (ARG): going to real life payphones to play
+Outcome
+- If winning -> system define game is over
+
+## Game design workshop chp 5
+Objects
+- Basic building block
+- Pieces, concept, players, areas, terrain
+- Properties of object define system
+- Object behaviors: add choice and lessen preditability
+- Relationship of objects poker:fixed, chess:changes, sims: relationship of sims and object depend on needs-
+System dynamics
+- When element change, the relationship changes
+- Second order problem: when designing a game, cannot determine exactly how the rules will play out , we have to craft a possible space as best as we can and play test it 
+- Decoding the game "Set" unread 132-133
+- TicTacToe - limited possible outcome, can learn optimal moves
+- Chess - vast number of possible outcome, changing in relationship
+Economies
+- Is price set by market force or game system?
+- Simple barter, complex barter
+- Simple market, complex market: ultima
+- Mataeconomy: happens outside of game
+- Can get players to interact with each other
+Emergent system
+- Simple rules, let it grow and run itself instead of programming all, forming complex behavior
+- Rules of interaction change depending on character status
+Interacting with system
+- More info- more knowledge, strategy and calculation
+- Less info- guess, bluff
+Control
+- Of euipment
+- Indirect control: rollercoaster tycoon
+- Repetitive, if hard or not enjoyable, player might stop
+- More or less control, tight or loose
+Feedback
+- Direct relationship between Output of an interaction and a change to another system element
+- Reinforcing: player might keep winning ->loop
+- Balancing: counteract the effects of change, keeps one player from being too strong
+Interview on sims 150-154
+Turning Game system	
+- Complete internally -> fair-> gives all players an equal chance
+- After that, test if it's fun and challenging
+156-162  16
+
 
 
 ## Design of everyday things Chp 3
