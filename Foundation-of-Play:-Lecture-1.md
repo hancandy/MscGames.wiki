@@ -1,7 +1,6 @@
 [Readings](https://github.com/hancandy/MscGames/tree/master/Readings/Foundation of Play/Lecture 1)
 
-Lecture notes
-------------------------------
+# Lecture notes
 Game definition
 - Can it tell what it is, and what it is not
 - Avoid interperable words
@@ -13,8 +12,7 @@ Game definition
 - Lusory
 - Complexity, revisit the definition you disagree the most
 
-Reading notes
--------------------------------
+# Reading notes
 ### [Defining Digital Games](https://github.com/hancandy/MscGames/blob/master/Readings/Foundation%20of%20Play/Lecture%201/Salen%20%20Zimmerman%20-%20Defining%20Digital%20Games.pdf)
 - Ends: contest to cheive an object =win
 - Means: equipmetn and procedural rules to win
