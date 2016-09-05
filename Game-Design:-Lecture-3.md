@@ -38,6 +38,11 @@
   - when people don't get the signifiers or use it another way, you observe the affordance 
 - bankers: is their job a game?
 - Player repertoire -< how things should be , close to the concept of affordance
+- Constraints
+  - Physical: e.g. doll should not be turned around for teddy bears
+  - Logical: how to hold a tennis rack, it make sense to hold the thinner end
+  - Cultural: dolls are sexless, no nipples and pubic hair? can't do sexual markings in toys
+  - 
 
 
 # Reading notes
