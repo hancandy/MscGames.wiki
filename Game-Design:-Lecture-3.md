@@ -42,7 +42,41 @@
   - Physical: e.g. doll should not be turned around for teddy bears
   - Logical: how to hold a tennis rack, it make sense to hold the thinner end
   - Cultural: dolls are sexless, no nipples and pubic hair? can't do sexual markings in toys
+  - Toys : no nosie of games: rules, challenge, more generative than prescriptive 
+  - it is good to build he toy first, then add the rules on top of it
+  - identify core playful experience first
+- Avedon
+  - purpose->procedures(mechanics)->rules->number of players->roles->participant interaction patterns (challenges)->results
+  - procedures= what can they do, what can't they do
+  - interaction patterns is structure of procedures
+  - Rules:
+    - Structures and frame for play is the main focus on studying rules
+    - instructions of how to play
+    - Definitions and instructions that have to be accepted by players (Rollings and Adams)
+    - Rules create a state machine with a game tree of possibilities (Jesper Juul)
+    - Rollings and Adams: rules define
+      - Semiotics of the game
+      - gameplay
+      - sequence of play\goals and the victory/lose condition
+      - termination condition
+      - metarules
+    - Is gravity a rule?
+      - IRL: found rules, we can't change it 
+      - Video games: it depends
+      - rules are designed constraints
+  - Game mechanics: 
+    - various actions, behaviors and control mechanisms afforded to the plater within a game context
+    - rule-based system/simulations that facilitate and encourage user to explore and learn of possibility space thorough feedback
+    - rules-based method for player agency in the game world, designed for overcoming challenges in non-trivial ways
+    - verb, design to perform action
+    - rules doesn't define mechanics, but they are linked, when you design rules(gravity) you also design mechanics (jumping)
+  - Challenges:
+    - actions that requires an effort to accomplish, not all are rule based, use mechanics to overcome challenges
+  - Game idea-> Rules->Challenges->Game mechanics 
+  - Challenges and game mechanics are in a bracket
+  - The framework is essential grammar,to formalize the way you think, to not make the same errors again and again
   - 
+
 
 
 # Reading notes
