@@ -9,5 +9,5 @@
 - "this is how we play the game"
 - Shew = old-fashioned spelling of show.
 
-## [Structural elements of games]https://github.com/hancandy/MscGames/wiki/Game-Design:-Lecture-3#the-structural-elements-of-games)
+## [Structural elements of games](https://github.com/hancandy/MscGames/wiki/Game-Design:-Lecture-3#the-structural-elements-of-games)
 Refer to lecture 3
