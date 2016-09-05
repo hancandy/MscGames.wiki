@@ -81,6 +81,33 @@
 
 
 # Reading notes
+## Game design workshop chp 2
+47-69 
+70-106 59 pg
+132-166 34pg
+
+- procedure: action that the rules allow us to take  
+- recources: items made valuable by scarcity and utlity  
+- boundaries: like in ??? phyisical setup homo ludens: magical circle  
+- outcome does not mean goal, if can predict outcome, players might giveup  
+- engaging the player  
+  - challenge  
+	  - not too easy not too hard
+  - paly
+	  - play is not the same as game, seiruos game is not paly?
+  - premise
+	  - background, 
+  - character
+  - story
+  - dramatic elements
+- what is a puzzle p57
+	- a toy or other contrivance designed to amuse by presenting difficulties to be solved by ingenuity or patient effort
+	- a simple task with a bad user interface
+	- Argument: since puzzle has little to do with mechanics, has low replay value,it's not game
+	- Toys have no goal
+	- stories cannot be changed or manipulated by player, ??
+- anlysis as a whole 
+
 ## Game design workshop chp 3
 Players  
 invitiation to play  
@@ -142,54 +169,6 @@ Boundraies: affect rules, gameplay, strategy,
 - Alternate reality game (ARG): going to real life payphones to play
 Outcome
 - If winning -> system define game is over
-
-## Game design workshop chp 5
-Objects
-- Basic building block
-- Pieces, concept, players, areas, terrain
-- Properties of object define system
-- Object behaviors: add choice and lessen preditability
-- Relationship of objects poker:fixed, chess:changes, sims: relationship of sims and object depend on needs-
-
-System dynamics
-- When element change, the relationship changes
-- Second order problem: when designing a game, cannot determine exactly how the rules will play out , we have to craft a possible space as best as we can and play test it 
-- Decoding the game "Set" unread 132-133
-- TicTacToe - limited possible outcome, can learn optimal moves
-- Chess - vast number of possible outcome, changing in relationship
-
-Economies
-- Is price set by market force or game system?
-- Simple barter, complex barter
-- Simple market, complex market: ultima
-- Mataeconomy: happens outside of game
-- Can get players to interact with each other
-
-Emergent system
-- Simple rules, let it grow and run itself instead of programming all, forming complex behavior
-- Rules of interaction change depending on character status
-
-Interacting with system
-- More info- more knowledge, strategy and calculation
-- Less info- guess, bluff
-
-Control
-- Of euipment
-- Indirect control: rollercoaster tycoon
-- Repetitive, if hard or not enjoyable, player might stop
-- More or less control, tight or loose
-
-Feedback
-- Direct relationship between Output of an interaction and a change to another system element
-- Reinforcing: player might keep winning ->loop
-- Balancing: counteract the effects of change, keeps one player from being too strong
-
-Interview on sims 150-154
-
-Turning Game system 
-- Complete internally -> fair-> gives all players an equal chance
-- After that, test if it's fun and challenging
-156-162  16
 
 ## Game design workshop chp 5
 Objects
