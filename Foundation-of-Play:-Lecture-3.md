@@ -45,6 +45,71 @@ Refer to lecture 3
 - fantasy contains truth
   
 ## The definition of Play - Callios
+- Game of chance: people who do it professionally are not playing
+- voluntary, and free to leave
+- games can be stopped, it has time frame - exist in a time space
+- cheating: at least the cheater pretend to respect the rule and make use of other's loyalty, therefore he doesn't destroy the game
+- If outcome is predicted, players will give up playing
+- Many games do not imply rule: doll <--play? pg4
+- chess is played for real: no need for as if or make believe
+- game is ruled or make believe, it is not ruled, it is not make believe, but one of them
+- Summary: game is free, separate and uncertain, unproductive, governed by rules, make believe
+
+## The Classification of games - Callios
+- games of skill
+- parlor game : playing in stadium is meaningless
+- games can be played without implements of accessories
+- Game of chances like lotto: the players do nothing, just wait for the outcome
+- Competitive games: Boxer work as hard as they can to win
+- Agon (pg 7, 8)
+  - football, billiard, chess
+  - competitive 
+  - equal chances
+  - need skills, attention, and desire to win
+  - need to negate the imbalances, unfairness
+  - duel, tournament, courtly war - also apply
+  - personal activity
+  - unknown to animals: no concept of limits or rules (there is some form of agreement, but not rules)
+- Alea
+  - lottery, roulette
+  - dice, base on a decision independent of the player
+  - no control over the outcome
+  - winning is fate
+  - player is passive, wait for outcome
+  - fairness lies in the risk involved to be equal
+  - no work, patience, experience and qualifications, training
+  - he depends everything except himself
+  - peculiarly human
+- Mimicry
+  - Pirate
+  - presuppose temporary acceptance, imaginary universe
+  - believe he is someone buy himself
+  - like in insects, but the mask is part of body for insects
+  - children games: imitate adults
+  - might not be trying to convince it is real
+  - competitive mimicry lies in the audience
+  - spectator must not challenge the masks
+- illinx
+  - bungee jump, amusement park,
+  - e.g. high speed or vertigo, dizzy, nausea, pleasurable torture
+  - vertigo = sudden panic
+  - momentarily destroy stability of perception -> invoke panic
+  - sought for own sake
+  - e.g. dog catching his tail, running until exhausted, birds pretend to drop dead but fly at the last moment to attract female
+- can be combination of alea and agon
+- Piadia  uncontrolled fantasy, primary power of improvisation and joy
+- Ludus: requires effort, patience, skills or ingenuity
+- the above two term relationship? pg 13
+- pg13 - 14 dont understand
+- play with pain, enjoy being able to control it? or other people's pain?
+- ludus proper =?? luck + skills 
+- ludus = conflict with obstacles, not with competitors , e.g yoyo
+- no connection between ludus and ilinx
+- ludus = calculation and contrivance, the primitive desire to find diversion and amusement in arbitrary, perpetually recurrent obstacle 
+- wtf in page 16 and 17
+- pg 18 good visualization : ludus is more with obstacle, while paidia is more about pure joy
+
+- 
 
 ## Homo ludens - Huizinga
 - Play : a need for relaxation. 
