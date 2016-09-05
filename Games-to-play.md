@@ -7,4 +7,8 @@ Game similar to Game design course
 - Capsule
 - Howling dogs
 - Canabalt
-- reigns 
+- 
+
+Others:
+- Paper please
+- lost in blue
