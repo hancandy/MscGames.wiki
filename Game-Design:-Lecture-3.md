@@ -37,8 +37,9 @@
   - or perceived affordance: action possibilities readily perceived by an actor
   - when people don't get the signifiers or use it another way, you observe the affordance 
 - bankers: is their job a game?
-- 
-- 
+- Player repertoire -< how things should be , close to the concept of affordance
+
+
 # Reading notes
 ## Game design workshop chp 3
 Players  
