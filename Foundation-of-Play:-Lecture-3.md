@@ -132,3 +132,46 @@ Refer to lecture 3
 - Order-> fairness -> cheating spoils the game
 - fear for punishment, dare not enter the game, but should say it is not allowed
 - Spoil-sports: apostates, heretics, innovators, prophets, concientious object = outlaw, revolutionary or the cabblist or member of a secret socirty
+
+## Play and Ambiguity - 
+- mind or subjective play: dreams, metaphors
+- solitary play: hobby, collections
+- Playful behavior: playing tricks
+- Informal social play: joking, travel, 
+- Vicarious audience play: tv, film
+- performance play: piano
+- Celebrations and festivals: birthday, christmas
+- contest: gambling, pool
+- Risky or deep play: kayak, windsurfing, sky jumping
+- Scholars view point
+  - Biologist, psychologist view: play is adaptive, contribute to growth, developement and socialization
+  - Communication theorists: metacommunication beyond language
+  - Sociologist: imperial social system typically manioukatedd by those with powewr for thier own benefit
+  - MathematicianL war ganes, games of chances
+  - Anthropologists: relatioinship between ritual and play as found in festivals
+  - Folkorists: interst in game and play tradition
+  - Art literature: focus on play as a spur to creativity
+  - Mythology: the sphere of the gods
+  - Physical scientist: indeterminacy or chaos of basic matter
+  - psychiatry: play offers a way to diagnose and provide therapy for the inner conflicts of younf and old patients
+  - Leisure sciences, play is about qualities of personal experience, e.g. intrinic motivation, fun, relaxation, escape
+- Rhetoric: persuasiveness, interllectual odor : definition pg. 5
+  - Play as progress pg5
+    - children play, develope through play
+  - Play as fate
+    - gambling, games of chance
+    - decided by god, not by ourselves except skill in using magic
+    - contradicts with that game is free choice
+  - Play as power:
+    - sports, athletics, contests
+    - community identity
+    - use of play as the representation of conflict and as a way to fortify the status of those who control the players
+    - anathema to modern progress and leisure oreinted play thoery
+  - Play as identity:
+    - festivals
+    - confirm maintain or advance power and identity of community of players
+  - Play as the imaginary:
+    - playful improvisation, creativity
+  - Play as frivolous
+    - idle or foolish
+- pg.7
