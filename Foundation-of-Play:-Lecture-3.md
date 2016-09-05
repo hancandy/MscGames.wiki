@@ -177,3 +177,31 @@ Refer to lecture 3
 - Definition concerned:
   - 1. intrinsic play functions, pointing to player's game related motivates for playing
   - 2. extrinsic: function they are supposed to serve in the larger culture
+
+## Introduction to ludology - chp 10 simulation versus narrative
+- games as extension of narrative and drama limiting ->simulation
+- Ludology: study games in general , videogames in particular, 
+  - games are not held together by a narrative structure
+- simulations were used by scientist to predict complicated system
+- simulation can let player to modify behavior of system. 
+- playing and watching is different experience 
+- Advergame:
+  - downloadable or web-based game created solely for product placement
+  - yes it gives a message on the product, but main purpose is to entertain
+  - tool for persuation
+- Games are not isolated experiences, have many iterations
+- Games hae rules
+- play many times it is nver fixed
+- interactive narrative is the goal for new media
+  - problem: pretend to give freedom but maintain narrative coherence
+  - If games have rules that can be manipulated, accepted, rejeted and even contested
+- Paidia: children, early play
+  - Simcity: leave the players to decide goal
+- Ludus: social rules, closed product that can only be explored within rules defined]
+- 3 Levels
+  - 1. share with narrative: representation and events
+  - 2. manipulation rule : possible to be gay in Sims, can shoot prostitute in GTA, but they are not goals, just possibility
+  - 3. Goal rule: what the player must do to win
+  - 4. Metarules: a rule that states how rules can be changed: mods, opensource, it is the author's decision to make it available, so it's not death of author
+- Simulations are alternative, not replacement, different (not better) way to see the world
+  - narrative =past, drama=present, simulation=future, what may happen, assume change is possible
