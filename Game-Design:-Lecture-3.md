@@ -1,8 +1,44 @@
 [Readings](https://github.com/hancandy/MscGames/tree/master/Readings/Game Design/Lecture 3)
 
 # Lecture notes
-(fill in here)
-
+- lost in blue https://www.youtube.com/watch?v=ALQoljwFxFk
+- https://en.wikipedia.org/wiki/Lost_in_Blue
+- Need vocabulary to phase ideas
+- Not only need to play games, but also need to play toy
+- Toy is the core, in the beginning of play activity, first we have toy, then we have games
+- Primary objects we play, simple but complicated
+- analyse toy, how it works, buy more toys
+- Toy: object that affords play
+- Intension in design
+- What is not a toy
+- Context: in some case it is not a toy but yes in others
+- gateway for imagination, ideology plus indoctrination(doesn't let you question or criticize those beliefs) = education?
+- paly activity needs mediation technology (a tool for play, no other intension for other use)
+- play is socially recognised activity, have to see it
+- Body as a toy, ilinx : senses, e.g. tac, sex, 
+- Playfulness-> Attitude of play ->make everything into toy
+- we are playful but not all the time, but most of the time
+-Toy facilitate play, and its pleasures 
+- Spil: structured , rules, quantified outcomes, implies skills, i can see if you are good at sth, externally quantifiable
+- Leg embodied pleasure: not productive not serious (in a not quantifiable way)
+- Games allow user to move from leg to spil
+- See it as a spectrum instead, to which extent
+- Children play is a special topic, when we grow up we go from leg to spil 
+- Play well: not the skill in the activity , actually the approach
+- lego wants to make player determine his own goal, but in many case it's somewhere in between, and with instructions and such it is more like spil
+- imagination allows player to move activity from spil to leg
+- Bridge can be racist: mosus robbin? bridge is too tall for public transportation, so only rich people can come
+- game can have consequences 
+- Signifiers : design elements that cue users to act, but also involve them emotionally
+  - deisgn decision to faciliate a particular purpose, make people do certain things, e.g. teddy is soft, so it's designed to make people want to hug. e.g. big arrow in a game.
+  - problem: not everything is by design, yet we are only talking about the things by design. 
+  - e.g. Teddy bear used as throwing or kicking 
+- Affordances
+  - or perceived affordance: action possibilities readily perceived by an actor
+  - when people don't get the signifiers or use it another way, you observe the affordance 
+- bankers: is their job a game?
+- 
+- 
 # Reading notes
 ## Game design workshop chp 3
 Players  
