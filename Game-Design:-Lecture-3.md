@@ -75,7 +75,8 @@
   - Game idea-> Rules->Challenges->Game mechanics 
   - Challenges and game mechanics are in a bracket
   - The framework is essential grammar,to formalize the way you think, to not make the same errors again and again
-  - 
+  
+  
 
 
 
