@@ -174,4 +174,6 @@ Refer to lecture 3
     - playful improvisation, creativity
   - Play as frivolous
     - idle or foolish
-- pg.7
+- Definition concerned:
+  - 1. intrinsic play functions, pointing to player's game related motivates for playing
+  - 2. extrinsic: function they are supposed to serve in the larger culture
