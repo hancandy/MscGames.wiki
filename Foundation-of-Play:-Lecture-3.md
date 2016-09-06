@@ -184,7 +184,15 @@ Refer to lecture 3
 - games are simpler than reality
 - chearer scknoledge the rules, nijhilist denounces them as absurb and meaningless
 - game is uncertain
-- 
+- fairness: ilnix and mimicry -> little to do with fairness
+- paidia is joy of improvisation
+- the more names and category you can give, the closer it is to ludus
+- wish to overcome obstacle
+- mimicry: make something into something else
+- 2nd order
+  - for player it is agon
+  - for audience, it is partly agon partly mimicry, feel like part of the team
+
 ## Homo ludens - Huizinga (cultural history)
 - Play : a need for relaxation. 
 - Oppsit: some think it is a need to dominate, one sided, wish fulfillment
