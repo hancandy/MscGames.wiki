@@ -130,4 +130,45 @@
   - understand rule doesn't mean understand the event, playfulness
   - game rules vd rule of gaming
   - 
-  - 
+
+## performance play
+- play vs ritual: play is looser, permissive, flexible, can be not entirely real or serious
+- two types of pla:
+  - accept rules beforehand, or
+  - god can change the rules any time
+- Game is about rules
+  - but sometimes playing is anti-structural, with the main fun being how one can get around the rules or subvert them
+- Both child play and adult play involve exploration, learning, and risk with a payoff, voluntary
+- In deep play, the risks to the player outweigh the potential rewards.
+- 7 ways to appraoch play:
+  - structure: A coherent sequence ofplay acts forms a game
+  - process: changes.
+  - experience: feelings and moods of the players and the observers - affect gameplay
+  - function: t purposes do play acts serve, affect learning? use of game
+  - evolutionary: animal/ human play, child/adult play
+  - ideology: political, social, and personal values. know or not? same for all ppl invovled?how to express and negotiate
+  - Frame: when play begins, is taking place, and is over
+- both expresses and drives social life
+- Observer: referee or judge, or a fan
+- show off skills,
+- Finite game: moves towards resolution ; infinite game: keep on playing
+- flow" means not only to do what everyone else is doing, but to merge with whatever activity one is engaged in : concious or unconcious
+  - while player is in the game: it's about the actions and task. outside of it, it can have deep meaning
+  - transitional objects"- parts ofthe body-person that belong solely neither to the mother nor to the baby, later baby transit to other objects like thumb
+    - in the process,everything becomes sth else
+- Ethologists
+  - locomotor (running, jumping, tumbling, etc.)
+  - object (playing with things)
+  - social (chasing, play-fighting,etc.)
+  - playing happen when there is sufficient metabolic energy, low stress, a need for stimulation, and the intelligence to support complex sequences of somewhat improvised behavior
+- Fuctions of play
+  - education
+  - relief of stress
+  - info about environment
+  - find place in hierarchy
+  - muscular exercise
+- uncertainty theory. very lost
+- deep play =dangerous?
+- Dark play involves fantasy, risk, luck, daring, invention, and deception. non-knowing player
+- 
+- 
