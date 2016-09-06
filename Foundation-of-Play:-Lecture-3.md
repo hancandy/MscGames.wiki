@@ -1,5 +1,53 @@
 # Lecture notes
-
+- why old theories
+  - foundations of  foundation
+  - canonica, oft-quoted, influential: point of consensus
+  - historical value
+  - exemplary arguments ->some arguments we will want to make
+  - variety of approaches
+- Description, definition, classification
+- Similarity of games: digital? social? strategy? functions: making people stay and see ad?
+- Weird games: chess boxing: chess -> boxing ->chess
+- Major theorists: 
+  - callios =anthropology
+  - wittgenstein = language
+  - avedon = sociology
+  - sutton-smith = anthropology
+  - huizinga= cultural history
+    - we are homo ludens (homo sapiens, faber, ludens) , evolutionary stage?
+    - play is significant, even formative cultual phenomenon
+    - humans and animals both  play as a part of individual life and social order (alpha vs omega)
+    - Core Q: paly does not seem to be essential of the s. urvival of individual, but couold it benecessary for the developemtn of society
+    - What is play? mutual depend spheres : physiology(use your brain) , social , psychology
+    - in between status: instinct-> <-mind/will
+    - traditional perspective on play:
+    - play stems from
+      - outlet of surplus energy: kids?
+      - imitative instinct: imitate parents, play to learn
+      - need for relax: 
+      - faulty basic assumption: look for reason, play for player sake, enjoyable, fun
+      - impossible to analyze : ?
+      - he wants to have a total solution
+    - how to do it? look at language and meaning
+    - can you understand the play and obsesrve, without understanding the game and the rule
+    - cultured is based in play, is primary focus like language, 
+      - myth, thins happen now and things happen before, explain world throuogh god
+      - ritual: perform ation in this world with believe it changes sth in another wordl. e,g, eating bead and wine = jesus blood and fleash. you believe and re inform the religion, imagine sth that can't be touched, we can do sth we can control, to have influence on that st. 
+      - maybe all the elements work together
+      - on sesriousness: play is not serious
+      - game is not good, evil, truth, falsehood, moral, materiality, folly. wisdom -> it's sth in between
+      - play: limit it to social manifestation of play, not animal, not kid -> goal is to identify main characheristics of play
+        - voluntary: neer a task, leisure--> freedom
+        - not real magic circle=outside of your life
+        - third char: game has to stop at some point, otherwise it will be sth else
+          - but of course game has influence outside the game, it can't be just in magic circle
+        - the world becomes sth different when you play. Game establishs order, so to create perfect
+        - illusion
+        - rules: binding. rules break= game stop. spoil-sport breaks the illustion that rule is absolute. stop playing when rules are break like using hand for football
+        - Sumamry: free activity, outside ordinary life, not serious, no profit, temporaary boundaries, orders, pro-social,secretive differentiating
+        - these are just focus our attention, just descriptions
+    - 
+  - bateson=sociolinguistics
 # Reading notes
 ## Philosophical investigations
 - games has no one common thing, but there are similarities
