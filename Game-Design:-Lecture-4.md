@@ -1,7 +1,7 @@
 # Lecture notes
 
 # Reading notes
-## Game design workshop chp 11 fun and accessibility pg 341(book)
+## Game design workshop chp 11 fun and accessibility pg 341-378(book)
 - Evaluate if a game is fun
   - Challenges
     - skills level
@@ -43,7 +43,7 @@
     - not necessary
     - gives empathy
     - copmelling imaginative premise, unique characters, stroy line drive gameplay or emerge from it, players play because of or in spite of the story, why is story or character not working
-  - Analyzing Appeal
+- Analyzing Appeal
     - find the core pleasure instead of cram all of them
 - Improve player choices
   - risk vs reward
@@ -58,8 +58,7 @@
     • Dramatic decision: taps into a player’s emotional state
     • Weighted decision: a balanced decision with consequences on both sides
     • Immediate decision: has an immediate impact
-    • Long-term decision: whose impact will be felt
-    down the road
+    • Long-term decision: whose impact will be felt down the road
    - Dilemmas. players must weigh the consequences of their choices carefully, no optimal answer.
    - Cake cutting senario
      - Minimax theory states that there is a rational way for players to make choices in a game, if we are talking about a two-player, zero-sum game.
@@ -76,5 +75,59 @@
     - important rewards: those for obtaining victory, romantic association: magic/gold, tied into the stroy line
     - peer recognition
   - Anticipation
-    - 
-   
+    - lack of visibility can increase player's sense of tension
+  - Surprise
+    - getting some different reward
+    - randomness ->drama
+  - Progress
+    - e.g. map of milestones, show what you have done,
+    - sense of acheivement
+    - e.g. build up of the story? cutscene
+  - The end
+    - resolves, acheiving goals, give reward, too often it is a aniamtion
+- Fun killers
+  - Micromanagement : too much control? task becomes reprtitive or tedious to player, too much work, too tiresome
+    - can eliminate some decisions
+    - can give hcoice of automation tasks, like resource/troop management : cater both hardcore and other players > flexivle
+  - Stagnation
+    - Nothing seems to be happening for a long period of time, choices stay the same level of importance
+    - source; repetition, not about progression, just the action
+      - solution: vary the type of action and communicate how action is bring the palyer clsoer tovictory
+    - Balance of power
+      - nobody is winning, solution is to tip the power
+    - Reinforcing or balancing loop
+      - reward is balaned out by punishment, player ccan never go over the stage
+      - shake things up with unexpected event
+    - Nothing is actually happening
+      - no progress, no goal or poorly designed
+  - Insurmountable obstacle
+    - might not be impossible situation, just appears so to cetain players, frustrated and never return after failing at the same obstacle
+    - recognise that the palyer is stuck and provide just enough assitance to make it past the obstacle without diluting the challenge completely
+    - but i can create a short confusion as a part of the experience, tension, drama
+  - Arbitrary events
+    - avoid negative random events if it's not expected of the game
+    - prepare player such possibility, e.g. warn them about diseases and allow purchase of antidote
+  - Predicatble paths
+    - gives instruction of behavior instead of scripting everything
+    - or give different paths to victory
+- Beyond fun
+  - education, civic engagement, journalism, health and wellness, fine art ->experiential , not competitive ->fun might not be most important
+- Game accessible?
+  - can they install without much instruction
+  - usability engineers 
+  - layman usability testL find people
+    - in the target market
+    - objective
+    - never played your game
+    - 3-5 people, 8 is preferred
+  - player is never wrong, deisgner opinion doesn't matter, if players can't play there is no game
+  - interviews:
+  - Mechanics, Dynamics, Aesthetics (MDA) approach for design. I start thinking about the unique feeling or aesthetics I want players to experience as the result of playing a game.
+  - do other nature activity
+  - find theme -> mechanics -> too many ideas, use paper to describe the game short, find core parts
+## Beyond the rules of the game
+- over emphasis of game rules
+  - understand rule doesn't mean understand the event, playfulness
+  - game rules vd rule of gaming
+  - 
+  - 
