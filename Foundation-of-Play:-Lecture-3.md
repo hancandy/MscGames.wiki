@@ -9,9 +9,6 @@
 - Similarity of games: digital? social? strategy? functions: making people stay and see ad?
 - Weird games: chess boxing: chess -> boxing ->chess
 
-- Major theorists: 
-  - callios =anthropology
-
 # Reading notes
 ## Philosophical investigations(language)
 - games has no one common thing, but there are similarities
@@ -106,7 +103,7 @@ Refer to lecture 3
 
 
     
-## The definition of Play - Callios
+## The definition of Play - Callios (anthropologist)
 - Game of chance: people who do it professionally are not playing
 - voluntary, and free to leave
 - games can be stopped, it has time frame - exist in a time space
