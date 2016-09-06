@@ -8,12 +8,207 @@
 - Description, definition, classification
 - Similarity of games: digital? social? strategy? functions: making people stay and see ad?
 - Weird games: chess boxing: chess -> boxing ->chess
+
 - Major theorists: 
   - callios =anthropology
-  - wittgenstein = language
+
+# Reading notes
+## Philosophical investigations(language)
+- games has no one common thing, but there are similarities
+- try to look: similarities overlapping and criss-crossing = family resemblances
+- You can only draw the boundary not give it
+- Games are this and similar things, can be not exact
+- "this is how we play the game"
+- Shew = old-fashioned spelling of show.
+
+ **From lecture**
+   wittgenstein = language
+    - ambiguity of language
+    - don't are related, but not 1 thing in common
+    - if we have a lot of data, we can find common
+    - instead of blanding together and use statistics, treat them as family
+    - maybe we can define a family of game, how game relate to each other
+      - impossible to define game, approximaing a definition of the family of games
+        - for a special purpose, indistict conept, examples are more precise
+        - game cannot be defined, it is not like someone came up with the concept
+    - we can instead say, for the purpose of my study, by games i mean
+    - talking about family, eg this is blue, hard to understand, if you give more examples, peopple can get it, this is a family 
+    - schemata need interpretation : abstractions need to be re-concretized eg. tell if it's 3d or 2d, or that i am talking about blue
+    - meta-reflection: logic, language, abstraction, cartegorizatoin., not a serious theory of game
+    - example for culural diversity
+    - use of examples and family sesemblance to use indefinable and complex concept
+    - 
+## [Structural elements of games](https://github.com/hancandy/MscGames/wiki/Game-Design:-Lecture-3#the-structural-elements-of-games) (Sociology)
+Refer to lecture 3
   - avedon = sociology
+    - purpose
+    - prcedure
+    - rules gov action
+    - no. of player
+    - roles of participants
+    - result, payoff
+    - abilities, skill
+    - environment requirements
+    - physica setting
+    - equipment
+    - just desciption not definition
   - sutton-smith = anthropology
-  - huizinga= cultural history
+
+## Basteson, Gregory A theory of play and fantasy (Metalinguistic)
+- Metalinguistic: verbal sound of a word, the word is not equal to the object
+- Metacommunicative: this is play, my telling you where to find the cat is friendly
+- pg2 on the doc: don't understand;:
+- Play is only possible if there is metacommunication, signal and send message: this is play
+- The message: my actions are not what you think they are/denote(mean) usually e.g. fighting as play
+- Play denote "not play"
+- Threat : actions denote but are different from other actions. holding knife is not stabbing but it refers to possible future
+- Histrionic behavior and deceit: ?
+- point 7, 8, 9 ?
+- What is play
+- Communicate something that doesn't exist: the bite (by birds) does not exist
+- Play summary
+  - message or signal exchange : untrue, not meant
+  - that denoted by signals are non-existent
+- It doesn't denote the object, instead that the object is an appropriate symbol
+- person engaging in play or dream, does not feel like this is untrue?
+  - map-territory ? , rest of pg5 ?
+- psychological frames:
+  - exclusive: by including sth, sth is excluded
+  - inclusive: by excluding, sth is included
+  - related to premises
+  - e?f?
+  - frame is instruction to not extend the premises to the background
+- Mood signs:
+  - a. mood signs
+  - b. simulate mood signs
+  - c. discriminate between a. and b.
+  - "this is play" is type c.
+- 21? therapy = change of rules? pg8?
+- fantasy contains truth
+
+**From lecture**
+    - bateson=sociolinguistics
+    - play is metacommunication - language
+    - game stands on itself
+    - playing always communicate : i am playing. when punnch to hard: are we still playing?
+    - signs and the thing it stands for it's not the same. impression of a tree and real tree
+    - nip is not a bike, pretend bite, clenched fist is not a punch, but the possibility
+    - trust i am not gonna hurt you
+    - communicate sth, but actually it means opposite of it. bite, but i want you to trust
+    - we can be sacastic, because we know how to play
+    - metacommunication actions: bread and flesh is differ
+    - Frame : [sychological fram less abstract than math set
+    - we need a frame, e.g. when we are in achibition, we look for sth in the frame
+    - works hand in hand with the footvall field, space theory
+    - allow abstraction to coexist
+    - control the space where it take place
+    - the context, and it makes the message "play" communciate moer effectively
+
+
+    
+## The definition of Play - Callios
+- Game of chance: people who do it professionally are not playing
+- voluntary, and free to leave
+- games can be stopped, it has time frame - exist in a time space
+- cheating: at least the cheater pretend to respect the rule and make use of other's loyalty, therefore he doesn't destroy the game
+- If outcome is predicted, players will give up playing
+- Many games do not imply rule: doll <--play? pg4
+- chess is played for real: no need for as if or make believe
+- game is ruled or make believe, it is not ruled, it is not make believe, but one of them
+- Summary: game is free, separate and uncertain, unproductive, governed by rules, make believe
+
+## The Classification of games - Callios
+- games of skill
+- parlor game : playing in stadium is meaningless
+- games can be played without implements of accessories
+- Game of chances like lotto: the players do nothing, just wait for the outcome
+- Competitive games: Boxer work as hard as they can to win
+- Agon (pg 7, 8)
+  - football, billiard, chess
+  - competitive 
+  - equal chances
+  - need skills, attention, and desire to win
+  - need to negate the imbalances, unfairness
+  - duel, tournament, courtly war - also apply
+  - personal activity
+  - unknown to animals: no concept of limits or rules (there is some form of agreement, but not rules)
+  - 4 types of game, derived from 4 intentions, urges
+- Alea
+  - lottery, roulette
+  - dice, base on a decision independent of the player
+  - no control over the outcome
+  - winning is fate
+  - player is passive, wait for outcome
+  - fairness lies in the risk involved to be equal
+  - no work, patience, experience and qualifications, training
+  - he depends everything except himself
+  - peculiarly human
+- Mimicry
+  - Pirate
+  - presuppose temporary acceptance, imaginary universe
+  - believe he is someone buy himself
+  - like in insects, but the mask is part of body for insects
+  - children games: imitate adults
+  - might not be trying to convince it is real
+  - competitive mimicry lies in the audience
+  - spectator must not challenge the masks
+- illinx
+  - vertigo
+  - bungee jump, amusement park,
+  - e.g. high speed or vertigo, dizzy, nausea, pleasurable torture
+  - vertigo = sudden panic
+  - momentarily destroy stability of perception -> invoke panic
+  - sought for own sake
+  - e.g. dog catching his tail, running until exhausted, birds pretend to drop dead but fly at the last moment to attract female
+- can be combination of alea and agon
+- Piadia  uncontrolled fantasy, primary power of improvisation and joy
+  - diversion, improvisation,uncontrolled
+- Ludus: requires effort, patience, skills or ingenuity
+  - arbitrary, conventions, complicating
+- the above two term relationship? pg 13
+- pg13 - 14 dont understand
+- play with pain, enjoy being able to control it? or other people's pain?
+- ludus proper =?? luck + skills 
+- ludus = conflict with obstacles, not with competitors , e.g yoyo
+- no connection between ludus and ilinx
+- ludus = calculation and contrivance, the primitive desire to find diversion and amusement in arbitrary, perpetually recurrent obstacle 
+- wtf in page 16 and 17
+- pg 18 good visualization : ludus is more with obstacle, while paidia is more about pure joy
+
+-**from lecture**
+- transfer of wealth, it's not work, not production
+- play as work, or volunteer, if there is a duty, they are not allowed to leave without consequence, not voluntary, then it's not play
+- if they do it for money; then it's not for play
+- there is a social consequence when one join a game, but it matters the initial idea of joining the game, whether it is voluntary
+- also, professional, working player ->training, change of lifestyle , it can still be enjoyable, it is just not the same experience
+- games are simpler than reality
+- chearer scknoledge the rules, nijhilist denounces them as absurb and meaningless
+- game is uncertain
+- 
+## Homo ludens - Huizinga (cultural history)
+- Play : a need for relaxation. 
+- Oppsit: some think it is a need to dominate, one sided, wish fulfillment
+- Old direction: serves sth that is not game, biological purpose
+- Focus on: game in itself, what it means for the player
+-Totality, irrational, is a social function
+- Study the imagination
+- Language is a play, myth is play, rituals, law....
+- opposite of seriousness, but this is not useful to tell what game is 
+- Play is not foolish, we should not reduce play to other words
+- Connection of play to beaut
+- Discuss play and culture, so concerning not primitive play, but social manifestation
+- Play has to be voluntary, otherwise not game (forced by instinct is not a valid arguemnt)
+- Not a task, leisure activity, 
+- Not real life: time (leisure) and space (playground)
+- pg. 5 (9 in book) don't understand
+- Order is needed pg 10
+- Tense -> do something to release the tension
+- Order-> fairness -> cheating spoils the game
+- fear for punishment, dare not enter the game, but should say it is not allowed
+- Spoil-sports: apostates, heretics, innovators, prophets, concientious object = outlaw, revolutionary or the cabblist or member of a secret socirty
+
+**from lecture**
+huizinga= cultural history
     - we are homo ludens (homo sapiens, faber, ludens) , evolutionary stage?
     - play is significant, even formative cultual phenomenon
     - humans and animals both  play as a part of individual life and social order (alpha vs omega)
@@ -47,141 +242,8 @@
         - Sumamry: free activity, outside ordinary life, not serious, no profit, temporaary boundaries, orders, pro-social,secretive differentiating
         - these are just focus our attention, just descriptions
     - 
-  - bateson=sociolinguistics
-# Reading notes
-## Philosophical investigations
-- games has no one common thing, but there are similarities
-- try to look: similarities overlapping and criss-crossing = family resemblances
-- You can only draw the boundary not give it
-- Games are this and similar things, can be not exact
-- "this is how we play the game"
-- Shew = old-fashioned spelling of show.
 
-## [Structural elements of games](https://github.com/hancandy/MscGames/wiki/Game-Design:-Lecture-3#the-structural-elements-of-games)
-Refer to lecture 3
-
-## Basteson, Gregory A theory of play and fantasy
-- Metalinguistic: verbal sound of a word, the word is not equal to the object
-- Metacommunicative: this is play, my telling you where to find the cat is friendly
-- pg2 on the doc: don't understand;:
-- Play is only possible if there is metacommunication, signal and send message: this is play
-- The message: my actions are not what you think they are/denote(mean) usually e.g. fighting as play
-- Play denote "not play"
-- Threat : actions denote but are different from other actions. holding knife is not stabbing but it refers to possible future
-- Histrionic behavior and deceit: ?
-- point 7, 8, 9 ?
-- What is play
-- Communicate something that doesn't exist: the bite (by birds) does not exist
-- Play summary
-  - message or signal exchange : untrue, not meant
-  - that denoted by signals are non-existent
-- It doesn't denote the object, instead that the object is an appropriate symbol
-- person engaging in play or dream, does not feel like this is untrue?
-  - map-territory ? , rest of pg5 ?
-- psychological frames:
-  - exclusive: by including sth, sth is excluded
-  - inclusive: by excluding, sth is included
-  - related to premises
-  - e?f?
-  - frame is instruction to not extend the premises to the background
-- Mood signs:
-  - a. mood signs
-  - b. simulate mood signs
-  - c. discriminate between a. and b.
-  - "this is play" is type c.
-- 21? therapy = change of rules? pg8?
-- fantasy contains truth
-  
-## The definition of Play - Callios
-- Game of chance: people who do it professionally are not playing
-- voluntary, and free to leave
-- games can be stopped, it has time frame - exist in a time space
-- cheating: at least the cheater pretend to respect the rule and make use of other's loyalty, therefore he doesn't destroy the game
-- If outcome is predicted, players will give up playing
-- Many games do not imply rule: doll <--play? pg4
-- chess is played for real: no need for as if or make believe
-- game is ruled or make believe, it is not ruled, it is not make believe, but one of them
-- Summary: game is free, separate and uncertain, unproductive, governed by rules, make believe
-
-## The Classification of games - Callios
-- games of skill
-- parlor game : playing in stadium is meaningless
-- games can be played without implements of accessories
-- Game of chances like lotto: the players do nothing, just wait for the outcome
-- Competitive games: Boxer work as hard as they can to win
-- Agon (pg 7, 8)
-  - football, billiard, chess
-  - competitive 
-  - equal chances
-  - need skills, attention, and desire to win
-  - need to negate the imbalances, unfairness
-  - duel, tournament, courtly war - also apply
-  - personal activity
-  - unknown to animals: no concept of limits or rules (there is some form of agreement, but not rules)
-- Alea
-  - lottery, roulette
-  - dice, base on a decision independent of the player
-  - no control over the outcome
-  - winning is fate
-  - player is passive, wait for outcome
-  - fairness lies in the risk involved to be equal
-  - no work, patience, experience and qualifications, training
-  - he depends everything except himself
-  - peculiarly human
-- Mimicry
-  - Pirate
-  - presuppose temporary acceptance, imaginary universe
-  - believe he is someone buy himself
-  - like in insects, but the mask is part of body for insects
-  - children games: imitate adults
-  - might not be trying to convince it is real
-  - competitive mimicry lies in the audience
-  - spectator must not challenge the masks
-- illinx
-  - bungee jump, amusement park,
-  - e.g. high speed or vertigo, dizzy, nausea, pleasurable torture
-  - vertigo = sudden panic
-  - momentarily destroy stability of perception -> invoke panic
-  - sought for own sake
-  - e.g. dog catching his tail, running until exhausted, birds pretend to drop dead but fly at the last moment to attract female
-- can be combination of alea and agon
-- Piadia  uncontrolled fantasy, primary power of improvisation and joy
-- Ludus: requires effort, patience, skills or ingenuity
-- the above two term relationship? pg 13
-- pg13 - 14 dont understand
-- play with pain, enjoy being able to control it? or other people's pain?
-- ludus proper =?? luck + skills 
-- ludus = conflict with obstacles, not with competitors , e.g yoyo
-- no connection between ludus and ilinx
-- ludus = calculation and contrivance, the primitive desire to find diversion and amusement in arbitrary, perpetually recurrent obstacle 
-- wtf in page 16 and 17
-- pg 18 good visualization : ludus is more with obstacle, while paidia is more about pure joy
-
-- 
-
-## Homo ludens - Huizinga
-- Play : a need for relaxation. 
-- Oppsit: some think it is a need to dominate, one sided, wish fulfillment
-- Old direction: serves sth that is not game, biological purpose
-- Focus on: game in itself, what it means for the player
--Totality, irrational, is a social function
-- Study the imagination
-- Language is a play, myth is play, rituals, law....
-- opposite of seriousness, but this is not useful to tell what game is 
-- Play is not foolish, we should not reduce play to other words
-- Connection of play to beaut
-- Discuss play and culture, so concerning not primitive play, but social manifestation
-- Play has to be voluntary, otherwise not game (forced by instinct is not a valid arguemnt)
-- Not a task, leisure activity, 
-- Not real life: time (leisure) and space (playground)
-- pg. 5 (9 in book) don't understand
-- Order is needed pg 10
-- Tense -> do something to release the tension
-- Order-> fairness -> cheating spoils the game
-- fear for punishment, dare not enter the game, but should say it is not allowed
-- Spoil-sports: apostates, heretics, innovators, prophets, concientious object = outlaw, revolutionary or the cabblist or member of a secret socirty
-
-## Play and Ambiguity - 
+## Sutton-Smith, Brian (1997): The Ambiguity of Play File
 - mind or subjective play: dreams, metaphors
 - solitary play: hobby, collections
 - Playful behavior: playing tricks
@@ -213,18 +275,29 @@ Refer to lecture 3
   - Play as power:
     - sports, athletics, contests
     - community identity
+    - representation of confict
     - use of play as the representation of conflict and as a way to fortify the status of those who control the players
     - anathema to modern progress and leisure oreinted play thoery
   - Play as identity:
     - festivals
+    - community activities
     - confirm maintain or advance power and identity of community of players
   - Play as the imaginary:
     - playful improvisation, creativity
+  - Play and the self: experience and satisfaction
   - Play as frivolous
+  - play of tools and tricksters 
     - idle or foolish
 - Definition concerned:
   - 1. intrinsic play functions, pointing to player's game related motivates for playing
   - 2. extrinsic: function they are supposed to serve in the larger culture
+  
+ **From lecture**
+  - how is it ambiguise
+  - poems only work coz it's ambiguous
+  - reference, .....types
+  - transition: is it a ball or does it look like a ball
+  - category of how people talk about game: know from what persepctive people talk
 
 ## Introduction to ludology - chp 10 simulation versus narrative
 - games as extension of narrative and drama limiting ->simulation
