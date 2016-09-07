@@ -1,5 +1,4 @@
-# Lecture notes
-
+d
 # Reading notes
 ## Game design workshop chp 11 fun and accessibility pg 341-378(book)
 - Evaluate if a game is fun
