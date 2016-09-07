@@ -129,6 +129,15 @@
 - over emphasis of game rules
   - understand rule doesn't mean understand the event, playfulness
   - game rules vd rule of gaming
+  - more important to undersstand nice thean to understand the rules themselves
+  - nice = fairness: no rough stuff, no calling out , can bend rules for the weak ones, balancing
+  - important to show nice intension
+  - grooup retaliation to rule breaker = being nicce
+  - ideal rules and real rules are different
+  - game frames activity rather than players
+  - game not fun if dominate by rules, not relationship, fairness, flow, respect, nice
+  - rules are different, not equal, so are players under rule
+  - rules aer not as explicit as we think
   - 
 
 ## performance play
