@@ -1,4 +1,77 @@
 # Lecture notes
+- Why? the interest for e.g. designer, pure analyst
+- Beware of too broad analysis
+- Questions usually critised:
+  - meaning of game is this study
+  - what can i investigate
+  - what perspective
+  - who am i * important
+  - question: am i curious?
+- Forgotten origins of games study: and their perspective
+- a guy simulate himself, make a player out of it, to find out how he will play for unlimted amount of time
+- inevitably we are inherent multi disciplinary
+  - games touch on so many things, people switch fields as well
+  - pedagogy: about teaching and learning
+- Study needs to be focused!
+- Might not be a single mthod for game study
+- most important is why we anslyse
+
+- second reading
+  - object inventory (quantitive, how many obj in game, functions, changes in fuunction, change in obj self -> a lot of data -> find implication, can look at specific items. function of obj, is it limited to some player, allow very specific analysis)
+  - interface study ( every info  avialble  on screen: local character, menus, because no change sex in interface in sims, mean sexuality is free in sims. not important. e.g. implementing health meter in WoW, you can choose what is deafult, can choose if you can swithc it on off)
+  - interaction map (only play to player or npc interacctoin, not to object: alternative name is possibiity map
+  - e.g. should i ask another player to help with a or b, dialogue 
+  - linear choices? real choices? range of choice? long run consequence?
+  - using a love tube in Sims, I can choose to kiss / cuddle with another play. is it interaction with npc or object?
+Gaemplay log : Can player traspass rule, it's basically everything else
+- in this framework it seems like they pick examples for purpose.
+
+Blacow
+- Play(er) types
+  - power gaming: accumulating greater power through item and ability
+  - role playing: playing a character , playing off other palyer characters or npc
+  - wargaming: overcome tough challenges, through tactics and skill rather than raw power
+  - story telling: enjoy being immersed and discovering new things about a fictional world
+  
+  Yee:
+  - acheivment: advancement, mechanics, competition
+  - scoial: socialising, relationship, teamwork
+  - immersion: discovery,roleplaying, customisation, escapism
+
+Drachen:
+- veterans: complete with few deaths
+- Solves: slow, careful, avoid asking for hitns
+- pacifist: get challenge from enemies
+- runner: die often, but complete game quickly
+
+- Aarseth:
+- superficial play
+  - very short time?
+- light play
+- partial completion
+- total completion
+- repeated play
+- expert play
+- innovation play
+
+- who are we? 
+- fucntion(what i am doing), identity (background?), genre (dislike, inexperienced, casual,hardcore), game (dislike, inexperienced, casual,hardcore)
+- theorist, critic, developer, gamer
+- implied plaer of the ame
+- my reader audience
+
+- who analyses:
+  - theorist, critic, developer, game
+  - newbie, causal, hardcore
+  - socializer, killer acheiver, explorer,cheater
+- Depth :
+- ?
+
+- arrive at question that help us, set of rules
+- perscptive: work: criticla ebjecT: you trust me, you follow mw user: improve user life?
+- primirid: game as a whole and how it interact with the players
+- can show chess game, same mecahnicle system, but sidderent sign adn materiality
+- 
 # Reading notes
 ## Critical Literacy: Game Criticism by Yotam Haimberg pg 21-36
 - Aesthetics describes the desirable emotional responses evoked in the player, when she interacts with game systems.”what the game offers"
@@ -33,11 +106,13 @@
 - instead of "computer games" -> |games in virtual environments"
 - his framework
    • Gameplay (the players’ actions, strategies and motives)
-     Sociological, ethnological, pychological
+     - Sociological, ethnological, pychological
+     - They don't talk about players as players, has anything to do with the game itself, 
   • Game-structure (the rules of the game, including the simulation rules)
-    Game design, business, law, computer science/AI
+     - Game design, business, law, computer science/AI
   • Game-world (fictional content, topology/level design, textures etc.)
     art, aesthetics, history, cultural/media, economics
+    - law is more about this, because mechanics can't be patent
 - Method
   - dsign, rules, mechanics by talking to designer/developers
   - observe others play, read reports and reviews
@@ -47,7 +122,7 @@
     - will it be different from playing for pleasure
     - identify ourselves as type of players" newbie, causal, hardcore, do i knwo the genre? how much prior research?take notes? waht if not good at the game
 - Style of play
-- by Richard typology:
+- by Richard typology: 
   - Socializers - enjoy company
   - Killers: preying and harrasing 
   - acheivers: win and triumph
@@ -79,3 +154,24 @@
 -   read conclusion again
 
 ## Computer Game Criticism:A Method for Computer Game Analysis  Lars Konzack
+- 7 layers of games:
+  -  hardware
+  - program code:
+    - is it os or platform? is it engine? is it the game code itself?
+  - functionality
+  - game play
+  - meaning
+  - referentiality
+  - social-culture
+- So we cam study both tech, aesthetic, and social-cultural
+- But Is it always needed to analyse all aspects in every game 
+- MDA
+  - come back to the question of what aspect 
+  - is it a unverisal rule? not really 
+    - Mechanics
+      - code
+    - Dynamics
+      - execution of the code
+    - Aesthetics
+      - emotion
+- 
