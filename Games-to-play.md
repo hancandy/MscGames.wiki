@@ -12,3 +12,6 @@ Game similar to Game design course
 Others:
 - Paper please
 - lost in blue
+- spore
+- 80 days
+- life is strange
