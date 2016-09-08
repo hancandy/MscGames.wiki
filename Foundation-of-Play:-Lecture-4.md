@@ -71,7 +71,7 @@ Drachen:
 - perscptive: work: criticla ebjecT: you trust me, you follow mw user: improve user life?
 - primirid: game as a whole and how it interact with the players
 - can show chess game, same mecahnicle system, but sidderent sign adn materiality
-- 
+- primarid: only the game itself, as a thing, as a procress.
 # Reading notes
 ## Critical Literacy: Game Criticism by Yotam Haimberg pg 21-36
 - Aesthetics describes the desirable emotional responses evoked in the player, when she interacts with game systems.”what the game offers"
