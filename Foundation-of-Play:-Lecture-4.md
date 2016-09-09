@@ -154,15 +154,43 @@ Drachen:
 -   read conclusion again
 
 ## Computer Game Criticism:A Method for Computer Game Analysis  Lars Konzack
-- 7 layers of games:
-  -  hardware
+-  a) the virtual space, and b) the playground
+-  7 layers of games:
+  -  hardware : cd rom. joysticks...
   - program code:
     - is it os or platform? is it engine? is it the game code itself?
-  - functionality
+  - functionality: computer response to user actions or integrated code signals
+    - dynamics,
+    - determinability (determinable outcomes, one thing cause another to happen)
+    -  transiency(if it waits for user input: intransient )
+    -  perspective (play a strategic character)
+    -  access (resources are always available like minecraft, otherwise it is controlled)
+    -   linking (conversations/location can be accessed in a specific sequence=explicit, or with conditions, e.g. when you say one thing, or when you have a key), or no link
+    -   user function :
+      -   explorative: different paths available
+      -   configurative: player form content (e.g. incentory combination)
+      -   Textonic: permanent outcome (if you blow a hole, the hole is there), also when you make choices, ther game play process is formed by you, and it's different than others, and it's permanent
   - game play
-  - meaning
+    - ludology acknowledge factors: 
+      - position: point of view of e.g. audience, player, judges
+      - resources: means by which the player are able to influence the game
+      - space: virtual space and playgound 
+      - time: time limit
+      - goals: what it takes to win the game
+      - obstacles: challenges prevent user from winning
+      - knowledge: open knowledge: rules and statistics; hidden knowledge: strategy of other palyers. random knowledge( roll dicr)
+      - rewards or penalty: e.g. points, money, time, space, resources that can be won or lost
+  - meaning: 
+    - semiotics: meaning of signs
+    - importance of narrative to game play
   - referentiality
+    - refer to a known character, object, genre. 
+    - base on manga and fantasy art, kungfu
+    - do you need to know the previous work to play the game
   - social-culture
+    - game as cultural artefacts with aesthetic qualities
+    - Game of power : symbolic power
+  - Analyse game narratively, and functionality
 - So we cam study both tech, aesthetic, and social-cultural
 - But Is it always needed to analyse all aspects in every game 
 - MDA
@@ -174,4 +202,4 @@ Drachen:
       - execution of the code
     - Aesthetics
       - emotion
-- 
+-
