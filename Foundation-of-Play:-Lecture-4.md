@@ -71,8 +71,8 @@ Blacow:
   - Power Gaming
   - Role playing
   - Wargaming
-Storytelling
-  - Bartle:
+  - Storytelling
+Bartle:
   - Socializers
   - Explorers
   - Killers
@@ -277,8 +277,15 @@ Gaemplay log :
 ## Glenn Blacow's "Aspects of Adventure Gaming"
 Blacow
 - Play(er) types
-  - power gaming: accumulating greater power through item and ability
+  - power gaming: accumulating greater power through item and ability, and can win easier
   - role playing: playing a character , playing off other palyer characters or npc
-  - wargaming: overcome tough challenges, through tactics and skill rather than raw power
+  - wargaming: overcome tough challenges, through tactics and skill rather than raw power, by wit
   - story telling: enjoy being immersed and discovering new things about a fictional world
   
+  
+* [  ## Players Who Suit MUDs Richard ](http:/http://mud.co.uk/richard/hcds.htm/)
+- *not read in details
+- Socializers: communicative, roleplaying
+- Explorers: environment and physics
+- Killers: cause distress
+- Achievers: goals, accumulate treasure
