@@ -283,7 +283,7 @@ Blacow
   - story telling: enjoy being immersed and discovering new things about a fictional world
   
   
-* [  ## Players Who Suit MUDs Richard ](http:/http://mud.co.uk/richard/hcds.htm/)
+[## Players Who Suit MUDs Richard ](http:/http://mud.co.uk/richard/hcds.htm/)
 - *not read in details
 - Socializers: communicative, roleplaying
 - Explorers: environment and physics
