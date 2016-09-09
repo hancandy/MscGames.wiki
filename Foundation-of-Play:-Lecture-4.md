@@ -16,62 +16,98 @@
 - Might not be a single mthod for game study
 - most important is why we anslyse
 
-- second reading
-  - object inventory (quantitive, how many obj in game, functions, changes in fuunction, change in obj self -> a lot of data -> find implication, can look at specific items. function of obj, is it limited to some player, allow very specific analysis)
-  - interface study ( every info  avialble  on screen: local character, menus, because no change sex in interface in sims, mean sexuality is free in sims. not important. e.g. implementing health meter in WoW, you can choose what is deafult, can choose if you can swithc it on off)
-  - interaction map (only play to player or npc interacctoin, not to object: alternative name is possibiity map
-  - e.g. should i ask another player to help with a or b, dialogue 
-  - linear choices? real choices? range of choice? long run consequence?
-  - using a love tube in Sims, I can choose to kiss / cuddle with another play. is it interaction with npc or object?
-Gaemplay log : Can player traspass rule, it's basically everything else
-- in this framework it seems like they pick examples for purpose.
-
-Blacow
-- Play(er) types
-  - power gaming: accumulating greater power through item and ability
-  - role playing: playing a character , playing off other palyer characters or npc
-  - wargaming: overcome tough challenges, through tactics and skill rather than raw power
-  - story telling: enjoy being immersed and discovering new things about a fictional world
-  
-  Yee:
-  - acheivment: advancement, mechanics, competition
-  - scoial: socialising, relationship, teamwork
-  - immersion: discovery,roleplaying, customisation, escapism
-
-Drachen:
-- veterans: complete with few deaths
-- Solves: slow, careful, avoid asking for hitns
-- pacifist: get challenge from enemies
-- runner: die often, but complete game quickly
-
-- Aarseth:
-- superficial play
-  - very short time?
-- light play
-- partial completion
-- total completion
-- repeated play
-- expert play
-- innovation play
-
 - who are we? 
 - fucntion(what i am doing), identity (background?), genre (dislike, inexperienced, casual,hardcore), game (dislike, inexperienced, casual,hardcore)
 - theorist, critic, developer, gamer
 - implied plaer of the ame
 - my reader audience
 
-- who analyses:
-  - theorist, critic, developer, game
-  - newbie, causal, hardcore
-  - socializer, killer acheiver, explorer,cheater
-- Depth :
-- ?
+Who analyses:
+ - [theorist, critic, developer, gamer]
+ - [newbie, casual, hardcore]
+ - [socializer, killer, achiever, explorer, cheater]
+Depth of analysis:
+- [Superficial, light, partial, total, repeated, expert,innovative]
+Focus of analysis:
+- [Game-play, Game-structure, Game-world]
 
 - arrive at question that help us, set of rules
 - perscptive: work: criticla ebjecT: you trust me, you follow mw user: improve user life?
 - primirid: game as a whole and how it interact with the players
 - can show chess game, same mecahnicle system, but sidderent sign adn materiality
 - primarid: only the game itself, as a thing, as a procress.
+
+**Game analysis:**
+- Simple 3 component:
+  - Gameplay
+  - Game structure
+  - Game world
+- Consalvo & Dutton:
+  - Open inventory
+  - Interface Study
+  - Interaction Map
+  - Gameplay log
+Konzack:
+  - Hardware
+  - Program code
+  - Functionality
+  - Game play
+  - Referentiality
+  - social-culture
+MDA:
+  - Mechanics
+  - Dynamics
+  - Aesthetics
+
+**Player analysis:**
+Summary:
+  - Who
+   - theorist, critic,developer, gamer
+  - newbie , casual,hardcore
+  - Socializer killer, achiever, explorer,cheater
+  - Depth light, partial,total.repeated,expert,innovation
+  - Focus: game play, structure and world
+Blacow:
+  - Power Gaming
+  - Role playing
+  - Wargaming
+Storytelling
+  - Bartle:
+  - Socializers
+  - Explorers
+  - Killers
+  - Achievers
+Yee:
+  - Achievement : advancement, mechanics, competition
+  - Social: relationship, teamwork
+  - Immersion: discovery,roleplaying, customisation, escapism
+Drachen:
+  - veterans: complete with few deaths
+  - Solves: slow, careful, avoid asking for hitns
+  - pacifist: get challenge from enemies
+  - runner: die often, but complete game quickly
+Aarseth Seven Strata of play analysis:
+  - Superficial play
+  - Light play
+  - Partial completion
+  - Total completion
+  - Repeated play
+  - Expert play
+  -Innovative play
+Aarseth Typology of player behavior:
+  - Explorative
+  - Configurative
+  - Communicative
+  - Creative
+Ontologies (Theory of being)
+Aarseth Ontology: 
+  - Normative/perspective ; descriptive
+  - Work, object, User
+Aarseth and Calleja Descriuptive model
+  - Pyramid
+  - Player, sign, materiality, mechanical system
+
+
 # Reading notes
 ## Critical Literacy: Game Criticism by Yotam Haimberg pg 21-36
 - Aesthetics describes the desirable emotional responses evoked in the player, when she interacts with game systems.”what the game offers"
@@ -152,6 +188,16 @@ Drachen:
 -  analysis: skills, experience,ethics, motivation, and time.
 -   A superficial cheater or a casual socialiser simply cannot be expected to reach a deep understanding of the games they examine
 -   read conclusion again
+-   - Aarseth:
+- superficial play
+  - very short time?
+- light play
+- partial completion
+- total completion
+- repeated play
+- expert play
+- innovation play
+
 
 ## Computer Game Criticism:A Method for Computer Game Analysis  Lars Konzack
 -  a) the virtual space, and b) the playground
@@ -203,3 +249,36 @@ Drachen:
     - Aesthetics
       - emotion
 -
+## Game analysis: Developing a methodological toolkit for the qualitative study of games (Mia Consalvo, Nathan Dutton)
+- object inventory  
+  - done by catalogues all known objects, a Quantitative method
+  - Study object's function,  change in function and change in itself, single or multi use,  cost
+  - Adv: a lot of data -> find implication, can look at specific items. function of obj, is it limited to some player, allow very specific analysis
+  - e.g. from the love tub you can see interaction support gay
+- interface study 
+  - any on-screen information that provides the player with information : local character, menus
+  - because no change sex in interface in sims, mean sexuality is free in sims. not important
+  -  e.g. implementing health meter in WoW, you can choose what is deafult, can choose if you can swithc it on off
+  -  can see what optiosn are intended to give and withheld, what info is priviledge, see what developer thinks is important
+- interaction map
+  - only play to player or npc interacctoin, not to object: alternative name is possibiity map
+  - hard to find what dialogues are important, need to play the game more than once
+  - ask if : interaction limited? change? range? any NPC, dialog and interaction options
+  - do they have consequence?
+  - e.g. should i ask another player to help with a or b, dialogue 
+  - linear choices? real choices? range of choice? long run consequence?
+  - using a love tube in Sims, I can choose to kiss / cuddle with another play. is it interaction with npc or object?
+Gaemplay log : 
+- Can player traspass rule, it's basically everything else
+- in this framework it seems like they pick examples for purpose.
+- overal world, unexpected gameplay, savepoints, look and feel, emergent aspect, interesting accidents
+- ask: how to save, can avater break rules. refernce to media form, look of avater, fits a genre?
+
+## Glenn Blacow's "Aspects of Adventure Gaming"
+Blacow
+- Play(er) types
+  - power gaming: accumulating greater power through item and ability
+  - role playing: playing a character , playing off other palyer characters or npc
+  - wargaming: overcome tough challenges, through tactics and skill rather than raw power
+  - story telling: enjoy being immersed and discovering new things about a fictional world
+  
