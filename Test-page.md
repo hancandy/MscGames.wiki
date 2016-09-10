@@ -1,3 +1,3 @@
 testing testing lava lava
 
-![1473488494692.png](https://raw.githubusercontent.com/hancandy/MscGames/master/img/Test-page/1473488494692.png)
+![1473488984708.png](https://raw.githubusercontent.com/hancandy/MscGames/master/_wiki/img/Test-page/1473488984708.png)
