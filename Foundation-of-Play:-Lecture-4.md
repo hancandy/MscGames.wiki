@@ -169,17 +169,17 @@ Aarseth and Calleja Descriuptive model
   - builder, collectors, destroyer, 
 - Cheating distant the player from the game, nto getting the full experience, but it is still better than not playing-> more error
 - Summary, source of non-play analysis:
-     • previous knowledge of genre
-    • previous knowledge of game-system
-    • other players’ reports
-    • reviews
-    • walkthroughs
-    • discussions
-    • observing others play
-    • interviewing players
-    • game documentation
-    • playtesting reports
-    • interviews w/game developers
+    - previous knowledge of genre
+    - previous knowledge of game-system
+    - other players’ reports
+    - reviews
+    - walkthroughs
+    - discussions
+    - observing others play
+    - interviewing players
+    - game documentation
+    - playtesting reports
+    - interviews w/game developers
 - Both play and non play analysis are crucial
 - direct observation is better than reports
 - superficial play: few minutes, get a feel
