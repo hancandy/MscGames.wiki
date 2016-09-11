@@ -62,6 +62,20 @@ activities)
     - attributes = adjectives, altered by abilities, also both permanant and temporary
     - if used through player choice= ability, if automatic = attribute
 - interactivity:
-
-
 ![1473592385708.png](https://raw.githubusercontent.com/hancandy/MscGames/master/_wiki/img/Foundation-of-Play%3A-Lecture-5/1473592385708.png)
+  - Locus of Manipulation
+    - serverl entity in a game or only one? 
+  - Direct manipulation: press left, go left
+  - Indirect manipulatoin: using menu
+- Space in Games
+    - game world and point of view ( e.g. 3d world but character acts in 2d way)  =Cardinality of the Gameworlds’ space is different from the represented space
+    - e.g. 3d graphics, game objects moves in 2d, player moves in 1d
+![1473594934517.png](https://raw.githubusercontent.com/hancandy/MscGames/master/_wiki/img/Foundation-of-Play%3A-Lecture-5/1473594934517.png)
+- Regulation of gameplay over time
+  - level, wave, check point = a form of segmentation of gameplay
+    - spitial: level, checkpoint
+    - temporal
+    - challenge: wave, puzzle
+
+## Carter, Marcus, Martin Gibbs and Mitchell Harrop: "Metagames, Paragames and Orthogames: A New Vocabulary."
+
