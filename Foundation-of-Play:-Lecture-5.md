@@ -64,4 +64,4 @@ activities)
 - interactivity:
 
 
-
+![1473592385708.png](https://raw.githubusercontent.com/hancandy/MscGames/master/_wiki/img/Foundation-of-Play%3A-Lecture-5/1473592385708.png)
