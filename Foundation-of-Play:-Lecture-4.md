@@ -129,24 +129,24 @@ Aarseth and Calleja Descriuptive model
 - reason focus, and opened possibility of studying games aesthetics
 - possible disicplines:
   - Game Criticism, Analysis & History,
-  • Games & Society,
-  • Game Systems & Game Design,
-  • Technical Skills, Programming & Algorithms,
-  • Visual Design,
-  • Audio Design,
-  • Interactive Storytelling, Writing & Scripting,
-  • Business of Gaming,
-  • People & Process Management
+  - Games & Society,
+  - Game Systems & Game Design,
+  - Technical Skills, Programming & Algorithms,
+  - Visual Design,
+  - Audio Design,
+  - Interactive Storytelling, Writing & Scripting,
+  - Business of Gaming,
+  - People & Process Management
 - Konzack framwork:
   - not all aspects are wqually important, will be boring if not cut to the chase
 - instead of "computer games" -> |games in virtual environments"
 - his framework
-   • Gameplay (the players’ actions, strategies and motives)
+  - Gameplay (the players’ actions, strategies and motives)
      - Sociological, ethnological, pychological
      - They don't talk about players as players, has anything to do with the game itself, 
-  • Game-structure (the rules of the game, including the simulation rules)
+  - Game-structure (the rules of the game, including the simulation rules)
      - Game design, business, law, computer science/AI
-  • Game-world (fictional content, topology/level design, textures etc.)
+  - Game-world (fictional content, topology/level design, textures etc.)
     art, aesthetics, history, cultural/media, economics
     - law is more about this, because mechanics can't be patent
 - Method
