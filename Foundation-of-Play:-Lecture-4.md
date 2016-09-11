@@ -247,8 +247,8 @@ Aarseth and Calleja Descriuptive model
     - Dynamics
       - execution of the code
     - Aesthetics
-      - emotion
--
+      - emotion  
+
 ## Game analysis: Developing a methodological toolkit for the qualitative study of games (Mia Consalvo, Nathan Dutton)
 - object inventory  
   - done by catalogues all known objects, a Quantitative method
