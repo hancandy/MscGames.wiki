@@ -108,4 +108,56 @@ activities)
 - the game as a contextual, meaning-making process
 - WoW: glider mod is metagame, but not when it is for money, not play
 
+## Elverdam, Christian & Espen Aarseth (2007): "Game Classification & Game Design: Construction Through Critical Analysis,” 
 
+Describing game: 
+- comparing - not good as they can have nothing else in common
+- genre
+Should make comparaion descriptive
+Genre: orthogonal aspects: mood and aestherics, time and focus(strateg)
+A open-ended game typology (a classification according to general type)
+- Spatial represenations used (perspective)
+- type of game-agent evolution occurring(mutability)
+- meta group: time, space,
+- can be modified, added or rejected
+- 6 metacategoreis: 
+  - time: dimension pace
+    - pace: play active all the time(real time) or need to wait (turn base) 
+      - talks about internal time -->problemetic: hard to categorise. Time pressure apply to both turn base and real time
+      - extra dimension:
+        - Haste: passing of the time change game state?
+        - Synchronicity: simultaneous player action allowed?
+        - Interval control: player can control game time?
+    - representation: the way time is represented, physical world (mimetic) or disjointed from reality (arbitrary)
+    - teleology: game ends at given time (finite) or go on forever (infinite)
+  - Modified typology:
+    - Virtual space
+      - Perspective: overall view (omnipresent) e.g. Pac man or avater must move (vagrant) e.g. first person shooter
+      - Positioning: can discern as suggested by game rule (absolute) e.g chess or need to relate to object (relative) e.g. unreal
+      - Environment dynamics: addition or alteration to game space (free) e.g. ultima only in predetermined location (fixed) e.g. half life or not possible (none) e.g. chess
+    - Physical space
+      - Perspective: omipresent = bandminton, vagrant =golf
+      - Position: relative to physical world (location based) or relative to game agents (proximity base) or (both)
+    - External time: 
+      - teleology: finite = cs, infinite = WoW
+      - representation: mimetic = cs, arbitrary= SimCity
+    - Internal time
+      - Haste: time alter game state (present, absent)
+      - Synchtonicity: game agents act at the same time or take turn  (present, absent)
+      - Interval control: control when next game cycle will commence  (present, absent)
+    - Player composition: single player/ team, two or multi
+    - Player Relation: 
+      - Bond; realtion changes (dynamic) or not (static)
+      - Evaluation: (individual) or (team) or (both)
+    - Struggle
+      - challenge: 
+        - exactly the same everey time (identical)
+        - predefined framework by math  randomness( instance)
+        - from game agents (agent)
+      - Goal
+        - exact and unchanging victory condition (absolute) or subjective to player or unique occurrance (relative) e.g. player picking up a quest
+    - Game State
+      - Mutability: game state changes agent, (temporal), permanent in the current game(finite) or beyond multiple game instance (infinite)
+      - Savability: save and restore anytime (unlimited), only certain circumstances(conditional), impossible (none)
+  - Good:precies and easy , identify when differences are qualitative
+  - Bad: intuitive and lack qualitative
