@@ -78,15 +78,34 @@ activities)
     - challenge: wave, puzzle
 
 ## Carter, Marcus, Martin Gibbs and Mitchell Harrop: "Metagames, Paragames and Orthogames: A New Vocabulary."
-- 'outside' or 'peripheral' to the game, still  important to the overall game experience.
+- Metagame: 'outside' or 'peripheral' to the game, still  important to the overall game experience.
 - higher strategy 
   - thinking about what your opponent is thinking you are thinking
   - no single strategy is dominant
   - makes a play or decision influenced by external knowledge rather than based on fundamental strategy alone
     - External strategy: "the sum of everything that you know about the other players, and everything they know about you
-
-/ 'peripheral' considerations / additional content
+  - Staycraft: prepare before match, specific to an opponent or map style, or exploit a player's reaction or weaken mind: = mind games/ psychological warfare
+  - Definition from wiki : strategy,action or method used in a game that transcends a prescribed rule set, uses external factors to affect the game, or goes beyond the supposed limits of environment set by the game 
+- Breaking the fourth wall
+  - roleplaying game: action made by a player's character which makes use of knowledge that the character is not meant to be aware of”
+  - Read from GM's face (out of character knowledge) - is againsh the spirit of the game
+- as Something Extra
+  - subcomponent of modern games which increase gameplay without actually adding gameplay 
+  -  peripheral
+  - acheivements and acheivement hunting
+    - a new way to play the game, detach from the original or traditional objective and play the game with different goals
+    - outside of stroyline without losing enjoyment of the core game
 - orthogame
+  - straight, correct
+  - metagame is still part of the game
+  - beyond; of a higher kind; an abstraction or selfreferential
+  - invovle and consider resources beyong the scope of control of orthogame
+  - “beside, adjacent, and analogous but distinct from
 - paragame
+  - redefines purpose of play
+- EVE online
+  - greifing and scamming is part of the game
+- the game as a contextual, meaning-making process
+- WoW: glider mod is metagame, but not when it is for money, not play
 
 
