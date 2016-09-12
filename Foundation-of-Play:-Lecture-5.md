@@ -97,16 +97,22 @@ activities)
     - outside of stroyline without losing enjoyment of the core game
 - orthogame
   - straight, correct
+  - right and correct game
   - metagame is still part of the game
   - beyond; of a higher kind; an abstraction or selfreferential
   - invovle and consider resources beyong the scope of control of orthogame
   - “beside, adjacent, and analogous but distinct from
 - paragame
+  - which is performed peripheral to, but alongside the
+  - being contingent on a player’s desires and motivations rather than the context of play
+orthogame
   - redefines purpose of play
 - EVE online
   - greifing and scamming is part of the game
 - the game as a contextual, meaning-making process
 - WoW: glider mod is metagame, but not when it is for money, not play
+- orthogame, paragame and
+metagame
 
 ## Elverdam, Christian & Espen Aarseth (2007): "Game Classification & Game Design: Construction Through Critical Analysis,” 
 
