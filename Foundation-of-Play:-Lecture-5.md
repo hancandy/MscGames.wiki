@@ -78,4 +78,15 @@ activities)
     - challenge: wave, puzzle
 
 ## Carter, Marcus, Martin Gibbs and Mitchell Harrop: "Metagames, Paragames and Orthogames: A New Vocabulary."
+- 'outside' or 'peripheral' to the game, still  important to the overall game experience.
+- higher strategy 
+  - thinking about what your opponent is thinking you are thinking
+  - no single strategy is dominant
+  - makes a play or decision influenced by external knowledge rather than based on fundamental strategy alone
+    - External strategy: "the sum of everything that you know about the other players, and everything they know about you
+
+/ 'peripheral' considerations / additional content
+- orthogame
+- paragame
+
 
