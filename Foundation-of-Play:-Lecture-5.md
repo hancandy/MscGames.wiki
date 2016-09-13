@@ -1,4 +1,27 @@
 # Lecture notes
+**Ontology**: what is it? but no quick and easy answer. get close to making a definition, grand
+**Taxonomy**: look at different cases , general and absolute, but limited Domain -->Species . 
+- there are many things , hard to be exhaustive (e.g. content in your room)
+- categorize into classes, subdivide, come down to specific and detailed . Access everything and categorize everything systematically e.g. sand on a beach, 
+-  Use big data
+**Typology**: similarities and differences, categorize 
+- couple of extreme case, three or four clear examples of something special. theoretical, explain something not encountered before, prediction base on samples, extremes
+
+Lars Konzack 7 layers is typology, it can categorize things, makes rules. and you can choose
+Alliott avedon is typology? "the" seems to suggest its exhausive. But he claims some are optional. not very systematic
+Echo chamber: getting narrower and narrower
+
+
+
+back by subcategory? use a weighting method to find a score = e.g. how many percent similarity
+Or, using the genre, as what we understand, to make a score, and then let user vote up and vote down, 
+is it possible to draw up a tree looking at the relationship.
+what is this approach called?
+
+assignment: 
+- find one game, look in 10 similar ones in the same category
+- analysis why are they doing better or worse, aspects, make a grid
+- talk to people, see if they agree
 # Reading notes
 ## Björk, Staffan, Sus Lundgren & Jussi Holopainen (2003): "Game Design Patterns,” in Proceedings of Level Up
 - Game instance/session and play session (logically and temporally delimits the activity of playing a game from other
