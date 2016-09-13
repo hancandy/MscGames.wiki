@@ -16,3 +16,8 @@ Others:
 - 80 days
 - life is strange
 - fall out
+
+Played
+- Halo
+Watched
+- Life is strange
