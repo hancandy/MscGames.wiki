@@ -31,5 +31,176 @@
 - Good things about catch up
   - skill can be used
   - first-order heuristic 
-  - more advanced secondorder
-    - 
+  - more advanced secoendorder
+- Bad about catching up
+  - (poor positionalheuristics
+  -  relative irrelevance of early-game choices
+  -  opportunity for kingmaking because the last-place person has more power
+  -  overly long
+games
+- Good about snowballing
+  - control game time
+  - easy eliminate players
+- players preferrs randomness when behind
+- over catching up is less fun - sometimes better to be second, then jump to win at the end
+- too much catch up in long game - discourage to try in the beginning
+- solution: catching up invisibly
+- instead of hurting winner, hurt people near you?
+- conclusion
+  - add catch up without sacrificing core gameplay
+  - too equal chance scare away competitive players
+- Choices
+  - too little = no game ; too much: not fun
+  - Game arc: choicce fluctuate
+    - classic game arc: may end suddenly before business(choice) decrease
+    - sport: flat
+- Game balancing
+  - what is "intended" is a mix of player expectation and designer intent.
+  - item fairness and balancing, otherwise seen as broken
+  - imbalance at the beginner level is bad
+  - real choice? one choice that is right, meaning no choice, others are "wrong" choices
+- Costing system: advantage
+  - t allows units to be of different power levels without the game being unbalanced
+  - a balance aid to the designer.
+  - disadvantages:
+    - complication 
+- Implicit balancing 
+  - ???
+
+## Casual Game Design Chp 2 : game designer
+game designer: 
+- Craft a set of rules that governs play
+- combines rules into mechanics
+- creating the system and experience of the game
+- concept that underlies ,  sketch out the gameplay, fleshes out this system, crafting the nature of the experience by adding rules
+  - Work as part of the team
+  -  Generate the concept
+  -  Craft the rules
+  -  Write game and software specifications
+  -  Guide the implementation
+  -  Playtest the game
+  -  Refine the concept
+  -  Design the levels
+-  team effort
+-  Generate concept: initial, and be there to see it paly out , by playing, prototype, think of experience, for whom, platform
+-  technical limit
+-  trim down idea
+-  competive anaylsis
+-  prototype to pitch
+-  meet team objective, audience expectation, platform requirements
+-  Writing Rules:
+  -  Be concise and exact
+  -  Be firm
+  -  Can’t vs. must : avoid saying can't, say you must xx to xx
+  -  Instructions are rules too
+  -   Avoid too many special cases
+  -   State the game’s goal upfront
+  -   Tell the rules like a story\
+  -   examples
+  -   play into phases: different phase has diff rules
+-   Game and software specification
+  -   spec, outline functionality
+  -   wireframe of UI
+  -   visual direction of artist
+  -   talk to groupmate throughly
+  -   concise, so not boging down others
+    -   **General summary**
+      -   Table of contents
+      -   Story/theme information
+      -   General look and feel
+      -   Summary of gameplay
+      -   Information architecture
+      -   Specifications for specific features
+    -   Table of Contents
+    -   Story/Theme Information
+    -   General Look and Feel: general, not too over narrowing
+    -   Summary of Gameplay
+      -   what happens throughout from loading to gameplay
+    -   Information Architecture
+      -   flow of interaction, menus and states (flowchart) wireframe
+    -   Specifications for Specific Features: think of variables, precisely how to interact
+-   Guide implementation
+-   Playtest the Game
+  -   playtest answer to question of mechanics
+  -   as they move through don't tell them strategies
+-   Refine the Concept
+-   Design the Levels
+  -   Be empathetic
+  -   If you can’t beat your level, then it’s waaaaaaaay too hard
+  -   Design for the general audience, not the hardcore
+  -   Ease players into the game
+  -   Don’t forget to challenge players
+  -   Build levels around a central concept
+  -   Teach players to play the level
+  -    Give players room to explore : let them try the skill they learn before
+  -    Occasionally break your own rules (carefully)
+  -    Create a plan
+  -    Vary your levels
+  -    Refine, play and refine
+  -    Playtest
+-    Be Empathetic
+-    How to be designer
+  -    challenge the rule to see when game breaks
+  -    try casual games
+ 
+## Casual Game Design Chp 3 play is the thing pg 39
+- The Liminal Moment : playful activity transforms into a game
+- The Rush to Complexity : doom to graw
+- The Push toward Simplicity: casual 
+- Patterns of Play:
+- The National Institute for Play 
+  - Attunement play" brain and emotion
+  - Body play and movement
+  - Object play
+  - Social play
+  - Imaginative and pretend play
+  - Storytelling-narrative play
+  - Transformative-integrative and creative play
+- Sutton-Smith
+  -  Mind or subjective play : day dreaming
+  -  Solitary play: hobby, collecting
+  -  Playful behaviors: play tricks
+  -  Informal social play: partying 
+  -  Vicarious audience play : film
+  -  Performance play: play music\
+  -  Celebrations and festivals: birthday
+  -  Contests (games and sports): sports, card game
+  -  Risky or deep play: sky jumping
+-  Tapping Play for Games
+  - Physical play
+    - quantifiable outcomes
+    - The simpler the game, the faster players will understand and get into the game 
+    - However, simple games will likely be dominated by players with particular abilities that match the game’s core mechanic
+  - Playing with others
+  - Playing with things : Sorting and matching included
+  - Playacting: provide motivation
+  - Daredevilry or pushing your luck
+- Defining Games
+  - agon, huizinga recap
+  - desinger's definition
+    - intrinsic
+      - Governed by Rules
+      - Uncertain
+    - extrinsic
+      - Voluntary 
+      - boundaries
+
+
+## Casual Game Design Chp 9 Chaining
+- adding vector add tension
+  - more things to click on
+  - clear reward and feedback
+- Chaining mechanic in diner rush
+  - giving point each step in the process
+  - can be deadly when player find optimal strategy
+  - player want to win, not to have fun!
+  - chaining: perform multiple action in a role
+  - must line up, forces player to not use the optimal
+  - reward and risk
+  - can match color.
+  - no chaining in the beginning -->chaining -->ignore chaining again (keep it fresh)
+  - chaining only work if it is not same as core mechanic requires
+  - chaining shape player action
+  - push for luck, risk for higher reward
+- Too many vectors can be confusing, chaining is one possible vector
+- secondary vector should run towardsd the main
