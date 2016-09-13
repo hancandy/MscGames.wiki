@@ -51,7 +51,33 @@ assignment:
 - analysis why are they doing better or worse, aspects, make a grid
 - talk to people, see if they agree
 
+- death in game (not good) 
+- 5 pages
+- 3-5 people
+- hand in 5 identical assignment
+- no fixed referencing: recommend APA
+- 24000 characters, A4 +-10%, bibliography <-- can use reading, external source
 
+motivations
+visual 
+conclusion and recommendation
+- 2 games , said to be the same
+- ask people
+- use examples
+- research, use model, which game and why
+- unpack, diagram, 
+- conclude, criticize
+- have to come up with something on your own, make typology that is better
+- e.g. types of respawn in platformers, function
+- camera angle in horror game
+- jump scare
+- non core objects
+- toilets in horror games
+- QOA?
+- broken light?
+- news paper/ notes in horror game/narrative
+- location based?
+- 
 # Reading notes
 ## Björk, Staffan, Sus Lundgren & Jussi Holopainen (2003): "Game Design Patterns,” in Proceedings of Level Up
 - Game instance/session and play session (logically and temporally delimits the activity of playing a game from other
