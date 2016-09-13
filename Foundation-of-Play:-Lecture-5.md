@@ -10,9 +10,37 @@
 Lars Konzack 7 layers is typology, it can categorize things, makes rules. and you can choose
 Alliott avedon is typology? "the" seems to suggest its exhausive. But he claims some are optional. not very systematic
 Echo chamber: getting narrower and narrower
+Jussi Holopainen/Staffan bjork "game design pattern" : not much clarity, not how they relate to each other. hierachy?systemic?
+MDA: 
+Game ontology: interface, rules, goals, enetity: group things together. Rules: things fall (by mechanics) and winning rules are different
+prototype theory: strong and weak examples of stuff. sometimes no perfect examples
+  - yes/no -> game or not?
+  - more and less like -> more xx-like 
+  - but still, it's comprehensive, it's still too much
+  - it tries to cut corner: obj is too complicated, we only focus on actions
+  - first aid: pick up? or is it a spot with a sign? without a uniform shape. Sometimes it influences to value other than games, selling->economy
+  - take away: try to exclude if an aspect breaks everything
+ Aarseth... Multi-dimensional typology of game
+ - stacking ideas
+ - seems way too big, but still not way too big
+ - 13 dimension, 30 variables = 55296 types!
+ - still kinda top down
+ - with a lack of example, is it not made?or logically impossible?
+ - sometimes theoratically works but not in reality
+ - if too many lack of example, maybe you asked the wrong question
+ - incremental improvement: e.g. multiplier
+ - e.g. Be narrow: study  menu screen for some specific use, a genre or ? doesn't have to be useful for everything, just good at one thing
+ - call of duty and cs the same? - what about campaign? code, responsibility? level design? CS improve, getting better, call of duty? Saying two games are the same, bring people closer to studying the difference more focused
+ - think of two similar game, and use some filter to study it
+
+granular: more details
+Genre:
+- matches game, hidden object game
+- genre is very important for marketing, but not working so well, so make less
 
 
 
+One thought:
 back by subcategory? use a weighting method to find a score = e.g. how many percent similarity
 Or, using the genre, as what we understand, to make a score, and then let user vote up and vote down, 
 is it possible to draw up a tree looking at the relationship.
@@ -22,6 +50,8 @@ assignment:
 - find one game, look in 10 similar ones in the same category
 - analysis why are they doing better or worse, aspects, make a grid
 - talk to people, see if they agree
+
+
 # Reading notes
 ## Björk, Staffan, Sus Lundgren & Jussi Holopainen (2003): "Game Design Patterns,” in Proceedings of Level Up
 - Game instance/session and play session (logically and temporally delimits the activity of playing a game from other
