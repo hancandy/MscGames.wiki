@@ -1,9 +1,140 @@
 # Lecture notes  
+- Free to play game: this is free, you can give money if you really like it
+  - what can they get out of it. give them what they want, so they are willing to pay
+- Vocab
+1.   - player exp
+  - game mechanics : actions player can take
+  - challenges: actions challenging within environment
+  - rules: boundaries
+  - context: situation
+  - later 4 will assist the player exp
+  - these concepts are good for **analysis**, not good for **design** as they are too low level
+- Game developement : make a piece of software, work with other people, fix milestone
+- Game design: creative. how to materialize player experience
+- Spelunky
+  - good use of game loops and metagame
+  - mechanics: 
+    - jumping, shotting ropes, attack, pick up, throw, walk+run, purchasing, climbing, crawling, bombing create enviornment, digging
+  - Rules:
+    - 4 hears at start
+    - reset at death
+    - after 2.5 mins the  ghost comes
+    - if you want to steal, then you want to kill the shopkeeper, if he is angry then you are screwed
+  - Challenges;
+    - levels and hearts
+    - permadeath
+    - resource as oppose to speed
+    - ghost
+  - Context of paly:
+    - secrets (eggplant run)
+    - local multiplayer
+    - single player multiplayer experience
+    - daly challenge
+    - unspecified session duration
+  - summary
+    ![1473844265709.png](https://raw.githubusercontent.com/hancandy/MscGames/master/_wiki/img/Game-Design%3A-Lecture-6/1473844265709.png)
+    - extra: move>ritual>reach a secret level>move
+    - on top of loop, new object can appear 
+- More about loops
+  - Minecraft: mine>craft>build>explore>mine..... -->loop
+  - WoW: explore >find quest >quest>travel>attack>collect>return>quest>get xp>level up>explore
+  - all games are loops of meta meta mechancis that constitue player exp.
+  - loop make it easy to monetize
+  - metamechanic: e,g, move , but it means run, climb.....
+  - from game rules and mechanics -->use it to design loops
+  - We can change the loop throughout the game
+  -  you need to know what a concept is to use it, so you need to define it, but you shouldn't use it on other things outside of the context, so no need to go too depp in it
+  - What is loop
+    - sequence of action that is repetition
+    -  where game and play overlaps
+    - basic element of play
+    - repeated throughout the game
+    - learnable,devleop skills
+    -  we can talk about atoms that are joined together
+    -  a colletion is atoms
+    -  the atoms of game design
+  -  Core loops
+    -  main actions that have to be performed to progress in the same
+  -  Secondary loop:
+    -  reinforcing the core loop, providing variety , expanding game play
+    -  e.g. building farm in minecraft
+  - sometimes secondary loop becomes core loops
+  - Characteristics of loops (what is good loop)
+    - clear progress: they know what they are doing, and why, where is the loop they are in
+    - easy to learn: ask playtester to identify the loop, if they don't then it's not easy to learn. if not easy, they drop it
+    - Replayable: Rewarding to master 
+    - Deep: no. combination of options in a system. combination of loops and possibility of space. 
+      - how many loops in a particular space?
+      - how many combination of loop needed to explore the space.
+      - how hard to master e.g. build
+      - how much can you e.g. mine 
+      - variations
+  - FPS loop, role player loop, narrative game loops = immersive game
+  - Exercise: identify core loop in games of your choice, draw them
+  - Norman's 7 stages of Action : all technologies have loops, used in any interactivity
+    - Why important:
+      - gulf of evaluation, gulf of execution
+        - for instance: loop speed, closeness (when is the action closed: aggregating values)
+  - how do pa=layer knows they have completed a loop
+    - a lot of juice in that
+    - conventional interaction desifn > problem >technology >solution
+    - designer are programmer
+      - loop always involved processing from machines and the feedback remember: programmer design, too
+- Metagame
+  - people care about when they paly game
+  - when, how d owe expeience plasure, around the metagame
+    - the rules allowed the game to be changed
+    - any action knowledfe outside of the game loop that ahs an influence of the game
+    - outside of the loop but has an influence on the experience in the loop
+    - out of game info that affects ingame decision
+    - game economu
+    - social context of play
+    - fiction
+  - Metagame as info
+    -  info players know to be used to gain adv in core loop
+    -  fag, social community, experience (e.g watch videos to figure out secrets, use the info to play the game)
+    -  we need to design into the game what the players knows
+    -  spelunky: pgc levels, but also platform games
+    -  as seen on TV: lost
+  -  Metagame as economy
+    -  all game has econoy, some are part of the game
+    -  some resources management ooutside loop (social. e.g ask friends to get resource, it's outside of game)
+    -  play to win vs pay to win
+    -  making game eonomies porous
+    -  balance?
+    -  you shouldnt need to pay to play better
+  -  Metagame as context
+    -  core loop are played infocused session
+    -  social game/ f2p want to extend that
+    -  actions associated to the contect of playing , not the activity of playing
+    -  farmville : make it viral, engaging, how does context affeect core loops
+    -  design the contect of paly as parrt of the game
+  -  Metagame as fiction
+    -  empathize with world, characters and stories
+    -  part of metagame
+    -  inform core gameplay
+    -  also engage players
+    -  contextualizrs
+    -  design the game world to ocmmuncate your loop
+    -  illusion of a space that is not there
+  -  Gaem paly
+    -  loops as system
+    -  maetagame as engagment
+    -  design system4
+    -   think abouthow meta ame affect the loop4
+  -   play loops metagame
+  -   always start with core loops.
+  -   deisgn meta:
+  -   see what fis better: econ or social or blabla.
+    -  
+
+
 # Reading notes  
 
 ## Characteristics of games chapter 4
 - Game can have another game in them (subgame)
 - explicit subgame
+- 
   - games that contain subgame
   - games that are collection of subgames
   - games with distinct stages that change into another subgame
