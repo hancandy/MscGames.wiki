@@ -308,26 +308,44 @@ huizinga= cultural history
 - games as extension of narrative and drama limiting ->simulation
 - Ludology: study games in general , videogames in particular, 
   - games are not held together by a narrative structure
+- used to be limited, but not with current tech
 - simulations were used by scientist to predict complicated system
+- Eletronic texts: my Espen Aarseth : cybertext
+- Simitios : simulation semiotic
+- simulation : model a system through a different system wich maintain some of the behaviors of the original system
 - simulation can let player to modify behavior of system. 
-- playing and watching is different experience 
+- Traditional media is representational not simulational 
+  - simulation cannot be understood just through its output
+  - playing and watching is different experience 
 - Advergame:
   - downloadable or web-based game created solely for product placement
+  - conveys an experience related to the product sold
   - yes it gives a message on the product, but main purpose is to entertain
   - tool for persuation
-- Games are not isolated experiences, have many iterations
-- Games hae rules
-- play many times it is nver fixed
-- interactive narrative is the goal for new media
+- Strike simulation not the same as stroy telling
+  - allow modification to the story, in serverl sessions
+  - Games are not isolated experiences, have many iterations
+  - not just a sequence of events, also have behavioral rules,
+  - sequence of events is never fixed
+  - result is a consequence of performance, players are responsible
+    - sometimes can be out of player control too
+- Traitionalal media wants to include interactivity , interactive narrative is the goal for new media
+  - Boal iinvites audience to play the protegonist role, debate through performance
   - problem: pretend to give freedom but maintain narrative coherence
-  - If games have rules that can be manipulated, accepted, rejeted and even contested
-- Paidia: children, early play
+    - can't interrupt and modify it
+  - simulations don't! it is required to hava player action
+  - Simulation's key is rule: rule can be manipulated, accepted, rejeted and even contested
+    - SimCity: manipulation rule: allow same sex relationship, but does not encourage it or lead to winning
+- Paidia: children, early play, no rules to define a winner and a loser
   - Simcity: leave the players to decide goal
 - Ludus: social rules, closed product that can only be explored within rules defined]
-- 3 Levels
-  - 1. share with narrative: representation and events
-  - 2. manipulation rule : possible to be gay in Sims, can shoot prostitute in GTA, but they are not goals, just possibility
+- 3 Levels of simulations
+  - 1. share with narrative: representation and events : objects, characters, background
+  - 2. manipulation rule : what players are able to do , not the goal, most peaidia games 
+    - possible to be gay in Sims, can shoot prostitute in GTA, but they are not goals, just possibility
   - 3. Goal rule: what the player must do to win
+    - look through actions and encorage some
   - 4. Metarules: a rule that states how rules can be changed: mods, opensource, it is the author's decision to make it available, so it's not death of author
 - Simulations are alternative, not replacement, different (not better) way to see the world
+- limitation: it is just approximation
   - narrative =past, drama=present, simulation=future, what may happen, assume change is possible
