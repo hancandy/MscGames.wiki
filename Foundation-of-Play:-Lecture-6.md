@@ -17,7 +17,7 @@ Boardening procedurality:
  - know how to create sytsem, anticipate cultural context influence output of system once it is runnign in the world
  - hard to predict human system interaction
  - more arguements for proceduralist
- ## [Against Prodedurality](http://gamestudies.org/1103/articles/sicart_ap)
+## [Against Prodedurality](http://gamestudies.org/1103/articles/sicart_ap)
  The proceduralists
  - history
  - application
@@ -31,7 +31,7 @@ Boardening procedurality:
  - rules facilitate play, but not determine
  - proecedurailst: deny player as an individual, capacity for player to effect the game
  Against procedurality
- ## Aarseth, Espen (2014): "Ontology,”
+## Aarseth, Espen (2014): "Ontology,”
  - Ontology: study of the nature of games
    - their mode of being or existence
    - and of variation within their domain
