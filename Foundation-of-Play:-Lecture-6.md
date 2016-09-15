@@ -1,6 +1,6 @@
 3# Lecture notes
 # Reading notes
- ## [Treanor, Mike/Mateas, Michael (2013): "An Account of Proceduralist Meaning](http://www.digra.org/wp-content/uploads/digital-library/paper_465.pdf).
+## [Treanor, Mike/Mateas, Michael (2013): "An Account of Proceduralist Meaning](http://www.digra.org/wp-content/uploads/digital-library/paper_465.pdf).
 - proceudualist: seeing games as a set of rules
 - Mentalist: how individuals and communities create meaning through play
 Boardening procedurality:
