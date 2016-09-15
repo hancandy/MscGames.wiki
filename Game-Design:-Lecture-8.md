@@ -1,0 +1,2 @@
+- prototypes inform about the proccess of product dedig
+- variation is a result of matching the appropriate visual language to the intended purpose of the rendering
