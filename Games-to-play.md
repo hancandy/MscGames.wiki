@@ -14,6 +14,7 @@ Others:
 - 80 days
 - fall out
 - dark room sex
+- Spelunky
 
 Played:
 - Halo
