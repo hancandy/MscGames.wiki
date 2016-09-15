@@ -1,4 +1,39 @@
-3# Lecture notes
+# Lecture notes
+- Duality: Game is both system and process, they depend on each other, no VS
+- no fixed relation
+- Signifier-signified relationship: 
+  - Euro coin: one side is same, one side different
+  - signifier is the sign, signified is the thing being signified, what it points to
+  - Icon : similarity e.g. photograph. an image of yourself
+  - Index: cause-effect e.g you see smoke, there must be a fire
+  - Symbol: arbitrary, abstract e.g. bio-hazard image without words convey "don't touch", regardless of culture, language. e.g. red cross for health, it's christian 
+  - Broken umbrella ->interpretant: failed protection from rain --> someone got wet
+- Syntagm andy Paradigm:
+  -  Syntagm: order ans structure : e.g the sequence ,the order, the relation, how things relate to each other
+    - Syntex = mechanics
+  - Paradigm: interchangeable: different action, change one element
+    - Skin, look of game
+- Denotation and Connotation
+  - Denotation: direct reference, primary meaning. more or less universal  e,g, see cloud says cloud
+  - Connotation: secondary meaning . associated concept, potentially individual
+  - Semiotic Square
+    - What is 
+    - What seems to be
+    - What is not
+    - What seems not to be : might!
+- Family resemblance: share a pool of features
+- Referentiality: different monopoly? different tetris? referentirality is optional
+- Tetris can be seen by Janifer as office desk piling op
+- Nonerferential game should not be called abstract, usually it's the subject concept is abstract, 
+- Concrete poetry form shapes : apple apfel, silencio
+- should they be called concrete, it point out the core property, internal reference
+- jesus hitler tetris, slave tetris (stacking slave in a boat)
+- Reskinning get change so much\holocauster tycoon, kz manager millenium, castle wofensstein concentration camp
+- THrere are procedures, mechanics, they are important, 
+- impossible to see a real procedure, because player perceive the game. 
+
+
+
 # Reading notes
 ## [Treanor, Mike/Mateas, Michael (2013): "An Account of Proceduralist Meaning](http://www.digra.org/wp-content/uploads/digital-library/paper_465.pdf).
 - proceudualist: seeing games as a set of rules
@@ -14,9 +49,21 @@ Boardening procedurality:
  The Proper proceduralist
  - player needs meaning
  - if no meaning in relation to life, they stop
- - know how to create sytsem, anticipate cultural context influence output of system once it is runnign in the world
+ - know how to create sytsem, anticipate cultural context influence output of system once it is running in the world
  - hard to predict human system interaction
  - more arguements for proceduralist
+ - Simulation
+   - subjective because some elements are chosen to model
+   - convey some message
+   - cannot escape subjectivity and ideology
+ - Define mechanic:
+   - show the sign to people? it's like a simulation, not just process
+   - or press a button at the right time?
+ - Procedural arguement still needs signification
+   - mcdonald game , or fast food shop game, not abitrary
+- If games are system as  simlulations, send messages, what about glitches.
+  - choice of included certain elements sends a message
+  - glitches is part of  the game, does it have a message
 
 
 ## [Against Prodedurality](http://gamestudies.org/1103/articles/sicart_ap)
