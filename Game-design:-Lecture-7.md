@@ -1,4 +1,5 @@
 # Group discussion
+- Light park
 - Dogma: one interaction, material, but with open possibility
 - comment: 
   - put people there, how to engage people to perform
@@ -8,3 +9,16 @@
   - possibility is limited, how to interact with others
   - no flow: what if there are no people there
   - pacing: how long people stay there
+  - 2hr reading
+  - .5 hw
+  - .5 hr groupwork
+  - .5 activity and website
+- Airplane park:
+  - Why are they areas we don't usually play in
+  - connect the context and the idea
+  - why digital river: different from the rest of the rest. Stop the analog play
+    - explain why?
+  - Good flow and pace
+    - resources scarcity
+      - not enough seat? i should go to another place
+- 
