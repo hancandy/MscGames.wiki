@@ -1,4 +1,123 @@
-#Lecture notes
-#Reading notes
+# Lecture notes
+# Reading notes
 ## Computer Games as Narrative
-- 
+- Ingredients of narrative: character, events, setting, trajectories leading from a beginning state to the end state
+- Narrative boosted by technology
+- Elective affinity?
+- Ludologists: 
+  - Espens Aarseth, Conzalo Frasca, Markku Eskelinen, Jesper Juul
+  - Games are games, not narratives
+  - stories are just ornaments or gift wrappings
+  - If games seen as stories, can't understand difference and intrinsic qualities
+  - luodlogy develope : Social study of game
+    - Johan Huizinga, Roger Caillois
+    - rules distinguish game, not theme
+    - focus on gameplay, set of actions within rules
+- Arguments:
+  - games and narratives have different feature
+    - Rkselinen and Juul
+    - 1. build on story doesn't mean they are story, no narrators and narratees
+      - But: "you killed a tiger" there is a narrator
+    - 2. re-arrangement of events
+      - cutscene has no interaction either
+      - flash back (in Sims, to correct action) can re-arrange events as still narrative?
+    - 3. Narrative has fixed order of events
+      - But Juul: progression game , where player solve problems in rigidly prescribed order
+      - free order is only bad to story when they result in incoherent sequence
+    - 4. Narrative must present events as past
+      - cannot have interactivity and narration at the same time because you can't influence things in the past
+      - But: political candidate speech can narrate on the future
+        - Also, people experience the events as in present, apprehend it as now
+      - Even if all true, still not like game cant suggest story, just do it in different mode
+    - games are simulation, narratives are representations
+      - Frasca: modification to the story. Simulate is to model a system through a different system which maintain some behavior of original system
+      - dynamic system to dynamic process
+      - But: tetris does not model anything outside it
+      - Instead, State transition. games are state transition machines
+        - finite set of states
+        - input alphabet (possible action)
+        - next state transition
+        - start state
+        - one or more end states
+      - so, may not be story, but can be machines for generating stories, actualizes stories allowed by the system
+    - Games are like life, and life is not a narrative
+      - Aarseth: outcomes are real and personal like real life, not story
+      - But: outcome is evaluated in practical goal in life, can't win in life, but succeed in satisfying some need
+        - outcomes are intrinsic, but it's the avater, not real life person 
+      - Kendall Walton: literal fiction is like game -> make believe ->bring closer to narrative, not life
+      - Aarseth: relative freedom of choice
+        - they make events happen rather than describe them
+        - But: player has no idea of the consequence of action, can't play intellegently, 
+        - So: players are also half a spectator
+        - Yes, interactivity bring games closer to life
+          - But: not responsible for game actions
+- Telling stories about games:
+  - Aarseth: methodological approaches to game analysis 
+    - included his experience of the game, like a story
+  - Murray: tetris as a story
+  - Author: story comes first, as it's core human activity
+    - possible to tell story, not stories in itself
+    - Narrative in games must reside in the concrete structure, not abstract deep structure
+      - Murray is subjective interpretation, not narrative
+    - A game that is narratively designed, must
+      - include actions that are not just winning and losing, but fulfilling a concrete goal
+      - fictional world
+    - Practical: ensure survival
+    - Ludic: provide entertainment
+      - physical, symbolic, game-specific
+    - Mimetic: can simulate practical or ludic action
+- The Aesthetic and Functional Question
+  - Aarseth: adventure games seldom contains good story
+  - if debate morality,game pace, strategic appeal will suffer
+  - bottom up structure: input of player ; top down: narrative
+    - Too broad: incoherent, too narrow: boring
+- Costikyan: gaming is not inherently a story telling medium
+- Author: story is affective hook that lures player
+- David Herman: narratively organized systems for playing
+- If there is interesting story to tell: use novel, film
+- Callios: 
+  - Ludus = Jesper Juul's prototypical game situation
+    - rule based, quantifyable outcome, values attached to outcome, attached to outcome, effort
+- Combination of Ludus and paidia!
+  - killers and achievers = ludus
+  - socializer, explorer = paidia
+  - killer and achievers ignore story, socializer share story, explorer explore stories
+- Walkthrough:
+  - explore world is more important than solving problems
+  - Game camera boost in-game world as narrative: use screenshots and share and tell story
+- Methodological questions
+  - Jesper Juul: most video games also has fictional world
+  - can't ignore: immersing oneself in an altenate reality
+  - 1. heuristic use of narrative: abstract: need to learn, if there is a car, no need to teach player how
+  - 2. Roles and manifestation of narrative
+    - narrative script
+    - player written narrative
+    - narratives that lure player
+    - narrative as reward
+    - microstories told by nonplaying character
+    - narratives players make out of the materials provided by the game
+  - 3. structural types of game narrative
+    - progression: flowchart, fixed, predominantly linear
+    - emergence: playground, own goals in narrative possibility
+    - discovery: one layer is unstructured and contolled by player, another is pre-structured embedded within discovery
+  - 4. how game story is dynamically revealed
+    - how much top down, 
+  - 5. Map the fictional world and objects against rules
+    - Obj internal to fictional world attached to rules:
+      - can manipulate, fulfill both strategic and an imaginative function
+    - internal not attached to rules:
+      - can't interact, only imaginative
+    - external attached to rules:
+      - buttons in menu, strategic
+  - 6. connection between gameplay and narrative
+    - many ways or a connection
+    - problems grow out of theme or arbitrary
+    - when solving a problem, understand the narrative logic or not
+  - 7. Whether rules and events are consistent with fictional world
+    - sometimes action does not cue the players into expecting, e.g. med kit in boxes, don't make sense. only trained player knows
+  - narrative concepts: imaginative dimension
+  - 0combination of strategic action and make believe
+  - ludologist approach is focused on hardcore gamer, comeptitive and modify rules
+  - Ludo-narrative: how the fictional world, realm og make believe related to the playfield 
+    
+    
