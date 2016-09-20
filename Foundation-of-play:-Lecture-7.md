@@ -1,4 +1,43 @@
 # Lecture notes
+- Narratology
+- story making seems easy but it isn't
+- narrative means not necessarily: perceived as narrative, narrative properties, fiction, nor story, seperate concepts
+- **traditional**
+- Aristotle: poetics/drama is complete whole of a certain magnitude that has beginning, middle and end
+  - but: this only describe a frame, true for simplest of story
+  - a construction that is finite(has an ending), bounded( has begin and end), selective (thing might have happened, but not part of the story), authored and intensional (therefore computer generated story is another thing, not result of creativity, collective thoughts)
+  - mimesis, Catharsis
+  - six element of drama
+    - best of story telling
+    - plot, character, thought, speech, melody(hearing, melody of language), spectacle(a bunch of people on stage, somethings happening)
+  - Mimesis: classic
+    - peripetia: reversal: might be more than 1. good->bad 
+    - hamartia: mistake, tragic flaw: kill something wrong
+    - Anagnorisis: recognition: realize despite all this is good, find out things
+  -  Catharsis : Drama is always about purification through suffering, see others suffer, and relate to ourselves: others have it bad, i feel better about myself
+-  **Contemporary**
+-  Ryan: transmedial definition of narrative
+-  mental image (no need to see), with agents and objects(spatial dimension) (first step)
+-  not fully predictable changes (things that must happen - fully predictable is not a story) 
+  -  non-habitual physical event( things have to happen, it can be  intentional ) temporal dimension.  (second step)
+-  physical event have causal relation (sth happen is just reality, not story. We want to find out why? when? strange causal relation)
+  -  and be associated with mental states and events (it's not a real world, we attritbute cause and effect
+  -  a network of coherence motivation, closure and intelligibility - logical, mental and formal dimension (third step) 
+- Elements of narrative
+  - Story = what discourse=how
+  - Existent: our world
+  - Events: Fabula: events in chronological order : just pure logical order
+    - Plot: temporal and causal sequence: most common
+      - sth happened in the past, and lead to what is happening now, so they are not told in real time order
+    - Focalization: e.g. first person, telling using the character's voice
+    - sign chain: medium, materaility: comic or film or game
+- Constitute events (kernel): define the story, makes it the same story
+- Supllementary events(satellites): events that fill out the discourse, change it, it will be another discourse, but the same story
+- Absolute chronology is very rare. depend on discovering something that did(not) happen
+- if because A die and B dies out of grief (why), then there is a causal relation -> it is not Fabula already. because things are connected. 
+- Narrators:
+  - entity who is telling the story: not the author but the voice who tells
+  - Akira
 # Reading notes
 ## Computer Games as Narrative
 - Ingredients of narrative: character, events, setting, trajectories leading from a beginning state to the end state
