@@ -38,6 +38,14 @@
 - Narrators:
   - entity who is telling the story: not the author but the voice who tells
   - Akira
+- Tutorial
+  - Facade: play at home
+  - Passage (game)
+  - Save the day http://paperdino.com/save-the-date/
+    - narratively suggest the date can be saved
+    - gameplay suggests that it can be won: option, repayable
+  - closeur : emotionally satisfying ending
+  - agency over the storyline, but no agency on the character : emily, falicia
 # Reading notes
 ## Computer Games as Narrative
 - Ingredients of narrative: character, events, setting, trajectories leading from a beginning state to the end state
