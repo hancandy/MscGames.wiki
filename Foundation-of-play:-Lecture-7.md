@@ -120,4 +120,29 @@
   - ludologist approach is focused on hardcore gamer, comeptitive and modify rules
   - Ludo-narrative: how the fictional world, realm og make believe related to the playfield 
     
-    
+## Cambridge introduction to narrativ
+- narrative is the principle way in which our species organizers in undersanding of time
+- without understanding narrative, we dont understand what we see, cannot find meaning
+- narrative: representation of an event, or action
+- need narrative coherence
+  - need to be compact and definable
+- recounting or telling of event, needs narrator and narratees 
+- if not exist before , it is presentation, not representation
+- there is time in narrative, time in the story, e,g, pacing give you a sense
+- story is an event or sequence of events
+- constituent events: core, move story forward
+- supplementary events are not necessary for the story
+- framing narraitve: e.g. 1000 nights, might have effect on narrative
+- Paratext: out side of story
+- hypertext: combine picture and sound, can move player to virtual space
+  - is it we look for story
+  - or sth else than story
+  - life and roleplaying is not narrative, no pre-existing story
+- Narrator is an instrument used by author
+- direct and indirect discourse ; direct indirect thoughts
+- Voice: first person, second person or thirf
+- Focalization: the e=lense in which we see character and events
+- Distance: narrator's degree of involvment
+- Reliability: how much we can trust narrator interpretation
+- Free indirect style: allow character voice to take over temporarily the narrator voice
+- 
