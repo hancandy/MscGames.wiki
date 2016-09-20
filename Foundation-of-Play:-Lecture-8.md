@@ -42,3 +42,13 @@
   - real world exchange rate, trade between players
   - fictional money is just decoration
 - there are fictional elemetns in games but not as dominant and important as virtual or real elements
+
+## Narrative of truth
+- story and discourse, and reference to real world
+- fiction is an intension, can get if from cover, word of mouth (paratext)
+- fiction can encompass all forms of historical writing
+- fiction or not : referential function: we expect nonfiction to try best to tell truth or actual events, it's falsifiable
+- fiction: arouse great feelings of approval or disapproval
+- fictional truth in fiction: meaning, idea about the world, not in the world
+- facts must be interperted
+- ?
