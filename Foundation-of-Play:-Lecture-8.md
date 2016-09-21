@@ -51,4 +51,31 @@
 - fiction: arouse great feelings of approval or disapproval
 - fictional truth in fiction: meaning, idea about the world, not in the world
 - facts must be interperted
-- ?
+-  ?
+
+## [Documentary Games](http://www.tracyfullerton.com/assets/DocumentaryGames_tfullerton.pdf)
+- Docu-game : historical accuracy
+- attempt to align the play experiences of these games with non-fiction media
+Michale Renov: documentary practice.
+  1) to record, reveal or preserve
+  2) to persuade or
+  3) to analyze or interrogate
+  4) to express
+- Problem with "real" 
+- photo as evidence: not natural existential fact, but on a social, semiotic process
+- Simulation in court: free of visual representation in the beginning, not anymore
+- Medal of honor: proof of an underlying desire on the part of mainstream players to become immersed in re-created historical scenarios 
+- JK assisination game :purpose in creating the game was to finally put to rest the conspiracy theories that
+continue to surround the assassination
+  - but: different cues , and different feelings than the intended one
+-  Kuma Reality Games: something greater than game play, on the one hand, but more powerful than documentary on the other
+-  if simulation cannot be understood by its output, what can we understand about these games?
+  -  can you actually convey meaning ?
+-  game different from traditional media : uncertainty
+-  Uncertainty conclusion: dramatize a single historic narrative, an accepted truth, rather than to allow players to explore and engage with a specific moment in time?
+-  might not be able to convey the feeling of being in the event:  incapable of communicating serious emotions or ideas. 
+-  problems:
+  -  player knowledge or an outcome, how to let player agency affect that outcome
+  -  cultural acceptance
+  -  how to add understanding
+  -  
