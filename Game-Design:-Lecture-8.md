@@ -1,14 +1,86 @@
 # Lecture notes
+- what we do about what we have to do? playing game?
+- make a game to use: ballon, 2 player, 3 turns, there is a score, playtime does not exceed 5 mins
+- blow ballon with balloon 
+- hold balloon between legs and jump upstair
+- hit balloon with balloon, lose when round balloon on the ground
+- Lecture
+  - how to approach the constraints
+  - be creative, properties of the material: air, explosive, floats, unpredictable movement pattern, elastic
+  - number of resources
+  - rules are constraints
+  - material determine interactions
+  - material possibility first ->material constraints -> rules give constraints
+  - score -> agon
+  - designing by making > external project constraints plus limited delivery time
+- prototyping: what can be done, eliminate what should not be done
+- Two elements of the design process
+  - design is solving problem, then you can hack it ->what?
+  - Logical element: material(people! how people want to play, understand human kind, observe people), system, effects, market....
+    - first book: designing for people, it studies people: how big people's hands are, how long an arm is
+    - system: how does randomness work, dice game card game system
+    - market: when people play? how(people like hanging out,there is a reason why pokemon go release in summer)? where (country?) , this is part of design knowledge
+  - Creative: hard to teach
+    - learned by making things
+    - design is about find a problem and creating technology to solve it
+    - most appropriate solution that is as well a novelty one (not necessarily new)
+    - Reigns = tinder relate to another concept we already find playful
+    - Lifeline: exciting environment to be creative. help some astronauts, make narrative in mobile, make narrative episodic
+- Design Scope
+  - what are the minimum game units (rules, mechanics, challenges) that can be prototyped to test a concrete game function/mode/level
+  - Play experience ->loops: rules, mechanics, challenges 
+                               ->contextual
+                               ->aesthetic(video and videogames)
+                               ->Kinaesthetics(peel)
+    - what is the play experience that is linked with loops,  build prototype and test if it works. and with other parts, then you go on to test the whole thing, does this thing work
+    - approach : how the elements can answer to the question (play experience)
+- Prototype: minimum exploratory requirements that do not distort the overall (design) intention
+ -  minimum viable product
+  - it has to fit our goals
+  - it has to explore the play experience
+  - it can be rough : is this balanced, does it feel good, 
+  - evaluation should always be on play experience
+- We should build as many of the things outside of the game -> patch it together, and rebuild into final product
+- Include a prototype page: showing all prototype you have made as company want to know if you can prototype
+- Always define before building! decide what you are testing first before making the prototype
+  - Step 1: Define clearly the aspect of the play experience that are going to be tested e.g. it has score, so it is agon experience
+  - what type of play experience do we want to create, always identify intend play experience
+  - Step 2: Filters: all prototypes are filters -> material filters for the play experience (physical lens)
+    - what technology can i use to filter : e,g, aesthetic, 
+    - does it feel right -> kinaesthetic
+    - not the whole experience of the game
+    - manifestation -> tech aspect of the project, what form the prototype has, what is the prototype as technology (digital/analog/physical/conceptual)
+      - scope: how much is it filtering
+      - resolution: how true the result is regarding to answer question, accurate. E.g. in the lesson ex. you will not get balance, you can the competition part
+      - material: digital? analog? physical? conceptual
+- Prototype in Games:
+  - Osmos
+  - minimalist game design
+    - it's a general aesthetics, not a style
+    - prototype should not be complex, theme, not narrative, minimal control input
+    - prototype should be minimalistic
+    - all prototypes should be toys at the core (tiny software thing, digital toy)
+    - discard the complexity of the system
+    - interaction focused, comuunication of info, challenge structure or why is it interesting to play
+    - is the minial interaction pleasurable
+- PaPa y yo game by minority media: former EA employee
+- content, feature completed as beta is difficult
+- with prototyping toys it's more like sketching than prototyping
+- sketching is free, with idea
+- work on what to prototype
+- typo: usability is already taken into consideration
+- in prototype it is often the players do sth you don't intend. use prototype to figure out materials and people. discover user needs. a two way device, they will tell you sth. game proty and game in social context
+vertical slices?
 # Reading notes
 ## Lim, Youn-Kyung, Erik Stolterman and Josh Tenenberg. "The Anatomy of Prototypes: Prototypes as Filters, Prototypes as Manifestations of Design Ideas”.
 Choose some aspect, and others ignore, manifest a certain aspect
-prototype material is important, reosultion, scope, 
+prototype material is important, resolution, scope, 
 - Fundamental principle: its simplest form, filters the qualities designers are interested, without distorting understanding of the whole.
 - Economic principle :simplest and the most efficient way, makes the possibilities and limitations of a design idea visible and measurable.
 - Anatomy of prototypes: filters that traverse a design space and are manifestations of design ideas that concretize and externalize conceptual ideas.
-  - presentation prototype: to communicatae btw client and software manufacturer
-  - prototype proper: understnad and discover problem with the ideas
-    - breadboard constructuion realted questions within developement team
+  - presentation prototype: to communicate btw client and software manufacturer
+  - prototype proper: understand and discover problem with the ideas
+    - breadboard construction related questions within development team
     - Pilot system: closely resembles final product for final refinement
 - Anatomy: the science of bodily structure
   -  a description of possible shapes and structures 
