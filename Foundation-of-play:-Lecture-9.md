@@ -5,6 +5,40 @@
 ## Fernández-Vara, Clara, José Zagal and Micheal Mateas. Evolution of Spatial Configurations In Videogames.
 ## McGregor, Georgia Leigh. Situations of Play: Patterns of Spatial Use in Videogames
 ## Ashmore, Calvin and Michael Nitsche. The Quest in a Generated World
+- old reason
+  - Early games did not have the necessary memory space to hold the graphical details of designed levels
+  - generated levels would ensure a different experience on each play
+- procedural content has to be meaningful, if no context and goal ->tedious
+- two approaches
+  - open spaces or terrain
+  - dungeons and interior sapces: explicit constraints, use to partition the environment, genrate new levels
+- Quests
+  - a mean for structuing play
+  - properties: obj,task, sucess or failrue condidiont
+  - consisting of setting, space, challenge, and goal
+  - types
+    - explicit start and completion condition, eprsonal growth
+    - mission based, e,g, cs
+    - moticated by explotaion of a space: overcome obstavle e.g. locks
+  - condition:
+    - palyer made aware of the quest setting, understand the goal and obejctives
+    - must be suitaed in an accessible space, within which the plater has the capacity to fulfil specific goal
+    - goal must be attainable, there must be obstavles to challenge the player
+- Keys:
+  - should allow plater to perform new acitons: e.g. bombs
+  - finding out what is an obstacle, what and where is a key to overcome it, and finally using the key to master the challenge
+  - The puzzles tie the quest to the space of the game world
+  - procedural games need context!
+  - with keys, contextualize the procedurally generated game world and increase player involvement with it
+- implementation
+  - when player reach edge, sned msg to java bakcenf to create new tile
+  - backend has to analyze the current condition and choose suitable useful ones
+  - e.g. consider what key and lock exist . if generate lock, also need key, think of connection
+  - evaluater choose configurations that lead to the best overall result of game world
+- Conlcusion
+  - overcome two problem: the first is in actually creating the environment within the space
+    - second is in overcoming the lack of scene optimization that is available for static scenes
+    -  challenge occurs in defining the evaluators
 ## Fernández-Vara, Clara. Game Spaces Speak Volumes: Indexical Storytelling
 -  incorporate stories through spatial design
 -  Spaces are one of the obvious bridges between narrative and games
