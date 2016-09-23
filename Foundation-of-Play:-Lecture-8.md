@@ -1,4 +1,37 @@
 # Lecture notes
+from last lecture:
+- Frame: cognitive frame: time(doesn't matter outside of happily ever after)
+  - movie tries to obscure that frame from us
+- gaps: not everything can be contained
+  - Ingarden's concept of indeterminacy. 
+    - outside fram, not mentioned
+- fime overspecifity: literrature is always abstract, but movie is not, it's like photo
+    - things in the shot is important, it exclude everything outside
+    - it can also be that what is in focus, what is blurred
+- what make arts art
+    - specific objects that relate to each other
+    - environment
+    - it is in there: moment
+    - selective, has significance
+- How can games be art:
+  - it has a lot of holes, can't be how it's intended to be->bugs
+- Realism is not factuality (true events), not historical accuracy, not experientiality, not verrisimilitude (resembles what we see)
+- Fullerton: 
+- jk kennedy shooting:
+- role paly, social context, testing if possible?
+- how to learn about history, when i can't change it? how i simulate, how it looks?
+- games can challenge and question us in different ways than traditional media
+- Simulation: not about what exactly happened, but about changeable events: sth deviate history or event
+  - performance
+  - decision making
+  - external factor or context (music)
+  - indeterminacy: freedom to cheat the game.is not playing the game actually part of playing the game?? e.g. by not reenact the event. 
+  - simulating: no need to refer an origin, we can't really relate to. e.g. simulate plane that flies to mars. simulation of a mind construct = simulacra
+  - i am roleplaying, and not fiction
+  - Context: character, seetup is fictional
+  - 
+
+
 # Reading notes
 ## Juul, Jesper (2005): Half-Real. Video Games Between Real Rules and Fictional Worlds
 - not possible to deal with fiction in games without discussing rules
@@ -42,6 +75,29 @@
   - real world exchange rate, trade between players
   - fictional money is just decoration
 - there are fictional elemetns in games but not as dominant and important as virtual or real elements
+- three different labyrinth:
+  - model
+  - map
+  - entrance
+  - the shot
+- ficiontal since we look at it in fictional setup
+- something you walk in, is it real
+- fake gun is real piece of plastic not a real gun
+- behavior in game world is not fictional, like a car has properties
+- ludorealism: object exist in player reality, i have shot your avatar
+- things hat aren't really, but are : virtual
+  - we can't touch it
+  - but we can test it's value, and other playing the same thing can replicate it, verifiable within the game rules
+  - fictional becasue it doesn't have a function, the properties of a door
+  - fictional: only can be imagined
+  - virtual: manipulate: you can look through it, it has properties
+  - real: can be explored: walk through a llabyrinth physically and mentally
+  - real: money in diablo
+  - money is virtual: you use this piece of paper to get value
+  - game can contain real, fictional and simulated elements, 
+  - e.g. mental is fictional, sharpness is simulated, value is real
+  - door, wood is fictional (can't be burn), movement is simulated, state (open/close) is real - you can really see through it
+
 
 ## Narrative of truth
 - story and discourse, and reference to real world
