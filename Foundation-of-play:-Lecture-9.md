@@ -39,6 +39,8 @@
   - overcome two problem: the first is in actually creating the environment within the space
     - second is in overcoming the lack of scene optimization that is available for static scenes
     -  challenge occurs in defining the evaluators
+ 
+ 
 ## Fernández-Vara, Clara. Game Spaces Speak Volumes: Indexical Storytelling
 -  incorporate stories through spatial design
 -  Spaces are one of the obvious bridges between narrative and games
@@ -72,5 +74,7 @@
 - hostory and world can resotere behavior
 - story telling has potential to be coolaboration between player and designer
 - my notes game!
+
+
 ## Abbott, H. Porter (2010): The Cambridge Introduction to Narrative, 2nd ed. Cambridge,
 
