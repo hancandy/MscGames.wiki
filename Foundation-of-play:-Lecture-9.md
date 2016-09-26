@@ -1,6 +1,30 @@
 # Lecture notes
 # Readings notes
 ## Aarseth, Espen (2000): "Allegories of Space: The Question of Spatiality in Computer Games”
+- history of computer games
+- 3d space 2d world and other combination examples
+- distinctions
+- 1 =?
+- 2: the open landscape(simulation games), closed labyrinths(adventure, action)
+- 3: player’s level of influence to game world, smash windows
+- space is more than action and time and characterization
+- space and spatial representaion
+  -  ”Cyberspace”, she says, should be seen as a system of signs:
+  -  disagree that games make new space, it is generated, just regions in space (Leirfall)
+  -  a bunch of dont understand
+  -  virtual space only tell us that it can be simulated
+  -  reduction?spatial representation in computer games as a reductive operation leading to a representation of space that is not in itself spatial, but symbolic and rule-based
+  -  ?
+-  From Myst to myth
+  -  myth is symaaetraical, open and usually arranged around a central point
+  -  both unrealistic
+  -  so?i don't understand
+-  Conclusion
+  -  computer games can be classified by their implementation of spatial representation
+  -  relevance of a spatial perspective analysis to computer games
+  -   the problem of spatial representation is of key importance to the genre’s aesthetics
+  -   computer games are allegories of space :pretend to portray space in ever more realistic ways, but rely on their deviation from reality in order to make the illusion playable.
+
 ## [Jenkins, Henry (2004): "Game Design as Narrative Architecture,”](http://www.electronicbookreview.com/thread/firstperson/lazzi-fair) 
 - Quotes from ludologists about game and narrative
 - middle-ground position between the ludologists and the narratologists
