@@ -3,6 +3,52 @@
 ## Aarseth, Espen (2000): "Allegories of Space: The Question of Spatiality in Computer Games”
 ## Jenkins, Henry (2004): "Game Design as Narrative Architecture,” 
 ## Fernández-Vara, Clara, José Zagal and Micheal Mateas. Evolution of Spatial Configurations In Videogames.
+- she!
+- Cardinality: one, two, three dimension
+  - game play vs game world, it's different but related
+- discrete and continuous: 
+  - single screen, or extends beyond its limits (fragmented )
+  - segmentation:
+    - discrete: screen contains one fragment, reach limit ->refresg to different segment
+      - Usually every segment contains a challenge, maybe overcome the obstacles to reach the next screen
+      - affect game play. e.g. enemy won't follow
+    - continuous:with a scroll /  or moving the point of view of the player as she moves around
+- 2D single screen: complete view of the state of affairs at one glance allows developing global spatial strategies, god like, e.g. Sims
+  - wraparound, enrich and extend space, entity reaches the limits of the gameworld , it reappears on the opposite side
+- 2D, 1D gameplay
+  - discrete: extend space beyond screen by making different scene adjacent to each other, challenge and go to next
+  - continuous: scroll e.g. verticle racing game, move left and right
+    - wraparound
+- 2D, 2D gameplay
+  - discrete: metal gear, prince of persia, adventure, legend of zelda
+  - locked scrolling: the gameworld is advancing constantly forward, the player cannot speed up that scrolling.
+- 3D spaces
+  - isometric perspective, which allows the player to have a general view of the gameworld at a glance
+    - e.g. Marble madness, Sims city,  sims
+  - perspective,  vanishing points: battlezone, 
+  - invite navigation and exploration
+  - The concept of “camera” as the point of view has an important role, look around
+  - Most times, 3D gameworlds extend beyond the limits of the screen
+  - single-screen 3D games. Technic Beat
+- 3D, 1D gameplay
+  - no discrete example, so continuous by defect
+  - e.g. 3d racing game:  Gran Turismo
+- 3D, 2D gameplay
+  - discrete: gameworld is shown in captions, fade in to nect image as player choose direction
+    - slow down pace of navigation, so suited for puzzle
+  - continuous
+    - FPS: Wolfenstein, doom 
+- 3D, 3D gameplay
+  - cardinality is same, freedom of movement
+  - better sense of orientation
+  - discrete
+    - metal gear solid, spinning from top down to first person
+    - hampered, but ok for stealth game
+  - continuous:
+    - suit action game, unreal tournament
+- Conclusion
+  - tech allows space increase in size, beyond single screen, and complexity
+  - cardinality of gameplay space is minor than gameworld
 ## McGregor, Georgia Leigh. Situations of Play: Patterns of Spatial Use in Videogames
 - playground is a challenge of space
 - Game space in is fabricated representation of space
