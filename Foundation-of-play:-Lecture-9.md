@@ -4,6 +4,77 @@
 ## Jenkins, Henry (2004): "Game Design as Narrative Architecture,” 
 ## Fernández-Vara, Clara, José Zagal and Micheal Mateas. Evolution of Spatial Configurations In Videogames.
 ## McGregor, Georgia Leigh. Situations of Play: Patterns of Spatial Use in Videogames
+- playground is a challenge of space
+- Game space in is fabricated representation of space
+-  Ernest Adams argues that game space is “imaginary space may be thought of as the product of architectural design processes
+-  Architecture is a cultural artefact that extends beyond the physical world, influencing activity, and carrying meaning
+-  architechtual object can operate as metaphor
+-  game space defining where we play and helping to configure gameplay
+  - interpreted according to how it affects gameplay
+  - connected to lived space
+  - Clara Fernandez-Vara asserts “the screen is the basic unit of space in videogames, since it frames the interface”
+  - extend beyon screen: Mike Jones calls the macro mise-en-scene
+  - player conditioned by their bodily experiences in real space , reflect reality
+  - discrete from real space, yet remains dependant on it
+  - pervasive games: when game space is overlaid onto real space
+    - most prevalent in what Carsten Magerkurth, et al, call location aware games, which “regard the entire world, the architecture we live in, as a game board” 
+      - Triangler (TNO 2007)
+    - augmented reality games like Human Pacman
+  - Ubiquitous games: embedded game where virtual game space is contained within a specially constructed physical space
+    - augmented tabletop game
+    - tamagochi,, Pixel Chicks (Mattel),
+- Challenge Space: where the environment directly challenges the player.
+- Contested Space: environment is a setting for contests between entities.
+- Nodal Space: where social patterns of spatial usage are imposed on the game environment to add structure and readability to the game.
+- Codified Space: where elements of game space represent other non-spatial game components.
+- Creation Space: where the player constructs all or part of game space as part of gameplay.
+- Backdrops: where there is no direct interaction between the game space and the player
+- Jesper Juul points out “a game is a set of rules as well as a fictional world”
+  - physical rules are programmed: e.g. wall blocking things
+  - overarching= comprehensive
+  - intricate = very complicated and detailed
+  - inimitable = unique, immpossible to copy
+- Challenge space: map, multiple paths,mirrored space, super mario, need to understand the environment
+- Contest space: reality: war zone, football fields...
+  - resouce control, competition for resource: starcraft
+  - fight for mastery and domination over all or part of the game environment, control over spatail obj e.g. battelfield
+  - contest for survival or victory in combat: unreal tournamant
+  - conflict with an opponent that happens in game space
+  - environment does not form major part of gameplay, but notable effect: cover, chok points
+- Nodal space: activit link tto building type 
+  - overall structure to game space,  concentrating activity and defining the area 
+  - WoW, Sims, 
+  - subverting the normative values
+  - Game space structured by social layout 
+  - Structures gameplay
+- Codified spaces
+  - building carry meaning
+  - not a real thing but carry meaning, effects, represent sth other than itself, information or access to obejcts and effects
+  - connection to info that is in itself not spatial
+  - architecrue acts as simplifier from complex to icon
+  - narrative elements are read through spatial detail.
+  - e,g,respawn only in buildings
+  -  Game space as interface & information
+  -  Contains information in gameplay
+- Creation space
+  - game space can be constructed as part of gameplay
+  - can build and can destruct
+  - only when the destrcution has an impact on gameplay
+  - Becomes gameplay
+- Backdrop
+  - visually detailed but cannot be entered circumnavigated or interacted with
+  - usually in racing games
+  - if space is actionable, not backdrop
+  - no quality assigned to it, non interactive
+  - real architecture cannot be backdrop
+  - Not part of gameplay 4
+- Persuasive games have problems!
+  - therefore game focus on social interaction, passive contests and the more cerebral
+aspects of challenge space
+  - The patterns of spatial use come from reality, are refined and disseminated through videogames, and then released back
+into real space as ways of understanding space. Real space and game space in intersecting become played space.
+
+
 ## Ashmore, Calvin and Michael Nitsche. The Quest in a Generated World
 - old reason
   - Early games did not have the necessary memory space to hold the graphical details of designed levels
