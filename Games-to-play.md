@@ -1,3 +1,5 @@
+Gaem shop
+http://www.faraos.dk/
 Game similar to Game design course
 - Laza knightz   
 - Capsule
