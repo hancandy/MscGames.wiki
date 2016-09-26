@@ -1,7 +1,63 @@
 # Lecture notes
 # Readings notes
 ## Aarseth, Espen (2000): "Allegories of Space: The Question of Spatiality in Computer Games”
-## Jenkins, Henry (2004): "Game Design as Narrative Architecture,” 
+## [Jenkins, Henry (2004): "Game Design as Narrative Architecture,”](http://www.electronicbookreview.com/thread/firstperson/lazzi-fair) 
+- Quotes from ludologists about game and narrative
+- middle-ground position between the ludologists and the narratologists
+- Not all games tell story
+  - can be abstract, expressive experiential, closer to music and dance than to cinema
+  - tetris can be talking about society but it doesnt mean a story
+- many games do have narrative aspirations
+  - tap emotional residue of previous narrative experience
+  - need to understand how games relate to narrative
+- Narrative analysis need not be prescriptive
+  - game narrative discussion does not have to limit what other things game can do
+  - designer needs to learn narrative
+- The experience of playing games can never be simply reduced to the experience of a story
+- unlikely to tell stories in the same ways that other media tell stories
+  - particularity of games as a medium
+  - requires precise comparisons
+  - ludologist problem, no full understanding of the interplay between narrative and games
+    - too narrow: linear story telling
+    - too limited understanding:  too little on the process of narrative comprehension
+    - whole game, not elements of narrative at localized level
+    - narratives must be self-contained instead of serving one specific function
+- Spatiality, environmental story telling
+  -  space tells story
+  -  monopoly, dungeon and dragons
+  -  narrative, then must talk about game space
+  -  How often, for example, has science fiction been criticized for being preoccupied with world-making at the expense of character psychology or plot development?
+  - game designer use genres to reference– fantasy, adventure, science fiction, horror, war – which are most invested in world-making and spatial storytelling
+  -  “environmental storytelling,” which Disney employs in designing amusement park attractions
+    -  remind people of the previous narrative experience, e.g. pirate theme
+-  Evocative Spaces
+  -  draw upon our previously existing narrative competencies
+  -  transmedia storytelling, less depends less on being self-sufficient, more contributing to a larger narrative economy
+-  Enacting Stories
+  -  games as story usualy refer to enable players to perform or witness narrative events 
+  -  spitial stories  often dismissed as episodic
+  -  but, they are not badly constructed stories; rather, stories that respond to alternative aesthetic principles, privileging spatial exploration over plot development.
+  -   held together by broadly defined goals
+  -   micronarratives: on the level of localized incident Micronarratives may be cut-scenes, but they don’t have to be
+  -   The tension between performance (or game play) and exposition (or story) is far from unique to games
+  -   more stuff
+-   Embedded Narratives
+  -   a story is less a temporal structure than a body of information.
+  -   how to conrol player to receive info when and where, but same as soap opera, assume people miss episodes(indicate when to laugh?)
+  -   embedded = game is information space, a memory palace
+  -   embedded vs enacted?
+  -   mise-en-scene = leave trace
+  -   extreme embedded: look through docs,codes to find narratives
+-   Emergent Narratives
+  - narrative in the gameplay, but not as unstructured as life. It is sandbox, but not a blank screen, the sims have some degree of narrative satisfaction, choices have consequences, some actions are and are not possible, 
+  - procedural authorship
+  - choices about the design and organization of game spaces have narratological consequences
+  - in evoked narrative, can either be familiar world or frest perspecrive on that story through altering details
+  - in enacted narrative, the story itself may be structured around the character’s movement through space and the features of the environment may retard or accelerate that plot trajectory?
+  - embedded narratives, the game space becomes a memory palace whose contents must be deciphered as the player tries to reconstruct the plot
+  - emergent narratives, game spaces are designed to be rich with narrative potential, enabling the story-constructing activity of players.
+
+
 ## Fernández-Vara, Clara, José Zagal and Micheal Mateas. Evolution of Spatial Configurations In Videogames.
 - she!
 - Cardinality: one, two, three dimension
@@ -49,6 +105,8 @@
 - Conclusion
   - tech allows space increase in size, beyond single screen, and complexity
   - cardinality of gameplay space is minor than gameworld
+
+
 ## McGregor, Georgia Leigh. Situations of Play: Patterns of Spatial Use in Videogames
 - playground is a challenge of space
 - Game space in is fabricated representation of space
