@@ -1,4 +1,91 @@
 # Lecture notes
+Murray 4 properties of digital environment
+- procedural: can tell story if rules
+- participatory: agency
+- spatial: more info in computer
+Aarseth:
+- space is defining element in computer game, it's just about space, radical stance
+- as in book, it's all about time
+Lecture: General space->game space-> where play action takes place->as narrative ->2D space
+Space: 
+- ubiquitous
+- higher sphere concept.
+- place, region, zone. room are types of spaces
+- material(perceive), ideal(conceive), experiential (symbolic)
+- To perceive is to become aware of something directly through the senses. To conceive is to form something in the mind or to develop an understanding.So perceiving is merely seeing, and conceiving is deeper.
+- Deleuze/guattari: 
+  - smooth space: untouched by culture, e.g. ocean, nothing we can hold on to 
+  - striate space: sth we project in the world, sth with imagination e.g. maps with markers, routes, diving space among countries
+- Dimension : 1,2,3D. Full/void : without fill, hollow
+  - granularity: even a line has depth and height. 
+  - no 1D object, it can be concept only: e.g. distance between 2 dots, pixels
+- Projection of space: twisted dimension drawing interesting for our brain
+  - trying to make sense of it, and project ourselves there
+  - when we talk about space, we always talk about projection of space
+- Moebius strips and Klein bottle, non-orientable surface with no inside and no outside, Math concept, not physical object
+- Semiotic (the study of signs and symbols and their use or interpretation.)
+  - topography:arrangement of physical stuff vs topology: 2d or 3d, properties = signifier vs signified?
+  - ecology: environment responds to player behavior VIMP:avater as pointer that travel through the topology cum menu.
+- pojection: e.g. project round world in plane. not changing the space, but changes a lot
+- the important thing in metro map is how to get from A to B
+Game-space 
+  - Aarseth: position in world(avatar against world vs lemmings: no avatar?), open landscape, malleable(affect the world) vs static game world
+- never accurate representation of coastline, because you need to abstract it, same goes for game spaces
+- for games, also simplify in the sense of interaction
+- spatial configuration are allien to us: a bit, but if games are made by dolphin, it could challenge us
+- cardinality is probably the most important: that of gameworld, gameworld and spatial represenation: 2d or 3d, greater or equal than cardinality
+- cardinality fo gamepaly defined by no. of axes the lpalyer can use to move entity around. 
+- only movements, not actions(jumping)
+- discrete: one singel screen, continous: go beyond that single screen
+- centerpede: 1 screen, 1 challenge
+- puitfall: one axis, come from left, exit on right to another screen. 
+- prince of : if you go too right you appear in left, two dimensional
+- from 1 screen to another screen = exploration, can't go away from the screen => no exploration
+- racing game: if the car is fixed, the world come to us, then it's one axis
+  - but if you can accelrate: is it one axis
+- 2d can have more accurate hitbox, hit detection , but sometimes it's not desirable, e.t. almost unplayable
+- when you go left, and right again, not in the same place
+  - what is reality, if we talk about map to map, it might be possible? simulation is strong we can believe that its reality
+Situating Space of Play
+- Mcgregor
+  - nodal space: sims, fallout, build space to optimise social flow
+  - codify: sapce give you update for game states, signifiers
+  - not the only spaces, our relationship to space, so we build those in game
+  - when we need to figure out how to natigate, in real life-> challenge space
+  - put a towel to contest the space, claim the space
+  - nordal space: try to sit closer to people you like, sit closer to lecturer if you want to participate, 
+  - codify: let lecturer talk in lecture, not in a bar
+  - backdrop: neighbour's door. we are annoyed that doors cant be opened in game, but in real life you cant find out what's behinid neighbours door either
+  - screen mediated: using a screen
+  - pervasive game: game space overlaid onto real space
+    - can you lable people? (game idea)
+  - ubiquitous game" game in artificial real space. game space contraied within a pseically construced physical space
+    - VR, laser gun arena. you use the real space, and another projection in vr. i dont need to go to that real life distance
+  - screen within physical context. you intereact witht object that the game is 
+  - Wii is screen mediated, pervasice, ubiquitous, and screen within physical context
+  - lan party: it is screen mediated game, but also persvasive: communicate with teammeate, ubiquitous: real space, screen with physical context
+  - are there screen without physical context: mobile phone, 
+  - problem : how immediately the environment is affected by the designer
+  - how socially situated: you design a game for players to play in what space
+  - think too much about gamespace as realspace!
+  - is it really important how much your avatar can walk in different axis
+  - if we move in 45 degree, not straight line? is it x,y,or z?
+  - we should think about what game does: maybe it changes how we see the world!
+  - how to i make an image of the space is a challenge
+  - simulate non-euclidian geometry: 
+  - something you perceive as backdrop suddenly come attack you
+  - deadpool: pull out level meter and attack people: backdrop -> gameplay?
+  - navigate gamespace with real life knowledge but only loosely, w.g. rocket jumping: use real life concept of rocket blast, but use non-lifelike natvigation of gamespace
+- As narrative
+  - space already can convey stroy in different way 
+  - almost all things in game are conveyed that way, indexicle 
+  - think about game sapce as architechture, always
+    - constructed space by human for human, just like game
+    - puropose driven
+    - consider affordance, 
+    - pereption of the world
+    - use it even for abstract game: becayse spcae are constructed for a purpose
+    - a precondition for story telling
 # Readings notes
 ## Aarseth, Espen (2000): "Allegories of Space: The Question of Spatiality in Computer Games”
 - history of computer games
