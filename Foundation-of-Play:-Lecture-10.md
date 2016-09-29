@@ -1,5 +1,43 @@
 # Lecture Notes
+- cursor*10*
+- platonist:time just is abstract concept
+- relationshist: time is the relationship of events, inherently experiential concept 
+- there are methaphours of space e.g. time passes (spatial)
+- temporal fictions: social cultural, round as year months second, special significance of events (beginning of new era)
+  - social cultural: historical points
+- they are not time itself, just concepts we relate to time
+- time in game is sequence, not really time: cycles and duration
+- gamaover: your play session is time out, we perceive ti as a stop, but more like a pause
+  - the death is not permanent
+- pause
+  - don't starve together: pause screen says it's not paused because it's multiplayer, always running can't be paused
+  - normal pause, it's atemporal 
+- are turns time? 
+  - change between turn and real life battle, is it the same game, is it turn base?
+  - metal gear acid 2: card trading version of metal gear solid, can reduce action cost, that action is done without any time used, there are many time counters (asynchonous) , e.g. amount of use, or turn, or...
+- multiplayer game: we have to have time to play at the same time 
+- frames, mapping, layers and viewpoints
+- Zrgal: 
+- Nitsche
+- Tychsen: 
+  - use Juul play time and event time -> very simple to read and remember
+    - e.g. evemt time is slower than paly time(shogan 2), you want to slow down time, identicle (Quake FPS) or faster (Sims0
+    - event time and play time relationship, periodically it's slower than play time.
+    - prince of persia: slow down time, rewind and freeze enemy in time
+  - linear: playing, engine(local device: computer), server
+  - non linear: progress time(accumulating stuff), story time(plot time, actual narrative), world time (is it really imr? it's a stream of events, list of things that happen through time)
+  - proecess time for sleeping: maybe can get a extra point for character well rested
+  - complex playing situation
+Meteas:
+- real world, gameworld, coordination(engine time, server time, coordination of players and agents), fictive
+- interface can be excluded e.g. hourglass, progress bar because it doesnt tell me something new
+- realtime vs turn base, temporal anomalies, time as gameplay
+- 
+
+
+
 # Reading Notes
+
 ## [Zagal, Jose P. & Mateas, Michael (2007): "Temporal Frames: A Unifying Framework for the Analysis of Game Temporality”](https://learnit.itu.dk/pluginfile.php/154894/course/section/84235/170.full.pdf)
 - Huizinga: own boundaries and of time and space
 - Caillois: separate, circumscribed area limited by space and time that are fixed in advance
