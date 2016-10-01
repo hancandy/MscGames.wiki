@@ -28,11 +28,29 @@
   - non linear: progress time(accumulating stuff), story time(plot time, actual narrative), world time (is it really imr? it's a stream of events, list of things that happen through time)
   - proecess time for sleeping: maybe can get a extra point for character well rested
   - complex playing situation
+
 Meteas:
 - real world, gameworld, coordination(engine time, server time, coordination of players and agents), fictive
 - interface can be excluded e.g. hourglass, progress bar because it doesnt tell me something new
 - realtime vs turn base, temporal anomalies, time as gameplay
-- 
+- Dota 2: localize time -> inside that area everything is frozen, frezzing some entity in the game but not others, 
+- accelerate: you can do things while you speed up time
+- fast forward: you have no control when it's going forward
+- movement: if we don't use time, we can look at states to avoid time problem, location, spatial
+- zelda: he fast forwarded time and skipped time, temporal navigation 
+- initate flash back, and can rewind time : dirt2
+- difference between grid2, 
+- grid2 is uncontrolled, no control while rewinding is going on ->tunnel
+- dirt 2 is controlled, temporal movement
+- zelda is diegetic, it is in the game world
+- loading save point is non-diagetic, because it is outside of world
+- disconnected: manipulating the gameworld but not the character, does the game character change
+- connected: if you go to the future, you are older
+- disconnected: you go to the future and still young
+- for multiplayer game, each player and zone has another timeline
+- proteus: when going to a point, time goes faster, go into circle of life, it turns into fall
+  - acceleration, flash of light and fast forward skipping
+  - temporal: 
 
 
 
