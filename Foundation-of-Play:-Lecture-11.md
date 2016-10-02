@@ -38,7 +38,68 @@
   - Rules of games can change the function of a place
   - 
 
+## [Wardrip-Fruin, Noah et al. (2009): "Agency Reconsidered.” Breaking New Ground: Innovation in Games, Play, Practice and Theory](http://www.digra.org/wp-content/uploads/digital-library/09287.41281.pdf)
+Agency:
+- Janet Murray:
+  - “the satisfying power to take meaningful action and see the results of our decisions and choices
+  - it is not participation or activitiy alone
+  - tabletop games are not as high agency as chess
+- Michael Mateas
+  - caused by a balance in formal (dramatic probability in the plot are commensurate)and material affordances (from the levels of spectacle, pattern, language and thought, )
+  - Aristotle 6 elements of drama: pattern, language, thought, and character, leading up to the actions, spectacle or enactment (bottom)
+  - raising up from spectacle: material affordance
+  - Quake (a) everything that moves will try to kill the player character, (b) the player should try to kill everything, and (c) the player should move through as many levels as possible
+  - games themselves excite (through dramatic probability and presenting materials for action) the desires that, when well-designed, they can satisfy through agency. 
+  - story and agency are not in conflict
+- Author
+  - phenomenon: actions players desire are among those they can take supported by an underlying computational model
+- effectance: the desire for competence and feeling effective in dealing with the surrounding environment
+- Church’s.>
+  - consistent controls, predictable physics in supermario -> easy to have intention
+  - perceivable consequence: “A clear reaction from the game world to the action of the player.”
+    - very few in adventure game
+- “Eliza effect” is commonly used to name the not-uncommon illusion that a computer system is much more “intelligent” (complex and capable) than it is in reality
+  - the illusion of agency is short lived
+- agency requires the construction of a playable software model of the domain of the fictional world
+- They must take action through the available interface material and in terms of the underlying software model. 
+- uncanny valley: computer looks too much like human, unease
+- Church: far cry, balance between execution and composition?
+- design exp as though things won't go as planned, and as though planning is the only one resource for intelligent actions
+- Discussion
+  - agency is not just free will or being able to do anything,
+    - It is interacting with a system that suggests possibilities through the representation of a fictional world  and the presentation of a set of materials for action
+    - balance dramatic probabilities of the world with the actions it supports
+    - entice players to desires the game can satisfy
+  - agency requires employing or crafting a computational model of the play domain suggested by the work's dramatic probabilities
+    - over simplified model: either too constrained or incoherent, players lose faith
+  - players assume about domain of play , need to transit from assumptions to an understanding of how it's supported by software model
+  - sense of being in a real situation can be detrimental to agency
+  - agency might change throuhgout the game, but the experience is changed already.  things might not go according to plan) din't really understand)
+  - not sure :p
+  
+## [Linderoth, Jonas. (2005): Animated game pieces. Avatars as roles, tools and props.](http://www.aestheticsofplay.org/linderoth.php)
+- avatar is better understood as a piece of equipment that the player makes use of
+- in rpg
+  - A frame is a definition of a situation which the participants in the situation more or less share with each other.
+  - game context, here the participant’s actions are governed by the game rules so that they constrain their actions in order to uphold the game
+  - inner, socio-dramatic frame where actions are governed by the participant’s mutual agreement to pretend that they are fantasy characters.
+  - equalto real world, game world, and role play agreement in social world
+  - children to computer game
+    - aesthetics
+    - theme
+    - rules:goals, how things coule be used, not what they represented
+    - research
+      - pal: refer to robot but from knowledge outside game, social dramtic interaction
+      - using I and you refer to eveyday life and avatar, children can be aware of multiplayered nature of the game experience, no need for speculations about the impact computer games have on children’s identity
+      - boy chose a female avatar, 
+      - relation between avatar and player is enacted
+      - it is possible to play an avatar with detachment in an ironical manner, then establish a self presentation which is contradictory to the avatar
+- Conclusion
+  - avatar player relation:
+    - a fictive characcter (role)
+    - piece of equipment, tool
+    - part of player setting, props for presentation of self
+  - when it is a tool, yerm "i" reers to player avatar unit, like in activities systems mediated by a tool
 
 
-
-    - 
+  
