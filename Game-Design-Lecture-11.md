@@ -25,3 +25,9 @@
   - manual can contain pictures
   - make teams of no more than 6 ppl, same color, 2 more than 2 aces, jacks, queens or king
 
+- presentation
+- group 1
+  - identify what has changed
+  - careful with rules
+  -  
+
