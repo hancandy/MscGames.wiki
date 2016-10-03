@@ -1,0 +1,27 @@
+- an idea: define the idea, make a "pitch"
+- must be present
+- can't leave until everybody has a team
+- not strict max. no. group mate
+- shouldn't be more than 6
+- selection of members base on skill, ethic, 
+- 2.5 months
+- challenge no.2, prototype no.4
+- a viking game
+- multiplayer board game with exactly 1 loser, max.4 players (medium: 2 player, hard: team)
+- no digital
+- some kind of resource management, need to share resources, can't be just bakstabbing, kinda like prisoner dilemma. 
+- playtime under 30 mins
+- printing?
+- viking? folk game are designed to have 1 loser instead of a loser
+- amount of tokans
+- what to learn
+ - winning condidtion: hard to make it not cruel
+ - multiplayer balance: resource management
+ - system design: resource management
+ - deliverable: written
+  - manual, how to play, written example of a play session: play 1 do this, the board looks like this. 
+  - 300 words pitch, why is it interesting
+  - x meets y kind of pitch. mmonopoly meets pandemic 
+  - manual can contain pictures
+  - make teams of no more than 6 ppl, same color, 2 more than 2 aces, jacks, queens or king
+
