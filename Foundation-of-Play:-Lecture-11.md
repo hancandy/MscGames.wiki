@@ -1,4 +1,40 @@
 # Reading notes
+## Abbott, H. Porter (2010): The Cambridge Introduction to Narrative, 2nd ed. Cambridge, UK; New York, NY: Cambridge University Press. Chapters 10.
+- Check notes on book!
+- we only know ourselves as active entitis through narrative
+- character and actions are inseperable
+- agency: can cause things to happen
+- external causes are usually easy to spot, the causative chemistry inside tay is hard to figure
+- Satire= humour, irony, exaggeration someone stupid
+- non fictional narrative might challenge, but here is no true characters 
+- Types: almost impossible to not use types to narrate, if wnat to avoid type need to eliminate narrative
+- conflict between type and reality
+- we can never tell the whole truth because there is no universal standard of selection
+
+## Klevjer, Rune (2012): "Enter the Avatar: The Phenomenology of Prosthetic Telepresence in Computer Game”
+- Avatar function: 
+  - not associate, but just mediate player agency
+  - extension or prosthesis of player body 
+    - become second nature
+    - like type writer, become a limb
+    - tacit knowledge
+    - refer to controller
+  - paradox: can't be extension and projection at the same time
+    - use simulation to solve the problem
+  - conclusion: here and there, defined by what we can - refer to book
+  - not sure?
+  - proxy: makes it safe for players, proxy as mediator
+  - if 1:1, can't do triple jumps
+  - 2D: remote controlled proxy, like looking in fish tank, miniature
+    - like remote control a car
+  - 3D: player present in game space, camera body cannot be movevd by the aim of body
+    - all or nothing: get used to or can't play
+    - like driving a car
+  - third person: hard
+    - second body
+    - navigatable camera
+  - don't understand
+
 ## [Lankoski, Petri and Satu Heliö (2002): Approaches to Computer Game Design - Characters and Conflict](http://digra.org/wp-content/uploads/digital-library/05097.01201.pdf)
 - the users’ experience of time and space
 - games in terms of narrative actions and exploration: players need to perform actions
