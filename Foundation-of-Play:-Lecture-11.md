@@ -1,3 +1,56 @@
+# Lecture notes
+- Avatar: role: unspecific to games, tool:narrow, prop: narrow, not always representation of self
+- super mario is a cursor, when playing for long time, only tools to exert agency
+- prosetheitc: similar fucntion to body but not hte same
+- mediater: more emoitonal, social behavior
+- player engagment : goals: to win and empathy: i want or dun want to play as
+- we never leave body to agme world but at the same time we immerse, we say "I" do things, not "my avatar"
+- immersion into 6 ways in which we are involved in games
+  - kinesthetic : get used to control, put a lot of attention in the beginning
+  - spatial: when i get lost i am aware, then it's internalised, be there a lot of times, we know the space by heart
+  - share involvement: feeling, social, ->micro involvement 
+  - narrative: story
+  - affective: feeling the game immediately invoke in us, e.g. beautiful scenery, wow moment ->macro-involvement
+  - ludic: strategy
+- in the hexegon, you decrese attention to some parts and put that into other parts
+- beginning just kinesthetics, ten when it is internalized put more in spatial, and then we have some to spend on narrative(care about story), social(play with friend)
+- then i am attack, takes away my attention, now i need to think strategically and not caring so much about the beautiful stuff, and social
+- constantly switching attention of the players
+- useful for what games do
+- avatar is plays pov and agency
+- character: fictive scripted person
+- stanley parable: are we playing game, or game playing us? mind control, games are telling us what to do
+- breaks immesrion: wonky behavior of avater is not character
+- hard to characterization, because they have to work in a narrow world
+- character is the guide of player, goal of a player character
+- e.g. metal gear solid: you have options to use weapon but you are asked not to use it
+  - possible and impossible ation, goals of player character, predefinted function -> you can't ignore
+  - when they code it into game element, then you notice predefined function
+  - cutscenes, palyer don't have any power, avatar not agency
+- inevitable failure: take away control, people try many times to see if it can be won
+- kane and lynch, you have agency, but you can't shoot an enemy, takes over by narrative
+- sometimes we accept that we can't have agency
+- we only knows we have agency when we have agency
+- agency over game play, narraitve?
+- you did sth, but the game judge you
+- agency problem lies in feedback loop
+- e.g. you can go back in deus ex to choose another ending, since i have the feedback immediately
+- but stalker is obscure  
+- we are in it when game wants to manipulate, optimize game experience
+- everey avatar is kinda like pac man, is a void
+- player and avatar, it is not transaprent
+- we experience through avatar
+- avatar, is the glove, it does something for you
+- there are different gloves, good for different things
+- there is pleasure of identification
+- it can't do certain stuff, but can other stuff
+- avatar is in a way just a tool, but he seems to have character, even he is empty we want to imagine he is character, cherish they have limitation. 
+- avater is an end, because we want to play as someone who is better and worse than us at the same time
+- 3-4 theories
+- narrator...avatar
+- pick a game, t
+
+
 # Reading notes
 ## Abbott, H. Porter (2010): The Cambridge Introduction to Narrative, 2nd ed. Cambridge, UK; New York, NY: Cambridge University Press. Chapters 10.
 - Check notes on book!
@@ -26,14 +79,12 @@
   - proxy: makes it safe for players, proxy as mediator
   - if 1:1, can't do triple jumps
   - 2D: remote controlled proxy, like looking in fish tank, miniature
-    - like remote control a car
   - 3D: player present in game space, camera body cannot be movevd by the aim of body
     - all or nothing: get used to or can't play
-    - like driving a car
   - third person: hard
     - second body
     - navigatable camera
-  - don't understand
+    - like 
 
 ## [Lankoski, Petri and Satu Heliö (2002): Approaches to Computer Game Design - Characters and Conflict](http://digra.org/wp-content/uploads/digital-library/05097.01201.pdf)
 - the users’ experience of time and space
