@@ -26,6 +26,14 @@ Played:
 - adventure
 - zork
 - marriage
+- Alpha protocol
+- Spore
+- Prince of persia 2
+- passage
+- facade
+- save the date
+- cursor times 10
+- antichamber
 
 
 Miguel list:
