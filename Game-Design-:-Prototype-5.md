@@ -1,0 +1,2 @@
+- no class on wednesday
+- no class on week 42 (next week)
