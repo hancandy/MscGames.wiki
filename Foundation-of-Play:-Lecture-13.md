@@ -1,2 +1,90 @@
 # Lecture Notes
+- Juul: not a narrative medium
+- Murray: games are always story
+- is it applicable or not
+- many just compare a game and narrative theory, without reflecting on it
+- normative and descriptive
+  - ontologist just explain what things are, not explaining in depth
+  - understanding what aspect
+- normative
+  - can games contain story
+  - are games good at conveying story
+- fabula is what we make sense out of: chronological order
+- Syuzhet is the narrative
+- plot: shown in the work
+- world from narritvive to ludic pole
+  - lnaccessivle, single room to open landscape
+  - unicursial - can go one way only 
+- Objects
+  - from noninteractable,
+  - static, usable: only for one specific purpose, for the puzzle
+  - modifiable: modify weapon
+  - destructable: real time strategy buildings
+  - creatable: crafting, recipe
+  - inventable: spore: make you own creation. poly bridge,besige
+- Agents:
+  - flat charcter: space game, merchant : for trading, have a name and individual properties or purpose or apperance
+  - deep, rich and dorund: like facade
+  - bots: just wlaking around: like police 
+- events:[
+  - plotted: only can proceed as intended
+  - dunamic: you can do something on the side,
+  - dynamic kernels: you can make choices
+  - no kernals: chess
+- Who decides? is it the intended or what we perceived
+  - if there is another ending, it is kernels. 
+  - who decide what is important in these things? the player? 
+  - hard to determine what the narrative is in the player's head
+  - even at the formal level, as the designer decide everything. it is hard to seperate
+  - Metonymic: mixing up attribute of the thing with the thing itself, call it by one attribute it has 
+  - relationship between the story and the game is hirerachical 
+  - story cannot be reused to play a game (riddle games)
+  -  a game can tell a story
+  -  probkem
+    -  we use narrative theories because they exist, not because they fit
+    -  using it as software the narrative part, neglect intrinic qualities as well as difference from story
+    -  unfair to use art related theory to analyse games
+    -  we should develop their own theory
+    -  it is ok to use old theories to reflect, to think
+    -  we should not focus on player, focus on the designer instead , because it is too complicated
+-  solve problem
+  -  linking story and game is quest
+  -  short run: from position a to position b
+  -  Quest type:
+    - Time, Objective, Place
+    - can combine them
+    - go there before x, go there and do... = 7 types of combination
+    - narrative elements and functionality (by designer) of the quest
+      - place can come out of the functionality aspect
+      - place should be specific to objective? - is the place just random?
+    - depends on the position you are seeing it from
+    - you can use it, but just reflect on how you use the theory
+  - Questions:
+    - quest and space are intrinsically linked
+    - the ludic landscape (actually can navigate in) went from open to closed to open, due to computational power
+      - graphical limitation. from old days, to recently it is allowed again from tech improvement
+    - Quest as game master replacement, but computer is limited
+    - game and quest definition overlapping?
+    - designer and player perspective from Tosca
+    - e.g. when i am playing it, not narrative. when i retell the quest it is narrative
+    - variable: duration, linearity: open or fixed, single/multiplayer: adds uncertainty 
+    - quest culutrally: might die. epic
+    - goal might be less epic: look for a necklace, but it in terms od the effort, it's big
+    - now, in quest you don't have to think anymore, it is listed out
+    - vanilla version: original version of a game, which has not been modified with third-party addons, developer updates, downloadable content (DLC) or patches
+-  conclusion:
+  - Is quest the right words? mission? task?
+  - do we have eto distinguish between the story and functionality level
+  - do they actually link game and story
+  - are they impulsed for exploration: function
+    - maybe multiplay is more functional, like control player speaitally. and single play is more controlled on the story sign
+  - are single and multiplayer quest the dame
+  - quest debate
+msde@itu.dk
+
+
+
+
+
+
 - 
