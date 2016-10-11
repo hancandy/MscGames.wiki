@@ -1,2 +1,7 @@
 - no class on wednesday
 - no class on week 42 (next week)
+- 12-14 mon, 10-12 wed from now on, for making game
+- contact miguel to play test
+- Prototype the core loops of the final game
+  - prototype needs to be playable (digital or analog) 
+  - 5 mins to present 24 Oct 
