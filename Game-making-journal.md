@@ -7,3 +7,5 @@
 - Feel the depressed people's mind - glasses, experience
 - Self realization VR
 - make a game that test what players you are
+- hiding a bomb in a present
+- 
