@@ -65,7 +65,11 @@
   - medical model: not single conceptualization, it can mean different things?
 - Oxymorons
   - Mind-body therapies: mind is not seperate from body
-  - Observable symptom
-  - Personality type: personality has category in nature
+  - Observable symptom : symptoms cannot be observed
+  - Personality type: personality doesnt have gorups
+  - scientific proof
+- Pleaonasms
+  - Mental telepathy
+  - empirical data: all data in pychology is empirical
 
 
