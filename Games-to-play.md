@@ -6,6 +6,10 @@ Game similar to Game design course
 - Howling dogs (Y)
 - Canabalt (Y)
 
+
+- Ori and the Blind Forest
+- Rebel Galaxy
+
 Others:
 - Paper please
 - lost in blue
