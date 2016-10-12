@@ -5,7 +5,7 @@ Game similar to Game design course
 - Capsule
 - Howling dogs (Y)
 - Canabalt (Y)
-
+- minecraft story mode
 
 - Ori and the Blind Forest
 - Rebel Galaxy
