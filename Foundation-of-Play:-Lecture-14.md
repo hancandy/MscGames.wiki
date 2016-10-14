@@ -1,3 +1,24 @@
+# Lecture notes
+- no prescriptive text: no "maybe it will be better if the game does this"
+- not psychologic 
+- no imagined games
+- don't look at the effect
+- state perspective in the beginning
+- take into account your bbackground: this is important, so we are studying this
+- re read the purpose, keep it consistent throughout the paper
+- sources: book, article report
+- try to play the game instead of playthrough
+- if you are biased, state it in the beginning
+- can mention non academic stuff, but not main sources, and be careful with it, because it is biased
+- a list is available on learnIt
+- do not cite wikipedia
+- methodology: might be not coherent with your approach
+- avoid value judgement: something is good or bad, distastful 
+- weird argument: still should think about how it doesn't work, and how it trigger thoughts, how you can formulate it better
+- can use google scholar to see how many times it was referenced : cited by
+  - use to tell who is original
+- find topics
+- 
 # Reading notes
 ## [THE ULTIMATE GUIDE TO NOTE TAKING IN CLASS]http://wbsa.co.uk/the-ultimate-guide-to-note-taking-in-class-infographic/) 
 - better to write than using keyboard
