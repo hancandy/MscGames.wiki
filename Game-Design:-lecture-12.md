@@ -1,0 +1,2 @@
+# Reading notes
+- Physical prototype 
