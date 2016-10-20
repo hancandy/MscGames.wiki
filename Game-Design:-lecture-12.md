@@ -1,2 +1,124 @@
 # Reading notes
+- spore prototype
 - Physical prototype 
+  - Steps: Foundation: core mechanics ->structure-> Formal Details->Refinement->
+  - Structure:
+    - skeletal structure that can support the rich and varied feature set 
+    - rules that are essential
+    - features that those structural elements have to support
+    - Can add rules without adding features but can never add feature without changing or adding rules
+  - Formal details:
+    - add rules and procedures to system to make it into gull functional game
+    - Objective interesting and achievable?
+    - interaction structure the best choice?
+    - rules and procedures not part of core mechanic
+    - appropriate level of details, not too much
+    - try add one rule, test, and remove. try another one....etc
+  - Refinement
+    - the prototype is now playable
+    - is it compelling?
+    - add great features that are not essential
+    - test feature one by one. rank them in terms of necessity
+    - refning your gameplay visualization as you go along so that you can see how your changes aﬀect the overall ﬂow of the system
+    - evaluate the pay off
+  - Improving the prototype
+    - strip away additional rules, focus on core mechanics, re introduce them one by one to isolate the problem like unbalance
+- software prototype
+  - use the physical prototype as blueprint
+  - FPS: lay out arena, spawn points, ammo, first aid
+- On game design: decide theme->mechanics-
+  - sometimes it's better to take away rules than adding new
+  - look for what isn't in the market
+  - find inspiration in a particular moment of a game instead of it as a whole
+  - define by how designer wants players to feel, physical movemetns or action to enact. how they interact, meaning
+  - open to history, diversity, and ideas that you feel mater
+Chapter 8
+- Digital prototype
+  - use a little bit of visual 
+  - e.g. how animation work with combat, interface work with environment -> use storyboard, concept art, animatics, interface prototypes, and audio sketches
+  - storyboard: series of drawing show a rough sketch of a visual sequence
+  - concept art: patintings or sketches of character and environment, explore looks, palettes, style for the visual aesthetics
+  - animatic: animated mock-up of the game
+  - interface prototype: mock up of interface done in static board or animatic even paper
+  - audio sketches: early draft of music and sound effect
+  - kinesthetics: the feel of the game
+    - how responsive interface is
+    - must be prototyped digitally
+    - good to think about hte control in the beginning
+  - technology prototype
+    - graphic capabilities, AI, physics, production pipeline
+    - quick and dirty
+    - don't use prototypr code, write it again, maybe good to do it in another langauge
+    - rapid prototyping
+  - some prototypes are easier to iplement with software like tetris
+  - questions to consider:
+    - is the tool or prototype really needed
+    - what are the requirements
+    - what is the quickest way to build
+    - will the tool be flexible enough
+    - use more variables instead of numbers in the code
+    - editable text fields
+    - don't hold on to anything too tightly if you want to be creative
+    - don't prototype on things you alraedy know
+  - How the game feels
+    - input, how the player express their intent to the system
+      - natrual mapping
+    - response: system process, modifies and responds to input
+      - dampening?
+      - pressing left on ground and in air, how long the button is pressed
+    - context: how constraints give spatial meaning to motion
+      - the meaning and use of objects
+      - can move freely or constrained
+      - give meaning to motion, e.g. topology, enemy
+    - Polish: The impression of physicality created by layering of reactive motion, proactive motion, sounds, and eﬀects, and the synergy between those layers
+    - Metaphor: emotional meaning to motion to mitigate learning frustration
+    - Rules: application and tweaking of arbitrary variables that gives additional challenge and higher level meaning to contrainted motions
+  - design control schemes
+    - understand the capabilities of the controller for the platform you are designing to
+    - then utilize it
+    - for car games, there are stages of controls
+    - make a control table
+  - select view points
+    - overhead view
+      - topdown
+      - clear view of terrain
+    - Side view
+      - arcade, puzzle. e.g donkey kong, tetris, angry birds, side scroller or flatform game
+    - isometric view
+      - 3D with no linear perspective. god's eye view
+    - first person
+      - immediacy, empathy
+      - limits overall knowledge, 
+      - dramatic moments of tension and surprise
+    - third person
+    - descendant of side view. adventrue,sports
+    - games that depend on a more detailed control of character
+  - Should the player feel extremely close to the game character, sharing their sense of movement and lack of knowledge 
+  - should the player remain close, but somewhat outside of the character, and be able to see more of the environment, perhaps pick up on clues or tools
+  - or no character in your game
+  - or maybe there is no world
+  - Interface design
+    - think about elements of the game before designing interface
+  - Metaphors: communicate all the possible procedures, rules, boundaries
+    - e.g. inventory in bakcpack
+    - make a list of concepts that come to mind when i think about a circus: pop corn and candy is power ups
+  - visualization
+    - e.g.  Doom guys face when he is in different health = natraul mapping
+  - group feautres together on interface
+- Feedback
+  - audio feedback or visual feedback
+- Designer thing
+  - positive , negative and random schedule reinforcement
+
+  - Cloud game
+    - series of prototypes vased on the core mechanics of flying and gathering clouds
+    - animation in 3D to test the feeling and viewpoint
+    - creativity test: allow plater to draw and erase clouds
+    - looks: more puffy clourds
+   
+    
+
+
+
+
+
