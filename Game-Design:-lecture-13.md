@@ -98,5 +98,5 @@ Keys:
    - more time communicating and udnerstanding and empirically respond
    - think about what can be done
    - shouldn't interrupting a sprint
-   - 
+  
   
