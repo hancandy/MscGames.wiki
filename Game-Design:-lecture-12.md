@@ -1,6 +1,71 @@
+# Lecture notes
+ 2009 crisis, danish game market wiped out
+- skills will be obsolete
+- Toys, rules, game mechanics
+- gameplay: ludic activitty, game mechanics, goals and rules. 
+- toyplay: freeform, no goal
+- theories is important when you take a step back, e,g, before and after making games. But they don't generate ideas
+- steps
+- experience-> identify game idea: verb, nouns,adj -> what can be prototyped fast and easily and relevant to that exp -> prototype and see if meets goal -> iterate
+- make stuff: for internal or external use
+- =theory > make stuff > repeat
+- focus prototype
+- express complexity, save money and time, scaffolds, no code reuse
+- save time before you can identify pitfalls early on
+- what are we making and how are we making it
+- production: how
+-  make things, see what work and what doesn't
+- start with design problem, explore with limited resource, get narrower, get focused
+- focus more on usability along the way
+- episodic game, series, DLC >interesting research focus
+- less and less prototype as time goes on
+- build with a purpose of testing it, gather usable data, explain experience
+- iterative design on the second step: build and test , gather data and change
+- rapid prototype: build many small prototype , pick those that work
+- more focused in iterative design: don''t throw away, and each prototype has a test purpose, things that should go into the final product, you test it there
+- sitdown, use the data. data mining, interview, conversation with the testers after they play the game
+- evolutionary prototyping
+  - evolve it into final product
+  - need good talent because they use data, know what variable to be changed
+  - require focused prototype
+- throwaway prototype
+  - depending on system structure, etc.
+  - faster
+- concept->preproduction: how ->production ->release and QA
+- concept: 
+  - game concept and proposal: pitch, design doc, funding application, also: trailers
+- preproduction;
+  - spec, tech spec, tool spec, iteration, start making some prototype, and working with data
+- rapid prototyping is between the previous two stages but closer to preproduction
+- production:
+  - iteration, scrum (popular), agile method, classic methods
+  - need to know the spec of the game
+  - more focused in getting tested
+- need a method to structure the project
 # Reading notes
+- basic: think of fundamental mechanics , sustain interset of play testers
+- types: physicla, visual, video, software
 - spore prototype
+  - start by asking a question
+    - how do i control fish with mouse
+    - paper and pen, draft out first
+  - falsifiable: believe in feedback, do not explain away responses, play test as soon as possible
+- prototype should be cool, fun and excit people, can be a convincing tool
+- work fast, dont' work too much on engine, 2day to 2 weeks
+- economical: cheap, lazy, slothful programming, just make it work
+- test 1 system at a time
+- start prototype by core mechanics(things that repeat many times to reach goal, core action remain the same while meaning and consequence can chage
+- more complex does not mean better user experience
 - Physical prototype 
+  - For boardgame: use paperboard, papaer, household object
+  - balancing tool: size of board, no. of resources, start location, who starts, skill:luck? skill? need change?, market
+  - possibility: strategy vs luck, special role in a team?, more interaction, metethor
+  - FPS prototype:
+    - can test weapon balance, territorial control
+    - cannot test running, aiming, shooting
+    - use a map with hexagon paper
+    - when things are unsure, make best guess and try playing to test
+    - physical prototype is good for explain to programmer
   - Steps: Foundation: core mechanics ->structure-> Formal Details->Refinement->
   - Structure:
     - skeletal structure that can support the rich and varied feature set 
