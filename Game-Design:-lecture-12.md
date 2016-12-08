@@ -42,6 +42,7 @@
   - need to know the spec of the game
   - more focused in getting tested
 - need a method to structure the project
+-
 # Reading notes
 - basic: think of fundamental mechanics , sustain interset of play testers
 - types: physicla, visual, video, software
