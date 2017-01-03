@@ -40,11 +40,11 @@ Played:
 - antichamber
 
 
-Miguel list:
-Flywrench (Y)
-LaLaLand
-Howling Dogs (Y)
-Cart Life
+Miguel list:  
+Flywrench (Y)  
+LaLaLand  
+Howling Dogs (Y)  
+Cart Life  
 Johan Sebastian Joust
 Pole Vaulters
 QWOP (Y) 0 running
