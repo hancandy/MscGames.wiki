@@ -41,15 +41,15 @@ Played:
 
 
 Miguel list:  
-Flywrench (Y)  
-LaLaLand  
-Howling Dogs (Y)  
-Cart Life  
-Johan Sebastian Joust
-Pole Vaulters
-QWOP (Y) 0 running
-GIRP (Y) -climb rocks
-Unmanned (Y) 2 screen, multitask
+- Flywrench (Y)spinning stick like   
+- LaLaLand (Y) abstract 5 games will a cat?  
+- Howling Dogs (Y)  
+- Cart Life (y) selling stuff at a stand, hard life
+- Johan Sebastian Joust (NA) multi player Ps controller
+- Pole Vaulters (Y) pole jumping flash
+- QWOP (Y) 0 running
+- GIRP (Y) -climb rocks
+Unmanned (Y) 2 screen, multitask, not paying attention to son
 Sunless Sea
 Cibele
 ElseHeartBreak
