@@ -1,39 +1,14 @@
 Game shop
 http://www.faraos.dk/
 
-Foundation exercise game:
-- Facade - http://www.interactivestory.net/  
-- Save the date - http://paperdino.com/save-the-date/
-- Super columbine - http://www.columbinegame.com/
-- JFK reloaded - http://www.fileplanet.com/…/f…/JFK-Reloaded-v1.1-(Free-Game)
-- Passage - http://hcsoftware.sourceforge.net/passage
-- Will love tear us apart - http://willlovetearusapart.com/
-- Marriage - http://www.rodvik.com/rodgames/marriage.html
-- The Graveyard - http://tale-of-tales.com/TheGraveyard/
-- Adventure
-- Zork
-- Dys4ia (transexual)
-- Depression Quest
-- cursor times 10 
-- Antichamber
-
 Others:
 - Paper please
 - fall out
 - minecraft story mode
-- dark room sex (Y)
 - Not tetris (Y)
 - Ori and the Blind Forest
 - Rebel Galaxy
-- Halo 1 (Y)
-- Life is strange chp1 (Y)
-- Alpha protocol (Y) beginnin 
-- Spore (Y)
-- Prince of persia 2 (Y) a bit
-- Slime Rancher
 - Thomas was alone
-- Doom 1, 2016
-- Deus Ex 1, mankind divided
 
 Miguel list:  
 - Spelunky (Y)
